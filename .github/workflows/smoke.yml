@@ -1,0 +1,32 @@
+name: Smoke
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Shell syntax check
+        run: bash -n run_all.sh
+
+      - name: Rebuild offline ValidMem main table
+        run: |
+          cd repro_v1_1_main_table
+          python3 code/v1_1_main_table.py
+
+      - name: Assert outputs match expected
+        run: |
+          cd repro_v1_1_main_table
+          diff outputs/validmem_v1_1_main_table.json expected_outputs/validmem_v1_1_main_table.json
+          diff outputs/validmem_v1_1_main_table.md expected_outputs/validmem_v1_1_main_table.md

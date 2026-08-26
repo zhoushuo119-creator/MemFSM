@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or the ValidMem benchmark, please cite the paper."
+title: "MemFSM: A Lifecycle Finite-State Machine for Agent Memory"
+abstract: >-
+  MemFSM is a training-free, retrieval-side middleware that separates validity
+  from visibility for long-term LLM-agent memory. Every stored fact carries two
+  orthogonal validity signals (event-triggered supersedure and time-triggered
+  expiry) whose crossing forms a four-state FSM (Active, Superseded, Expired,
+  Archived); a query-conditioned router surfaces Active facts for current-intent
+  queries and additionally Superseded/Archived facts for historical-intent ones.
+  This repository also releases ValidMem, a 466-case diagnostic benchmark that
+  pairs current- and historical-intent queries on the same memory store.
+type: software
+authors: []
+year: 2026
+license: Apache-2.0
+repository-code: https://github.com/zhoushuo119-creator/MemFSM
+
+references:
+  - type: conference-paper
+    title: "Validity Is Not Visibility: A Lifecycle FSM for Agent Memory"
+    authors: []
+    year: 2026
+    conference:
+      name: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP)"

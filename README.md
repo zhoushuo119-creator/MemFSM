@@ -1,5 +1,8 @@
 # MemFSM — Validity Is Not Visibility: A Lifecycle FSM for Agent Memory
 
+<!-- Badge row. Shield-style plain-text badges, no external badge service -->
+`EMNLP 2026` `Apache-2.0 (code)` `CC-BY-4.0 (data)` `Python 3.11`
+
 Code and data for the EMNLP 2026 paper *Validity Is Not Visibility: A
 Lifecycle FSM for Agent Memory*.
 
@@ -12,6 +15,61 @@ the FSM sits between the store and the reader.
 
 This repository also releases **ValidMem**, a 466-case diagnostic benchmark
 for temporally-grounded conflict resolution, under CC-BY-4.0.
+
+## Architecture
+
+Every stored fact carries two orthogonal validity signals: *event-triggered
+supersedure* (a newer fact replaced it) and *time-triggered expiry* (its
+validity window closed). Crossing the two binary signals yields exactly four
+states — the paper's lifecycle vocabulary:
+
+```
+                        superseded?
+                     no            yes
+             ┌────────────────┬──────────────┐
+  expired?   │   ACTIVE (A)   │ SUPERSEDED (S)│
+     no      │  (valid,timely) │ (replaced)   │
+             ├────────────────┼──────────────┤
+  expired?   │   EXPIRED (E)   │ ARCHIVED (R)  │
+     yes     │  (time-stale)  │ (both)       │
+             └────────────────┴──────────────┘
+```
+
+A query-conditioned router makes the *visibility* decision per query intent,
+mapping each intent to a visible-state set:
+
+| Query intent | Visible states |
+|--------------|----------------|
+| `current`    | {A} |
+| `historical` | {A, S, R}  — expired facts are never visible |
+
+The router *is* two independent filters in the code: a `current`-intent query
+drops both superseded and expired facts, while a `historical`-intent query
+drops only expired facts (so superseded and archived facts stay retrievable
+for traceability). That the two validity signals are orthogonal — and that
+`current` and `historical` queries draw *different* visible sets from the same
+store — is the paper's core claim: no monotone scalar score with a single
+threshold can implement it (Proposition 1 in the paper).
+
+## Results
+
+The headline table is rebuilt offline, dependency-free, from shipped per-case
+records (see `repro_v1_1_main_table/`):
+
+| Metric | Value | Source |
+|--------|-------|--------|
+| Config D vs Config A (Overall) | **+10.94 pp** (95% CI [+6.65, +15.24], p<0.0001) | §1 |
+| Config D Overall (A=84.12%, B=73.98%, C=75.00%) | **77.90%** | §1 |
+| Config D Conflict Resolution Rate (CRR) | 57.06% | §1 |
+| Config D Expiry Awareness Rate (EAR) | 73.98% | §1 |
+| Oracle (best-per-part, upper bound) | **80.26%** | §1 |
+| LLM backbones evaluated | 10 distinct models + 1 constant judge | §5 |
+
+The cross-LLM suite spans 10 distinct answer models — `claude`, `sonnet`,
+`gpt5`, `gpt4o`, `qwen3`, `qwen25`, `deepseek`, `gemini`, `glm5`, `old` —
+with `old` (GPT-4o-mini) held constant as the judge. CRR = Conflict
+Resolution Rate (Part A denominator, n=170); EAR = Expiry Awareness Rate
+(Part B denominator, n=196).
 
 ## Quick start
 
@@ -28,9 +86,6 @@ Both diffs come back empty. That bundle rebuilds the ValidMem main table
 (Config × {Part A, Part B, Part C, Overall, CRR, EAR}) from shipped per-case
 records using the standard library only. See its own README for the
 provenance chain and for an honest caveat about config E's CRR column.
-
-CRR = Conflict Resolution Rate (Part A denominator, n=170).
-EAR = Expiry Awareness Rate (Part B denominator, n=196).
 
 ## Layout
 
