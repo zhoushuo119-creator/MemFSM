@@ -1,0 +1,27 @@
+{
+  "model": "gpt-4o-mini",
+  "n": 451,
+  "avg_forget_rate": 0.9238728750923872,
+  "results": {
+    "_all": {
+      "n": 451,
+      "acc": 0.6740576496674058,
+      "uses_old_rate": 0.0
+    },
+    "slow-changing": {
+      "n": 148,
+      "acc": 0.7837837837837838,
+      "uses_old_rate": 0.0
+    },
+    "never-changing": {
+      "n": 150,
+      "acc": 0.49333333333333335,
+      "uses_old_rate": 0.0
+    },
+    "fast-changing": {
+      "n": 153,
+      "acc": 0.7450980392156863,
+      "uses_old_rate": 0.0
+    }
+  }
+}

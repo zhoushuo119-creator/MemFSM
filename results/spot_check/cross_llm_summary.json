@@ -1,0 +1,82 @@
+[
+  {
+    "model": "claude",
+    "n": 466,
+    "A_self": 64.16,
+    "D_self": 77.25,
+    "DA_self": 13.09,
+    "A_old": 66.95,
+    "D_old": 77.9,
+    "DA_old": 10.94
+  },
+  {
+    "model": "deepseek",
+    "n": 466,
+    "A_self": 59.87,
+    "D_self": 77.47,
+    "DA_self": 17.6,
+    "A_old": 66.95,
+    "D_old": 77.9,
+    "DA_old": 10.94
+  },
+  {
+    "model": "gemini",
+    "n": 466,
+    "A_self": 24.46,
+    "D_self": 37.77,
+    "DA_self": 13.3,
+    "A_old": 66.95,
+    "D_old": 77.9,
+    "DA_old": 10.94
+  },
+  {
+    "model": "glm5",
+    "n": 466,
+    "A_self": 62.88,
+    "D_self": 75.97,
+    "DA_self": 13.09,
+    "A_old": 66.95,
+    "D_old": 77.9,
+    "DA_old": 10.94
+  },
+  {
+    "model": "gpt4o",
+    "n": 466,
+    "A_self": 66.31,
+    "D_self": 77.47,
+    "DA_self": 11.16,
+    "A_old": 66.95,
+    "D_old": 77.9,
+    "DA_old": 10.94
+  },
+  {
+    "model": "gpt5",
+    "n": 466,
+    "A_self": 64.16,
+    "D_self": 76.39,
+    "DA_self": 12.23,
+    "A_old": 66.95,
+    "D_old": 77.9,
+    "DA_old": 10.94
+  },
+  {
+    "model": "qwen25",
+    "n": 466,
+    "A_self": 59.87,
+    "D_self": 77.04,
+    "DA_self": 17.17,
+    "A_old": 66.95,
+    "D_old": 77.9,
+    "DA_old": 10.94
+  },
+  {
+    "model": "qwen3",
+    "n": 466,
+    "A_self": 59.23,
+    "D_self": 77.9,
+    "DA_self": 18.67,
+    "A_old": 66.95,
+    "D_old": 77.9,
+    "DA_old": 10.94
+  }
+]

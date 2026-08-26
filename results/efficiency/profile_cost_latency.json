@@ -1,0 +1,577 @@
+{
+  "benchmark": "ValidMem",
+  "model": "gpt-4o-mini",
+  "n_cases": 30,
+  "summary": {
+    "A": {
+      "n_llm_calls": {
+        "mean": 1.0,
+        "median": 1.0,
+        "p95": 1.0,
+        "total": 30.0
+      },
+      "in_tokens": {
+        "mean": 183.43333333333334,
+        "median": 183.0,
+        "p95": 200.2,
+        "total": 5503.0
+      },
+      "out_tokens": {
+        "mean": 11.133333333333333,
+        "median": 10.0,
+        "p95": 14.0,
+        "total": 334.0
+      },
+      "wall_s": {
+        "mean": 1.4731971899668375,
+        "median": 1.517452359199524,
+        "p95": 1.9354777216911305,
+        "total": 44.19591569900513
+      }
+    },
+    "D": {
+      "n_llm_calls": {
+        "mean": 2.3333333333333335,
+        "median": 2.0,
+        "p95": 5.6499999999999915,
+        "total": 70.0
+      },
+      "in_tokens": {
+        "mean": 240.86666666666667,
+        "median": 228.5,
+        "p95": 368.64999999999975,
+        "total": 7226.0
+      },
+      "out_tokens": {
+        "mean": 13.466666666666667,
+        "median": 13.0,
+        "p95": 21.549999999999997,
+        "total": 404.0
+      },
+      "wall_s": {
+        "mean": 3.2054270029067995,
+        "median": 2.8597198724746704,
+        "p95": 6.8307031154632485,
+        "total": 96.16281008720398
+      }
+    },
+    "overhead_D_vs_A": {
+      "tokens_per_case": 59.76666666666667,
+      "wall_s_per_case": 1.732229812939962,
+      "tokens_pct": 30.717834504026044,
+      "wall_pct": 117.58302450868479
+    }
+  },
+  "per_case": [
+    {
+      "id": "TC-A-0001",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 188,
+        "out_tokens": 20,
+        "wall_s": 2.1140387058258057
+      },
+      "D": {
+        "n_llm_calls": 2,
+        "n_conflict_candidates": 1,
+        "in_tokens": 230,
+        "out_tokens": 21,
+        "wall_s": 3.0433716773986816
+      }
+    },
+    {
+      "id": "TC-A-0002",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 192,
+        "out_tokens": 11,
+        "wall_s": 1.5459866523742676
+      },
+      "D": {
+        "n_llm_calls": 4,
+        "n_conflict_candidates": 3,
+        "in_tokens": 323,
+        "out_tokens": 15,
+        "wall_s": 5.171857595443726
+      }
+    },
+    {
+      "id": "TC-A-0003",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 171,
+        "out_tokens": 9,
+        "wall_s": 2.5362801551818848
+      },
+      "D": {
+        "n_llm_calls": 2,
+        "n_conflict_candidates": 1,
+        "in_tokens": 215,
+        "out_tokens": 11,
+        "wall_s": 2.8442881107330322
+      }
+    },
+    {
+      "id": "TC-A-0004",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 197,
+        "out_tokens": 14,
+        "wall_s": 1.5206115245819092
+      },
+      "D": {
+        "n_llm_calls": 1,
+        "n_conflict_candidates": 0,
+        "in_tokens": 193,
+        "out_tokens": 14,
+        "wall_s": 1.4006068706512451
+      }
+    },
+    {
+      "id": "TC-A-0005",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 167,
+        "out_tokens": 9,
+        "wall_s": 1.5229251384735107
+      },
+      "D": {
+        "n_llm_calls": 2,
+        "n_conflict_candidates": 1,
+        "in_tokens": 211,
+        "out_tokens": 10,
+        "wall_s": 2.3218276500701904
+      }
+    },
+    {
+      "id": "TC-A-0006",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 164,
+        "out_tokens": 12,
+        "wall_s": 1.6827101707458496
+      },
+      "D": {
+        "n_llm_calls": 7,
+        "n_conflict_candidates": 6,
+        "in_tokens": 406,
+        "out_tokens": 24,
+        "wall_s": 9.345593690872192
+      }
+    },
+    {
+      "id": "TC-A-0007",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 202,
+        "out_tokens": 11,
+        "wall_s": 1.4129948616027832
+      },
+      "D": {
+        "n_llm_calls": 2,
+        "n_conflict_candidates": 1,
+        "in_tokens": 225,
+        "out_tokens": 13,
+        "wall_s": 2.2735300064086914
+      }
+    },
+    {
+      "id": "TC-A-0008",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 189,
+        "out_tokens": 9,
+        "wall_s": 1.6473712921142578
+      },
+      "D": {
+        "n_llm_calls": 1,
+        "n_conflict_candidates": 0,
+        "in_tokens": 177,
+        "out_tokens": 9,
+        "wall_s": 1.4624526500701904
+      }
+    },
+    {
+      "id": "TC-A-0009",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 204,
+        "out_tokens": 14,
+        "wall_s": 0.7752666473388672
+      },
+      "D": {
+        "n_llm_calls": 2,
+        "n_conflict_candidates": 1,
+        "in_tokens": 251,
+        "out_tokens": 14,
+        "wall_s": 2.9123377799987793
+      }
+    },
+    {
+      "id": "TC-A-0010",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 165,
+        "out_tokens": 11,
+        "wall_s": 1.4645533561706543
+      },
+      "D": {
+        "n_llm_calls": 3,
+        "n_conflict_candidates": 2,
+        "in_tokens": 253,
+        "out_tokens": 9,
+        "wall_s": 3.7361834049224854
+      }
+    },
+    {
+      "id": "TC-A-0011",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 172,
+        "out_tokens": 9,
+        "wall_s": 1.4670360088348389
+      },
+      "D": {
+        "n_llm_calls": 3,
+        "n_conflict_candidates": 2,
+        "in_tokens": 263,
+        "out_tokens": 13,
+        "wall_s": 4.285346508026123
+      }
+    },
+    {
+      "id": "TC-A-0012",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 187,
+        "out_tokens": 13,
+        "wall_s": 1.5999796390533447
+      },
+      "D": {
+        "n_llm_calls": 2,
+        "n_conflict_candidates": 1,
+        "in_tokens": 227,
+        "out_tokens": 15,
+        "wall_s": 2.94197940826416
+      }
+    },
+    {
+      "id": "TC-A-0013",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 175,
+        "out_tokens": 9,
+        "wall_s": 0.733227014541626
+      },
+      "D": {
+        "n_llm_calls": 2,
+        "n_conflict_candidates": 1,
+        "in_tokens": 227,
+        "out_tokens": 11,
+        "wall_s": 2.95155668258667
+      }
+    },
+    {
+      "id": "TC-A-0014",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 177,
+        "out_tokens": 10,
+        "wall_s": 1.496971845626831
+      },
+      "D": {
+        "n_llm_calls": 3,
+        "n_conflict_candidates": 2,
+        "in_tokens": 269,
+        "out_tokens": 14,
+        "wall_s": 4.279109954833984
+      }
+    },
+    {
+      "id": "TC-A-0015",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 177,
+        "out_tokens": 10,
+        "wall_s": 1.6106517314910889
+      },
+      "D": {
+        "n_llm_calls": 3,
+        "n_conflict_candidates": 2,
+        "in_tokens": 273,
+        "out_tokens": 15,
+        "wall_s": 4.7505011558532715
+      }
+    },
+    {
+      "id": "TC-A-0016",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 193,
+        "out_tokens": 13,
+        "wall_s": 1.4602031707763672
+      },
+      "D": {
+        "n_llm_calls": 1,
+        "n_conflict_candidates": 0,
+        "in_tokens": 182,
+        "out_tokens": 13,
+        "wall_s": 1.4742047786712646
+      }
+    },
+    {
+      "id": "TC-A-0017",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 198,
+        "out_tokens": 12,
+        "wall_s": 1.1029078960418701
+      },
+      "D": {
+        "n_llm_calls": 2,
+        "n_conflict_candidates": 1,
+        "in_tokens": 226,
+        "out_tokens": 14,
+        "wall_s": 3.539381742477417
+      }
+    },
+    {
+      "id": "TC-A-0018",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 191,
+        "out_tokens": 11,
+        "wall_s": 1.5517094135284424
+      },
+      "D": {
+        "n_llm_calls": 2,
+        "n_conflict_candidates": 1,
+        "in_tokens": 233,
+        "out_tokens": 13,
+        "wall_s": 2.8081448078155518
+      }
+    },
+    {
+      "id": "TC-A-0019",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 187,
+        "out_tokens": 10,
+        "wall_s": 1.5142931938171387
+      },
+      "D": {
+        "n_llm_calls": 2,
+        "n_conflict_candidates": 1,
+        "in_tokens": 239,
+        "out_tokens": 12,
+        "wall_s": 2.2769694328308105
+      }
+    },
+    {
+      "id": "TC-A-0020",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 194,
+        "out_tokens": 10,
+        "wall_s": 1.5914156436920166
+      },
+      "D": {
+        "n_llm_calls": 2,
+        "n_conflict_candidates": 1,
+        "in_tokens": 245,
+        "out_tokens": 12,
+        "wall_s": 1.6427052021026611
+      }
+    },
+    {
+      "id": "TC-A-0021",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 184,
+        "out_tokens": 14,
+        "wall_s": 0.8520047664642334
+      },
+      "D": {
+        "n_llm_calls": 1,
+        "n_conflict_candidates": 0,
+        "in_tokens": 178,
+        "out_tokens": 14,
+        "wall_s": 1.4455986022949219
+      }
+    },
+    {
+      "id": "TC-A-0022",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 183,
+        "out_tokens": 14,
+        "wall_s": 1.4388959407806396
+      },
+      "D": {
+        "n_llm_calls": 1,
+        "n_conflict_candidates": 0,
+        "in_tokens": 192,
+        "out_tokens": 14,
+        "wall_s": 1.6289355754852295
+      }
+    },
+    {
+      "id": "TC-A-0023",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 180,
+        "out_tokens": 8,
+        "wall_s": 0.6333563327789307
+      },
+      "D": {
+        "n_llm_calls": 2,
+        "n_conflict_candidates": 1,
+        "in_tokens": 218,
+        "out_tokens": 10,
+        "wall_s": 2.190551519393921
+      }
+    },
+    {
+      "id": "TC-A-0024",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 181,
+        "out_tokens": 9,
+        "wall_s": 1.494765043258667
+      },
+      "D": {
+        "n_llm_calls": 1,
+        "n_conflict_candidates": 0,
+        "in_tokens": 195,
+        "out_tokens": 9,
+        "wall_s": 3.871797561645508
+      }
+    },
+    {
+      "id": "TC-A-0025",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 178,
+        "out_tokens": 10,
+        "wall_s": 1.6987900733947754
+      },
+      "D": {
+        "n_llm_calls": 2,
+        "n_conflict_candidates": 1,
+        "in_tokens": 223,
+        "out_tokens": 12,
+        "wall_s": 2.8650901317596436
+      }
+    },
+    {
+      "id": "TC-A-0026",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 173,
+        "out_tokens": 10,
+        "wall_s": 1.4186770915985107
+      },
+      "D": {
+        "n_llm_calls": 2,
+        "n_conflict_candidates": 1,
+        "in_tokens": 224,
+        "out_tokens": 12,
+        "wall_s": 2.8543496131896973
+      }
+    },
+    {
+      "id": "TC-A-0027",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 195,
+        "out_tokens": 10,
+        "wall_s": 1.6240296363830566
+      },
+      "D": {
+        "n_llm_calls": 2,
+        "n_conflict_candidates": 1,
+        "in_tokens": 234,
+        "out_tokens": 13,
+        "wall_s": 2.1255409717559814
+      }
+    },
+    {
+      "id": "TC-A-0028",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 182,
+        "out_tokens": 10,
+        "wall_s": 1.5240321159362793
+      },
+      "D": {
+        "n_llm_calls": 2,
+        "n_conflict_candidates": 1,
+        "in_tokens": 231,
+        "out_tokens": 12,
+        "wall_s": 2.4333972930908203
+      }
+    },
+    {
+      "id": "TC-A-0029",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 174,
+        "out_tokens": 10,
+        "wall_s": 1.4429941177368164
+      },
+      "D": {
+        "n_llm_calls": 7,
+        "n_conflict_candidates": 6,
+        "in_tokens": 433,
+        "out_tokens": 22,
+        "wall_s": 8.1879403591156
+      }
+    },
+    {
+      "id": "TC-A-0030",
+      "part": "A",
+      "A": {
+        "n_llm_calls": 1,
+        "in_tokens": 183,
+        "out_tokens": 12,
+        "wall_s": 1.7172365188598633
+      },
+      "D": {
+        "n_llm_calls": 2,
+        "n_conflict_candidates": 1,
+        "in_tokens": 230,
+        "out_tokens": 14,
+        "wall_s": 3.0976593494415283
+      }
+    }
+  ]
+}

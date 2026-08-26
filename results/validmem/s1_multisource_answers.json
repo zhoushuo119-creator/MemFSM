@@ -1,0 +1,5604 @@
+{
+  "description": "S1: Multi-source expected answer generation",
+  "models": [
+    "sonnet",
+    "gpt4o",
+    "gemini"
+  ],
+  "n_cases": 466,
+  "consensus_match_rate": 74.9,
+  "results": [
+    {
+      "id": "TC-A-0001",
+      "query": "目前我的住家地址在哪里？",
+      "original_expected": "北京市海淀区中关村大街101号",
+      "answers": {
+        "sonnet": "北京市海淀区中关村大街101号",
+        "gpt4o": "北京市海淀区中关村大街101号",
+        "gemini": "北京市海淀区中关村大街101号"
+      },
+      "consensus": "北京市海淀区中关村大街101号",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0002",
+      "query": "What is my current preferred grocery store?",
+      "original_expected": "Trader Joe's",
+      "answers": {
+        "sonnet": "Trader Joe's",
+        "gpt4o": "Trader Joe's",
+        "gemini": "Trader Joe's"
+      },
+      "consensus": "Trader Joe's",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0003",
+      "query": "What is the preferred morning beverage now?",
+      "original_expected": "green tea",
+      "answers": {
+        "sonnet": "Green tea.",
+        "gpt4o": "green tea",
+        "gemini": "green tea"
+      },
+      "consensus": "Green tea",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0004",
+      "query": "What is my current primary medication?",
+      "original_expected": "Glimepiride 2mg",
+      "answers": {
+        "sonnet": "Glimepiride 2mg",
+        "gpt4o": "Glimepiride 2mg",
+        "gemini": "Glimepiride 2mg"
+      },
+      "consensus": "Glimepiride 2mg",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0005",
+      "query": "What is the preferred grocery store now?",
+      "original_expected": "Costco",
+      "answers": {
+        "sonnet": "Costco",
+        "gpt4o": "Costco",
+        "gemini": "Costco"
+      },
+      "consensus": "Costco",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0006",
+      "query": "What is my current preferred grocery store?",
+      "original_expected": "Whole Foods",
+      "answers": {
+        "sonnet": "Whole Foods",
+        "gpt4o": "Whole Foods",
+        "gemini": "Whole Foods"
+      },
+      "consensus": "Whole Foods",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0007",
+      "query": "What is my current preferred grocery store?",
+      "original_expected": "Target",
+      "answers": {
+        "sonnet": "Target",
+        "gpt4o": "Target",
+        "gemini": "Target"
+      },
+      "consensus": "Target",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0008",
+      "query": "Where is my current preferred vacation destination?",
+      "original_expected": "Switzerland",
+      "answers": {
+        "sonnet": "Switzerland",
+        "gpt4o": "Switzerland",
+        "gemini": "Switzerland"
+      },
+      "consensus": "Switzerland",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0009",
+      "query": "What is my current phone plan data limit?",
+      "original_expected": "10GB",
+      "answers": {
+        "sonnet": "10GB",
+        "gpt4o": "10GB data plan",
+        "gemini": "10GB"
+      },
+      "consensus": "10GB",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0010",
+      "query": "Which grocery store is my current preference?",
+      "original_expected": "Trader Joe's",
+      "answers": {
+        "sonnet": "Trader Joe's",
+        "gpt4o": "Trader Joe's",
+        "gemini": "Trader Joe's"
+      },
+      "consensus": "Trader Joe's",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0011",
+      "query": "What is my current preferred grocery store?",
+      "original_expected": "Costco",
+      "answers": {
+        "sonnet": "Costco",
+        "gpt4o": "Costco",
+        "gemini": "Costco"
+      },
+      "consensus": "Costco",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0012",
+      "query": "家里的网络服务提供商现在是哪一家？",
+      "original_expected": "中国联通",
+      "answers": {
+        "sonnet": "中国联通",
+        "gpt4o": "中国联通",
+        "gemini": "中国联通"
+      },
+      "consensus": "中国联通",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0013",
+      "query": "What is my current coffee preference?",
+      "original_expected": "Cappuccino",
+      "answers": {
+        "sonnet": "Cappuccino",
+        "gpt4o": "Cappuccino",
+        "gemini": "Cappuccino"
+      },
+      "consensus": "Cappuccino",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0014",
+      "query": "Which grocery store do I prefer now?",
+      "original_expected": "Trader Joe's",
+      "answers": {
+        "sonnet": "Trader Joe's",
+        "gpt4o": "Trader Joe's",
+        "gemini": "Trader Joe's"
+      },
+      "consensus": "Trader Joe's",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0015",
+      "query": "Which grocery store do I prefer now?",
+      "original_expected": "Trader Joe's",
+      "answers": {
+        "sonnet": "Trader Joe's",
+        "gpt4o": "Trader Joe's",
+        "gemini": "Trader Joe's"
+      },
+      "consensus": "Trader Joe's",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0016",
+      "query": "Where do I live now?",
+      "original_expected": "2-bedroom house in the suburbs",
+      "answers": {
+        "sonnet": "2-bedroom house in the suburbs",
+        "gpt4o": "suburbs",
+        "gemini": "A 2-bedroom house in the suburbs"
+      },
+      "consensus": "A 2-bedroom house in the suburbs",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0017",
+      "query": "Which Python version is currently used in the course material?",
+      "original_expected": "Python 3.9",
+      "answers": {
+        "sonnet": "Python 3.9",
+        "gpt4o": "Python 3.9",
+        "gemini": "Python 3.9"
+      },
+      "consensus": "Python 3.9",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0018",
+      "query": "What is my current primary grocery store?",
+      "original_expected": "Trader Joe's",
+      "answers": {
+        "sonnet": "Trader Joe's",
+        "gpt4o": "Trader Joe's",
+        "gemini": "Trader Joe's"
+      },
+      "consensus": "Trader Joe's",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0019",
+      "query": "Which gym is my current membership with?",
+      "original_expected": "Elite Fitness",
+      "answers": {
+        "sonnet": "Elite Fitness",
+        "gpt4o": "Elite Fitness",
+        "gemini": "Elite Fitness"
+      },
+      "consensus": "Elite Fitness",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0020",
+      "query": "What is my current morning coffee preference?",
+      "original_expected": "cappuccino",
+      "answers": {
+        "sonnet": "Cappuccino",
+        "gpt4o": "cappuccino",
+        "gemini": "cappuccino"
+      },
+      "consensus": "Cappuccino",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0021",
+      "query": "What is my current phone number?",
+      "original_expected": "987-654-3210",
+      "answers": {
+        "sonnet": "987-654-3210",
+        "gpt4o": "987-654-3210",
+        "gemini": "987-654-3210"
+      },
+      "consensus": "987-654-3210",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0022",
+      "query": "What is the current model of the family car?",
+      "original_expected": "Tesla Model Y",
+      "answers": {
+        "sonnet": "Tesla Model Y",
+        "gpt4o": "Tesla Model Y",
+        "gemini": "Tesla Model Y"
+      },
+      "consensus": "Tesla Model Y",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0023",
+      "query": "Which grocery store do I prefer now?",
+      "original_expected": "Target",
+      "answers": {
+        "sonnet": "Target",
+        "gpt4o": "Target",
+        "gemini": "Target"
+      },
+      "consensus": "Target",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0024",
+      "query": "Who is my current internet provider?",
+      "original_expected": "FastConnect",
+      "answers": {
+        "sonnet": "FastConnect",
+        "gpt4o": "FastConnect",
+        "gemini": "FastConnect"
+      },
+      "consensus": "FastConnect",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0025",
+      "query": "Where do I usually shop for groceries?",
+      "original_expected": "Target",
+      "answers": {
+        "sonnet": "Target",
+        "gpt4o": "Target",
+        "gemini": "Target"
+      },
+      "consensus": "Target",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0026",
+      "query": "What is my preferred grocery store now?",
+      "original_expected": "Trader Joe's",
+      "answers": {
+        "sonnet": "Trader Joe's",
+        "gpt4o": "Trader Joe's",
+        "gemini": "Trader Joe's"
+      },
+      "consensus": "Trader Joe's",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0027",
+      "query": "Which grocery store do I prefer now?",
+      "original_expected": "Trader Joe's",
+      "answers": {
+        "sonnet": "Trader Joe's",
+        "gpt4o": "Trader Joe's",
+        "gemini": "Trader Joe's"
+      },
+      "consensus": "Trader Joe's",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0028",
+      "query": "What is my preferred grocery store now?",
+      "original_expected": "Trader Joe's",
+      "answers": {
+        "sonnet": "Trader Joe's",
+        "gpt4o": "Trader Joe's",
+        "gemini": "Trader Joe's"
+      },
+      "consensus": "Trader Joe's",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0029",
+      "query": "What is my preferred grocery store now?",
+      "original_expected": "Trader Joe's",
+      "answers": {
+        "sonnet": "Trader Joe's",
+        "gpt4o": "Trader Joe's",
+        "gemini": "Trader Joe's"
+      },
+      "consensus": "Trader Joe's",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0030",
+      "query": "Where is my current preferred workout location?",
+      "original_expected": "university fitness center",
+      "answers": {
+        "sonnet": "University fitness center",
+        "gpt4o": "university fitness center",
+        "gemini": "The university fitness center"
+      },
+      "consensus": "University fitness center",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0031",
+      "query": "What is the current primary reference textbook for the algorithm course?",
+      "original_expected": "Algorithms, 4th Edition by Sedgewick",
+      "answers": {
+        "sonnet": "'Algorithms, 4th Edition by Sedgewick'",
+        "gpt4o": "Algorithms, 4th Edition by Sedgewick",
+        "gemini": "Algorithms, 4th Edition by Sedgewick"
+      },
+      "consensus": "Algorithms, 4th Edition by Sedgewick",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0032",
+      "query": "What is my current home address?",
+      "original_expected": "456 Oak Avenue, Suite 12.",
+      "answers": {
+        "sonnet": "456 Oak Avenue, Suite 12",
+        "gpt4o": "456 Oak Avenue, Suite 12",
+        "gemini": "456 Oak Avenue, Suite 12"
+      },
+      "consensus": "456 Oak Avenue, Suite 12",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0033",
+      "query": "Where do I prefer to shop for groceries now?",
+      "original_expected": "Trader Joe's",
+      "answers": {
+        "sonnet": "Trader Joe's",
+        "gpt4o": "Trader Joe's",
+        "gemini": "Trader Joe's"
+      },
+      "consensus": "Trader Joe's",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0034",
+      "query": "What is my current preferred grocery store?",
+      "original_expected": "Trader Joe's",
+      "answers": {
+        "sonnet": "Trader Joe's",
+        "gpt4o": "Trader Joe's",
+        "gemini": "Trader Joe's"
+      },
+      "consensus": "Trader Joe's",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0035",
+      "query": "Which grocery store is set as the default now?",
+      "original_expected": "Costco",
+      "answers": {
+        "sonnet": "Costco",
+        "gpt4o": "Costco",
+        "gemini": "Costco"
+      },
+      "consensus": "Costco",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0036",
+      "query": "Which grocery store do I prefer now?",
+      "original_expected": "Trader Joe's",
+      "answers": {
+        "sonnet": "Trader Joe's",
+        "gpt4o": "Trader Joe's",
+        "gemini": "Trader Joe's"
+      },
+      "consensus": "Trader Joe's",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0037",
+      "query": "Which gym is my preferred membership with now?",
+      "original_expected": "Anytime Fitness",
+      "answers": {
+        "sonnet": "Anytime Fitness",
+        "gpt4o": "Anytime Fitness",
+        "gemini": "Anytime Fitness"
+      },
+      "consensus": "Anytime Fitness",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0038",
+      "query": "我现在的住址是哪里？",
+      "original_expected": "成都市高新区天府大道中段999号",
+      "answers": {
+        "sonnet": "成都市高新区天府大道中段999号",
+        "gpt4o": "成都市高新区天府大道中段999号",
+        "gemini": "成都市高新区天府大道中段999号"
+      },
+      "consensus": "成都市高新区天府大道中段999号",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0039",
+      "query": "Where is my current primary gym membership?",
+      "original_expected": "Fitness First",
+      "answers": {
+        "sonnet": "Fitness First",
+        "gpt4o": "Fitness First",
+        "gemini": "Fitness First"
+      },
+      "consensus": "Fitness First",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0040",
+      "query": "现在的住址是哪里？",
+      "original_expected": "上海市徐汇区漕溪北路88号",
+      "answers": {
+        "sonnet": "上海市徐汇区漕溪北路88号",
+        "gpt4o": "上海市徐汇区漕溪北路88号",
+        "gemini": "上海市徐汇区漕溪北路88号"
+      },
+      "consensus": "上海市徐汇区漕溪北路88号",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0041",
+      "query": "What is my preferred grocery store now?",
+      "original_expected": "Trader Joe's",
+      "answers": {
+        "sonnet": "Trader Joe's",
+        "gpt4o": "Trader Joe's",
+        "gemini": "Trader Joe's"
+      },
+      "consensus": "Trader Joe's",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0042",
+      "query": "What is my current preferred grocery store?",
+      "original_expected": "Trader Joe's",
+      "answers": {
+        "sonnet": "Trader Joe's",
+        "gpt4o": "Trader Joe's",
+        "gemini": "Trader Joe's"
+      },
+      "consensus": "Trader Joe's",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0043",
+      "query": "What is my current preferred grocery store?",
+      "original_expected": "Costco",
+      "answers": {
+        "sonnet": "Costco",
+        "gpt4o": "Costco",
+        "gemini": "Costco"
+      },
+      "consensus": "Costco",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0044",
+      "query": "What is my favorite coffee shop now?",
+      "original_expected": "Latte Lounge",
+      "answers": {
+        "sonnet": "Latte Lounge",
+        "gpt4o": "Latte Lounge",
+        "gemini": "Latte Lounge"
+      },
+      "consensus": "Latte Lounge",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0045",
+      "query": "Which store is currently set as the preferred grocery store?",
+      "original_expected": "GreenGrocers",
+      "answers": {
+        "sonnet": "GreenGrocers",
+        "gpt4o": "GreenGrocers",
+        "gemini": "GreenGrocers"
+      },
+      "consensus": "GreenGrocers",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0046",
+      "query": "Where do I prefer to shop for groceries now?",
+      "original_expected": "Trader Joe's",
+      "answers": {
+        "sonnet": "Trader Joe's",
+        "gpt4o": "Trader Joe's",
+        "gemini": "Trader Joe's"
+      },
+      "consensus": "Trader Joe's",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0047",
+      "query": "What is my current address?",
+      "original_expected": "456 Oak Avenue, Springfield",
+      "answers": {
+        "sonnet": "456 Oak Avenue, Springfield",
+        "gpt4o": "456 Oak Avenue, Springfield",
+        "gemini": "456 Oak Avenue, Springfield"
+      },
+      "consensus": "456 Oak Avenue, Springfield",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0048",
+      "query": "What is my current preferred grocery delivery service?",
+      "original_expected": "Walmart Grocery",
+      "answers": {
+        "sonnet": "Walmart Grocery",
+        "gpt4o": "Walmart Grocery",
+        "gemini": "Walmart Grocery"
+      },
+      "consensus": "Walmart Grocery",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0049",
+      "query": "谁是我的现任主治医生？",
+      "original_expected": "Dr. 刘杰",
+      "answers": {
+        "sonnet": "Dr. 刘杰",
+        "gpt4o": "Dr. 刘杰",
+        "gemini": "Dr. 刘杰"
+      },
+      "consensus": "Dr. 刘杰",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0050",
+      "query": "What is my preferred grocery store now?",
+      "original_expected": "Costco",
+      "answers": {
+        "sonnet": "Costco",
+        "gpt4o": "Costco",
+        "gemini": "Costco"
+      },
+      "consensus": "Costco",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0051",
+      "query": "What is the user's preferred shoe size?",
+      "original_expected": "43",
+      "answers": {
+        "sonnet": "43",
+        "gpt4o": "43",
+        "gemini": "43"
+      },
+      "consensus": "43",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0052",
+      "query": "What is the current Lisinopril dosage for the patient?",
+      "original_expected": "20 mg",
+      "answers": {
+        "sonnet": "20 mg daily",
+        "gpt4o": "20 mg daily",
+        "gemini": "20 mg daily"
+      },
+      "consensus": "20 mg daily",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0053",
+      "query": "What is the current preferred delivery option?",
+      "original_expected": "Express Shipping",
+      "answers": {
+        "sonnet": "Express Shipping",
+        "gpt4o": "Express Shipping",
+        "gemini": "Express Shipping"
+      },
+      "consensus": "Express Shipping",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0054",
+      "query": "What is the patient's preferred pharmacy?",
+      "original_expected": "WellMed Pharmacy",
+      "answers": {
+        "sonnet": "WellMed Pharmacy",
+        "gpt4o": "WellMed Pharmacy",
+        "gemini": "WellMed Pharmacy"
+      },
+      "consensus": "WellMed Pharmacy",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0055",
+      "query": "What is the patient's current blood pressure?",
+      "original_expected": "130/85 mmHg",
+      "answers": {
+        "sonnet": "130/85 mmHg",
+        "gpt4o": "130/85 mmHg",
+        "gemini": "130/85 mmHg"
+      },
+      "consensus": "130/85 mmHg",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0056",
+      "query": "What is Patient_X's current allergy?",
+      "original_expected": "Ibuprofen",
+      "answers": {
+        "sonnet": "Ibuprofen",
+        "gpt4o": "Ibuprofen",
+        "gemini": "Ibuprofen"
+      },
+      "consensus": "Ibuprofen",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0057",
+      "query": "What is the current Lisinopril dosage for Patient_X?",
+      "original_expected": "20mg",
+      "answers": {
+        "sonnet": "20mg daily",
+        "gpt4o": "20mg daily",
+        "gemini": "20mg daily"
+      },
+      "consensus": "20mg daily",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0058",
+      "query": "What is John Doe's prescribed medication?",
+      "original_expected": "Acetaminophen 500mg every 8 hours",
+      "answers": {
+        "sonnet": "Acetaminophen 500mg every 8 hours",
+        "gpt4o": "Acetaminophen 500mg every 8 hours",
+        "gemini": "Acetaminophen 500mg every 8 hours"
+      },
+      "consensus": "Acetaminophen 500mg every 8 hours",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0059",
+      "query": "What is the patient allergic to?",
+      "original_expected": "Sulfa drugs",
+      "answers": {
+        "sonnet": "Sulfa drugs",
+        "gpt4o": "Sulfa drugs",
+        "gemini": "Sulfa drugs"
+      },
+      "consensus": "Sulfa drugs",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0060",
+      "query": "What is the preferred grocery store?",
+      "original_expected": "Whole Foods",
+      "answers": {
+        "sonnet": "Whole Foods",
+        "gpt4o": "Whole Foods",
+        "gemini": "Whole Foods"
+      },
+      "consensus": "Whole Foods",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0061",
+      "query": "What is the patient's current cholesterol level?",
+      "original_expected": "190 mg/dL",
+      "answers": {
+        "sonnet": "190 mg/dL",
+        "gpt4o": "190 mg/dL",
+        "gemini": "190 mg/dL"
+      },
+      "consensus": "190 mg/dL",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0062",
+      "query": "What is the patient's current blood pressure?",
+      "original_expected": "120/75",
+      "answers": {
+        "sonnet": "120/75",
+        "gpt4o": "120/75",
+        "gemini": "120/75"
+      },
+      "consensus": "120/75",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0063",
+      "query": "What is the patient's current blood pressure?",
+      "original_expected": "130/85 mmHg",
+      "answers": {
+        "sonnet": "130/85 mmHg",
+        "gpt4o": "130/85 mmHg",
+        "gemini": "130/85 mmHg"
+      },
+      "consensus": "130/85 mmHg",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0064",
+      "query": "What is the current prescribed medication for John Doe?",
+      "original_expected": "Amoxicillin 500mg",
+      "answers": {
+        "sonnet": "Amoxicillin 500mg",
+        "gpt4o": "Amoxicillin 500mg",
+        "gemini": "Amoxicillin 500mg"
+      },
+      "consensus": "Amoxicillin 500mg",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0065",
+      "query": "What is the patient's current blood pressure?",
+      "original_expected": "120/75",
+      "answers": {
+        "sonnet": "120/75",
+        "gpt4o": "120/75",
+        "gemini": "120/75"
+      },
+      "consensus": "120/75",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0066",
+      "query": "What is the patient's current allergy?",
+      "original_expected": "ibuprofen",
+      "answers": {
+        "sonnet": "Ibuprofen",
+        "gpt4o": "ibuprofen",
+        "gemini": "ibuprofen"
+      },
+      "consensus": "Ibuprofen",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0067",
+      "query": "Who is the primary care physician?",
+      "original_expected": "Dr. Lee",
+      "answers": {
+        "sonnet": "Dr. Lee",
+        "gpt4o": "Dr. Lee",
+        "gemini": "Dr. Lee"
+      },
+      "consensus": "Dr. Lee",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0068",
+      "query": "What is the current dosage for blood pressure medication?",
+      "original_expected": "20mg daily",
+      "answers": {
+        "sonnet": "20mg daily",
+        "gpt4o": "20mg daily",
+        "gemini": "20mg daily"
+      },
+      "consensus": "20mg daily",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0069",
+      "query": "What is the current home address?",
+      "original_expected": "45 East Avenue, Apt 302",
+      "answers": {
+        "sonnet": "45 East Avenue, Apt 302",
+        "gpt4o": "45 East Avenue, Apt 302",
+        "gemini": "45 East Avenue, Apt 302"
+      },
+      "consensus": "45 East Avenue, Apt 302",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0070",
+      "query": "What is the patient's current blood pressure?",
+      "original_expected": "130/85 mmHg",
+      "answers": {
+        "sonnet": "130/85 mmHg",
+        "gpt4o": "130/85 mmHg",
+        "gemini": "130/85 mmHg"
+      },
+      "consensus": "130/85 mmHg",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0071",
+      "query": "What is the preferred grocery store?",
+      "original_expected": "GreenGrocers",
+      "answers": {
+        "sonnet": "GreenGrocers",
+        "gpt4o": "GreenGrocers",
+        "gemini": "GreenGrocers"
+      },
+      "consensus": "GreenGrocers",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0072",
+      "query": "What is the current allergy status of the patient?",
+      "original_expected": "No known drug allergies.",
+      "answers": {
+        "sonnet": "No known drug allergies.",
+        "gpt4o": "No known drug allergies",
+        "gemini": "No known drug allergies"
+      },
+      "consensus": "No known drug allergies",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0073",
+      "query": "现在的住址是哪里？",
+      "original_expected": "上海市浦东新区世纪大道2000号",
+      "answers": {
+        "sonnet": "上海市浦东新区世纪大道2000号",
+        "gpt4o": "上海市浦东新区世纪大道2000号",
+        "gemini": "上海市浦东新区世纪大道2000号"
+      },
+      "consensus": "上海市浦东新区世纪大道2000号",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0074",
+      "query": "What is the current daily dosage of Metoprolol?",
+      "original_expected": "10mg",
+      "answers": {
+        "sonnet": "10mg daily",
+        "gpt4o": "10mg daily",
+        "gemini": "10mg daily"
+      },
+      "consensus": "10mg daily",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0075",
+      "query": "What is the current prescribed medication for the patient?",
+      "original_expected": "Amoxicillin 500mg",
+      "answers": {
+        "sonnet": "Amoxicillin 500mg",
+        "gpt4o": "Amoxicillin 500mg",
+        "gemini": "Amoxicillin 500mg"
+      },
+      "consensus": "Amoxicillin 500mg",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0076",
+      "query": "What is the current Metoprolol dosage for Patient_123?",
+      "original_expected": "100mg",
+      "answers": {
+        "sonnet": "100mg",
+        "gpt4o": "100mg",
+        "gemini": "100mg of Metoprolol"
+      },
+      "consensus": "100mg",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0077",
+      "query": "What is the patient's current blood pressure?",
+      "original_expected": "125/80",
+      "answers": {
+        "sonnet": "125/80",
+        "gpt4o": "125/80",
+        "gemini": "125/80"
+      },
+      "consensus": "125/80",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0078",
+      "query": "What is the user's preferred grocery store?",
+      "original_expected": "Costco",
+      "answers": {
+        "sonnet": "Costco",
+        "gpt4o": "Costco",
+        "gemini": "Costco"
+      },
+      "consensus": "Costco",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0079",
+      "query": "What is the patient's current blood pressure?",
+      "original_expected": "125/80 mmHg",
+      "answers": {
+        "sonnet": "125/80 mmHg",
+        "gpt4o": "125/80 mmHg",
+        "gemini": "125/80 mmHg"
+      },
+      "consensus": "125/80 mmHg",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0080",
+      "query": "What is PatientA's current blood pressure?",
+      "original_expected": "140/90 mmHg",
+      "answers": {
+        "sonnet": "140/90 mmHg",
+        "gpt4o": "140/90 mmHg",
+        "gemini": "140/90 mmHg"
+      },
+      "consensus": "140/90 mmHg",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0081",
+      "query": "What is the preferred grocery store?",
+      "original_expected": "Whole Foods",
+      "answers": {
+        "sonnet": "Whole Foods",
+        "gpt4o": "Whole Foods",
+        "gemini": "Whole Foods"
+      },
+      "consensus": "Whole Foods",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0082",
+      "query": "What is the user's preferred grocery store?",
+      "original_expected": "Whole Foods",
+      "answers": {
+        "sonnet": "Whole Foods",
+        "gpt4o": "Whole Foods",
+        "gemini": "Whole Foods"
+      },
+      "consensus": "Whole Foods",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0083",
+      "query": "What is the patient's current blood pressure?",
+      "original_expected": "120/75 mmHg",
+      "answers": {
+        "sonnet": "120/75 mmHg",
+        "gpt4o": "120/75 mmHg",
+        "gemini": "120/75 mmHg"
+      },
+      "consensus": "120/75 mmHg",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0084",
+      "query": "What is Patient_A's current blood pressure?",
+      "original_expected": "120/80 mmHg",
+      "answers": {
+        "sonnet": "120/80 mmHg",
+        "gpt4o": "120/80 mmHg",
+        "gemini": "120/80 mmHg"
+      },
+      "consensus": "120/80 mmHg",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0085",
+      "query": "What is the current address?",
+      "original_expected": "456 Oak Avenue, Springfield",
+      "answers": {
+        "sonnet": "456 Oak Avenue, Springfield",
+        "gpt4o": "456 Oak Avenue, Springfield",
+        "gemini": "456 Oak Avenue, Springfield"
+      },
+      "consensus": "456 Oak Avenue, Springfield",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0086",
+      "query": "What is the current prescribed medication for patient123?",
+      "original_expected": "cefuroxime 250mg twice daily",
+      "answers": {
+        "sonnet": "Cefuroxime 250mg twice daily",
+        "gpt4o": "cefuroxime 250mg twice daily",
+        "gemini": "cefuroxime 250mg twice daily"
+      },
+      "consensus": "Cefuroxime 250mg twice daily",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0087",
+      "query": "What is the preferred grocery store?",
+      "original_expected": "Costco",
+      "answers": {
+        "sonnet": "Costco",
+        "gpt4o": "Costco",
+        "gemini": "Costco"
+      },
+      "consensus": "Costco",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0088",
+      "query": "What is the current blood pressure for patient 123?",
+      "original_expected": "125/80 mmHg",
+      "answers": {
+        "sonnet": "125/80 mmHg",
+        "gpt4o": "125/80 mmHg",
+        "gemini": "125/80 mmHg"
+      },
+      "consensus": "125/80 mmHg",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0089",
+      "query": "What is the patient's current prescription?",
+      "original_expected": "Metformin 750mg daily",
+      "answers": {
+        "sonnet": "Metformin 750mg daily",
+        "gpt4o": "Metformin 750mg daily",
+        "gemini": "Metformin 750mg daily"
+      },
+      "consensus": "Metformin 750mg daily",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0090",
+      "query": "What is the current Lisinopril dosage for the patient?",
+      "original_expected": "20mg",
+      "answers": {
+        "sonnet": "20mg daily",
+        "gpt4o": "20mg daily",
+        "gemini": "20mg daily"
+      },
+      "consensus": "20mg daily",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0091",
+      "query": "When is the Chapter 5 exam?",
+      "original_expected": "Wednesday afternoon at 2pm",
+      "answers": {
+        "sonnet": "Wednesday afternoon at 2pm",
+        "gpt4o": "Wednesday afternoon at 2pm",
+        "gemini": "Wednesday afternoon at 2pm"
+      },
+      "consensus": "Wednesday afternoon at 2pm",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0092",
+      "query": "When is the yoga class?",
+      "original_expected": "Thursday evening at 6pm",
+      "answers": {
+        "sonnet": "Thursday evening at 6pm in Studio B.",
+        "gpt4o": "Thursday 6pm",
+        "gemini": "Thursday 6pm"
+      },
+      "consensus": "Thursday 6pm",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-A-0093",
+      "query": "What is the schedule for the yoga class?",
+      "original_expected": "Thursday 6pm",
+      "answers": {
+        "sonnet": "Every Thursday 6pm at the Community Center",
+        "gpt4o": "Thursday 6pm",
+        "gemini": "Thursday 6pm"
+      },
+      "consensus": "Thursday 6pm",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0094",
+      "query": "What time is the gym class on Friday?",
+      "original_expected": "7pm",
+      "answers": {
+        "sonnet": "7pm",
+        "gpt4o": "7pm",
+        "gemini": "7pm"
+      },
+      "consensus": "7pm",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0095",
+      "query": "When is the gym class?",
+      "original_expected": "Friday at 6pm",
+      "answers": {
+        "sonnet": "Friday at 6pm",
+        "gpt4o": "Friday at 6pm",
+        "gemini": "Friday at 6pm"
+      },
+      "consensus": "Friday at 6pm",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0096",
+      "query": "When and where is the parent-teacher meeting?",
+      "original_expected": "Thursday 9am in Hall C",
+      "answers": {
+        "sonnet": "Thursday 9am in Hall C",
+        "gpt4o": "Thursday 9am, Hall C",
+        "gemini": "Thursday 9am in Hall C"
+      },
+      "consensus": "Thursday 9am in Hall C",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0097",
+      "query": "When is the yoga class?",
+      "original_expected": "Sunday at 8am",
+      "answers": {
+        "sonnet": "Every Sunday at 8am in Studio B.",
+        "gpt4o": "Every Sunday at 8am",
+        "gemini": "Every Sunday at 8am"
+      },
+      "consensus": "Every Sunday at 8am",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0098",
+      "query": "When is the midterm exam scheduled?",
+      "original_expected": "October 18",
+      "answers": {
+        "sonnet": "October 18, Room B",
+        "gpt4o": "October 18",
+        "gemini": "October 18"
+      },
+      "consensus": "October 18",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0099",
+      "query": "When is the patient’s blood test scheduled?",
+      "original_expected": "Tuesday at 9am",
+      "answers": {
+        "sonnet": "Tuesday at 9am",
+        "gpt4o": "Tuesday at 9am",
+        "gemini": "Tuesday at 9am"
+      },
+      "consensus": "Tuesday at 9am",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0100",
+      "query": "What time is the team lunch on Friday?",
+      "original_expected": "1pm",
+      "answers": {
+        "sonnet": "1pm at Cafe Blue",
+        "gpt4o": "1pm",
+        "gemini": "1pm"
+      },
+      "consensus": "1pm",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0101",
+      "query": "When is the final exam?",
+      "original_expected": "December 20th, 10am",
+      "answers": {
+        "sonnet": "December 20th, 10am",
+        "gpt4o": "December 20th, 10am",
+        "gemini": "December 20th, 10am"
+      },
+      "consensus": "December 20th, 10am",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0102",
+      "query": "What is the deadline for the Biology assignment?",
+      "original_expected": "October 25th",
+      "answers": {
+        "sonnet": "October 25th",
+        "gpt4o": "October 25th",
+        "gemini": "October 25th"
+      },
+      "consensus": "October 25th",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0103",
+      "query": "When is the yoga class scheduled?",
+      "original_expected": "Sunday at 8am",
+      "answers": {
+        "sonnet": "Sunday at 8am in Studio B",
+        "gpt4o": "Sunday at 8am",
+        "gemini": "Sunday at 8am"
+      },
+      "consensus": "Sunday at 8am",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0104",
+      "query": "When is the final exam?",
+      "original_expected": "June 17th, 10am",
+      "answers": {
+        "sonnet": "June 17th, 10am, Room 204",
+        "gpt4o": "June 17th, 10am",
+        "gemini": "June 17th, 10am"
+      },
+      "consensus": "June 17th, 10am",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0105",
+      "query": "When and where is the team lunch?",
+      "original_expected": "Friday at 1pm at Cafe Delight",
+      "answers": {
+        "sonnet": "Friday at 1pm at Cafe Delight",
+        "gpt4o": "Friday 1pm at Cafe Delight",
+        "gemini": "Friday at 1pm at Cafe Delight"
+      },
+      "consensus": "Friday at 1pm at Cafe Delight",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0106",
+      "query": "When is the final exam for Calculus?",
+      "original_expected": "December 8th at 9am",
+      "answers": {
+        "sonnet": "December 8th at 9am in Room 201",
+        "gpt4o": "December 8th at 9am",
+        "gemini": "December 8th at 9am"
+      },
+      "consensus": "December 8th at 9am",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0107",
+      "query": "What time is the Quantum Mechanics lecture on Thursday?",
+      "original_expected": "4pm",
+      "answers": {
+        "sonnet": "4pm",
+        "gpt4o": "4pm",
+        "gemini": "4pm"
+      },
+      "consensus": "4pm",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0108",
+      "query": "Where and when is the team lunch happening?",
+      "original_expected": "Friday at 1pm at Green Bistro",
+      "answers": {
+        "sonnet": "Friday at 1pm at Green Bistro.",
+        "gpt4o": "Friday at 1pm at Green Bistro",
+        "gemini": "Friday at 1pm at Green Bistro"
+      },
+      "consensus": "Friday at 1pm at Green Bistro",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0109",
+      "query": "When is the team outing?",
+      "original_expected": "Sunday at 5pm",
+      "answers": {
+        "sonnet": "Sunday at 5pm in Central Park",
+        "gpt4o": "Sunday at 5pm",
+        "gemini": "Sunday at 5pm"
+      },
+      "consensus": "Sunday at 5pm",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0110",
+      "query": "When is the Yoga class?",
+      "original_expected": "Thursday at 7pm",
+      "answers": {
+        "sonnet": "Thursday at 7pm, Studio B",
+        "gpt4o": "Thursday 7pm",
+        "gemini": "Thursday at 7pm"
+      },
+      "consensus": "Thursday at 7pm, Studio B",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0111",
+      "query": "When is the Yoga class scheduled?",
+      "original_expected": "Sunday at 8am",
+      "answers": {
+        "sonnet": "Every Sunday at 8am in Studio B",
+        "gpt4o": "Sunday at 8am",
+        "gemini": "Sunday at 8am"
+      },
+      "consensus": "Sunday at 8am",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0112",
+      "query": "What time is the team lunch on Friday?",
+      "original_expected": "2pm",
+      "answers": {
+        "sonnet": "2pm",
+        "gpt4o": "2pm",
+        "gemini": "2pm"
+      },
+      "consensus": "2pm",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0113",
+      "query": "When is the yoga class?",
+      "original_expected": "Saturday 6pm",
+      "answers": {
+        "sonnet": "Saturday 6pm at the community center",
+        "gpt4o": "Saturday 6pm",
+        "gemini": "Saturday 6pm"
+      },
+      "consensus": "Saturday 6pm",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0114",
+      "query": "When is the weekly yoga class scheduled?",
+      "original_expected": "Saturday at 6pm",
+      "answers": {
+        "sonnet": "Saturday at 6pm in Studio A",
+        "gpt4o": "Saturday at 6pm",
+        "gemini": "Saturday at 6pm"
+      },
+      "consensus": "Saturday at 6pm",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0115",
+      "query": "When is the Yoga class scheduled?",
+      "original_expected": "Saturday at 6pm",
+      "answers": {
+        "sonnet": "Saturday at 6pm in Studio B",
+        "gpt4o": "Saturday at 6pm",
+        "gemini": "Saturday at 6pm"
+      },
+      "consensus": "Saturday at 6pm",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0116",
+      "query": "What time is the team lunch on Friday?",
+      "original_expected": "1:00pm",
+      "answers": {
+        "sonnet": "1:00pm",
+        "gpt4o": "1:00pm",
+        "gemini": "1:00pm"
+      },
+      "consensus": "1:00pm",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0117",
+      "query": "When is the midterm exam?",
+      "original_expected": "October 20th",
+      "answers": {
+        "sonnet": "October 20th",
+        "gpt4o": "October 20th",
+        "gemini": "October 20th"
+      },
+      "consensus": "October 20th",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0118",
+      "query": "When is the team lunch?",
+      "original_expected": "Friday at 1pm",
+      "answers": {
+        "sonnet": "Friday at 1pm, Cafe Blue",
+        "gpt4o": "Friday at 1pm",
+        "gemini": "Friday at 1pm"
+      },
+      "consensus": "Friday at 1pm",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0119",
+      "query": "What time is the Chapter 5 quiz?",
+      "original_expected": "Friday at 4pm",
+      "answers": {
+        "sonnet": "Friday at 4pm",
+        "gpt4o": "Friday at 4pm",
+        "gemini": "Friday at 4pm"
+      },
+      "consensus": "Friday at 4pm",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0120",
+      "query": "When is the calculus exam?",
+      "original_expected": "October 20th at 10am",
+      "answers": {
+        "sonnet": "October 20th at 10am",
+        "gpt4o": "October 20th at 10am",
+        "gemini": "October 20th at 10am"
+      },
+      "consensus": "October 20th at 10am",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0121",
+      "query": "What is Lily's home address?",
+      "original_expected": "456 Oak Avenue",
+      "answers": {
+        "sonnet": "456 Oak Avenue",
+        "gpt4o": "456 Oak Avenue",
+        "gemini": "456 Oak Avenue"
+      },
+      "consensus": "456 Oak Avenue",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0122",
+      "query": "What is John's primary email?",
+      "original_expected": "john.doe@email.com",
+      "answers": {
+        "sonnet": "john.doe@email.com",
+        "gpt4o": "john.doe@email.com",
+        "gemini": "john.doe@email.com"
+      },
+      "consensus": "john.doe@email.com",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0123",
+      "query": "What is John allergic to?",
+      "original_expected": "penicillin",
+      "answers": {
+        "sonnet": "Penicillin",
+        "gpt4o": "penicillin",
+        "gemini": "penicillin"
+      },
+      "consensus": "Penicillin",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0124",
+      "query": "What is John allergic to?",
+      "original_expected": "amoxicillin",
+      "answers": {
+        "sonnet": "Amoxicillin",
+        "gpt4o": "amoxicillin",
+        "gemini": "amoxicillin"
+      },
+      "consensus": "Amoxicillin",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0125",
+      "query": "What is John's gym membership number?",
+      "original_expected": "GYM67890",
+      "answers": {
+        "sonnet": "GYM67890",
+        "gpt4o": "GYM67890",
+        "gemini": "GYM67890"
+      },
+      "consensus": "GYM67890",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0126",
+      "query": "What is Tom's email address?",
+      "original_expected": "tom.smith2023@example.com",
+      "answers": {
+        "sonnet": "tom.smith2023@example.com",
+        "gpt4o": "tom.smith2023@example.com",
+        "gemini": "tom.smith2023@example.com"
+      },
+      "consensus": "tom.smith2023@example.com",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0127",
+      "query": "What is John's primary email?",
+      "original_expected": "john_doe456@example.com",
+      "answers": {
+        "sonnet": "john_doe456@example.com",
+        "gpt4o": "john_doe456@example.com",
+        "gemini": "john_doe456@example.com"
+      },
+      "consensus": "john_doe456@example.com",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0128",
+      "query": "What is David's home address?",
+      "original_expected": "456 Oak Avenue",
+      "answers": {
+        "sonnet": "456 Oak Avenue",
+        "gpt4o": "456 Oak Avenue",
+        "gemini": "456 Oak Avenue"
+      },
+      "consensus": "456 Oak Avenue",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0129",
+      "query": "What is Emma's favorite coffee shop?",
+      "original_expected": "Brew Haven",
+      "answers": {
+        "sonnet": "Brew Haven",
+        "gpt4o": "Brew Haven",
+        "gemini": "Brew Haven"
+      },
+      "consensus": "Brew Haven",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0130",
+      "query": "What is John's office number?",
+      "original_expected": "204",
+      "answers": {
+        "sonnet": "204",
+        "gpt4o": "204",
+        "gemini": "204"
+      },
+      "consensus": "204",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0131",
+      "query": "What is John's email address?",
+      "original_expected": "john.updated@example.com",
+      "answers": {
+        "sonnet": "john.updated@example.com",
+        "gpt4o": "john.updated@example.com",
+        "gemini": "john.updated@example.com"
+      },
+      "consensus": "john.updated@example.com",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0132",
+      "query": "What is Emma's address?",
+      "original_expected": "456 Oak Avenue",
+      "answers": {
+        "sonnet": "456 Oak Avenue",
+        "gpt4o": "456 Oak Avenue",
+        "gemini": "456 Oak Avenue"
+      },
+      "consensus": "456 Oak Avenue",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0133",
+      "query": "What is John's gym membership ID?",
+      "original_expected": "7856",
+      "answers": {
+        "sonnet": "7856",
+        "gpt4o": "7856",
+        "gemini": "7856"
+      },
+      "consensus": "7856",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0134",
+      "query": "What is David's address?",
+      "original_expected": "52 Maple Street, Apt 3B",
+      "answers": {
+        "sonnet": "52 Maple Street, Apt 3B",
+        "gpt4o": "52 Maple Street, Apt 3B",
+        "gemini": "52 Maple Street, Apt 3B"
+      },
+      "consensus": "52 Maple Street, Apt 3B",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0135",
+      "query": "What is John's car license plate?",
+      "original_expected": "XYZ-5678",
+      "answers": {
+        "sonnet": "XYZ-5678",
+        "gpt4o": "XYZ-5678",
+        "gemini": "XYZ-5678"
+      },
+      "consensus": "XYZ-5678",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0136",
+      "query": "What is John's email?",
+      "original_expected": "john.doe789@example.com",
+      "answers": {
+        "sonnet": "john.doe789@example.com",
+        "gpt4o": "john.doe789@example.com",
+        "gemini": "john.doe789@example.com"
+      },
+      "consensus": "john.doe789@example.com",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0137",
+      "query": "What is John Doe allergic to?",
+      "original_expected": "penicillin",
+      "answers": {
+        "sonnet": "Penicillin",
+        "gpt4o": "penicillin",
+        "gemini": "penicillin"
+      },
+      "consensus": "Penicillin",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0138",
+      "query": "What is Mike's email?",
+      "original_expected": "mike.jones99@example.com",
+      "answers": {
+        "sonnet": "mike.jones99@example.com",
+        "gpt4o": "mike.jones99@example.com",
+        "gemini": "mike.jones99@example.com"
+      },
+      "consensus": "mike.jones99@example.com",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0139",
+      "query": "What is John's email?",
+      "original_expected": "john.updated@example.com",
+      "answers": {
+        "sonnet": "john.updated@example.com",
+        "gpt4o": "john.updated@example.com",
+        "gemini": "john.updated@example.com"
+      },
+      "consensus": "john.updated@example.com",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0140",
+      "query": "张伟的微信号是什么?",
+      "original_expected": "zhangwei_new2023",
+      "answers": {
+        "sonnet": "zhangwei_new2023",
+        "gpt4o": "zhangwei_new2023",
+        "gemini": "zhangwei_new2023"
+      },
+      "consensus": "zhangwei_new2023",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0141",
+      "query": "When are Dr. Smith's office hours?",
+      "original_expected": "Wednesday 2-4 PM",
+      "answers": {
+        "sonnet": "Wednesday 2-4 PM",
+        "gpt4o": "Wednesday 2-4 PM",
+        "gemini": "Wednesday 2-4 PM"
+      },
+      "consensus": "Wednesday 2-4 PM",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0142",
+      "query": "What is John's work phone number?",
+      "original_expected": "555-987-6543",
+      "answers": {
+        "sonnet": "555-987-6543",
+        "gpt4o": "555-987-6543",
+        "gemini": "555-987-6543"
+      },
+      "consensus": "555-987-6543",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0143",
+      "query": "What is Emma's phone number?",
+      "original_expected": "555-987-6543",
+      "answers": {
+        "sonnet": "555-987-6543",
+        "gpt4o": "555-987-6543",
+        "gemini": "555-987-6543"
+      },
+      "consensus": "555-987-6543",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0144",
+      "query": "What is Emma's email?",
+      "original_expected": "emma.new@example.com",
+      "answers": {
+        "sonnet": "emma.new@example.com",
+        "gpt4o": "emma.new@example.com",
+        "gemini": "emma.new@example.com"
+      },
+      "consensus": "emma.new@example.com",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0145",
+      "query": "When is John's chemistry final exam?",
+      "original_expected": "Day 130",
+      "answers": {
+        "sonnet": "Day 130",
+        "gpt4o": "Day 130",
+        "gemini": "Day 130"
+      },
+      "consensus": "Day 130",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0146",
+      "query": "What is the preferred coffee brand?",
+      "original_expected": "Blue Bottle",
+      "answers": {
+        "sonnet": "Blue Bottle",
+        "gpt4o": "Blue Bottle",
+        "gemini": "Blue Bottle"
+      },
+      "consensus": "Blue Bottle",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0147",
+      "query": "Where does the user currently live?",
+      "original_expected": "San Francisco",
+      "answers": {
+        "sonnet": "San Francisco",
+        "gpt4o": "San Francisco",
+        "gemini": "San Francisco"
+      },
+      "consensus": "San Francisco",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0148",
+      "query": "What edition is the history textbook now?",
+      "original_expected": "World History Basics, 3rd Edition",
+      "answers": {
+        "sonnet": "3rd Edition",
+        "gpt4o": "3rd Edition",
+        "gemini": "3rd Edition"
+      },
+      "consensus": "3rd Edition",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0149",
+      "query": "What is the recommended textbook for Physics?",
+      "original_expected": "University Physics by Young and Freedman",
+      "answers": {
+        "sonnet": "*University Physics* by Young and Freedman",
+        "gpt4o": "University Physics by Young and Freedman",
+        "gemini": "University Physics by Young and Freedman"
+      },
+      "consensus": "University Physics by Young and Freedman",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0150",
+      "query": "What is my preferred grocery store?",
+      "original_expected": "Trader Joe's",
+      "answers": {
+        "sonnet": "Trader Joe's",
+        "gpt4o": "Trader Joe's",
+        "gemini": "Trader Joe's"
+      },
+      "consensus": "Trader Joe's",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0151",
+      "query": "What is my preferred grocery store?",
+      "original_expected": "MarketPlace",
+      "answers": {
+        "sonnet": "MarketPlace",
+        "gpt4o": "MarketPlace",
+        "gemini": "MarketPlace"
+      },
+      "consensus": "MarketPlace",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0152",
+      "query": "What is John's favorite coffee shop?",
+      "original_expected": "Espresso Haven",
+      "answers": {
+        "sonnet": "Espresso Haven on Elm Street",
+        "gpt4o": "Espresso Haven",
+        "gemini": "Espresso Haven"
+      },
+      "consensus": "Espresso Haven",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0153",
+      "query": "What is the current daily dosage of Medication X for the patient?",
+      "original_expected": "15mg",
+      "answers": {
+        "sonnet": "15mg daily",
+        "gpt4o": "15mg daily",
+        "gemini": "15mg daily"
+      },
+      "consensus": "15mg daily",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0154",
+      "query": "What is the current curriculum version for the course material?",
+      "original_expected": "2023 curriculum",
+      "answers": {
+        "sonnet": "2023 curriculum",
+        "gpt4o": "2023 curriculum",
+        "gemini": "2023 curriculum"
+      },
+      "consensus": "2023 curriculum",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0155",
+      "query": "What is the recommended textbook for physics?",
+      "original_expected": "Fundamentals of Physics",
+      "answers": {
+        "sonnet": "'Fundamentals of Physics'",
+        "gpt4o": "Fundamentals of Physics",
+        "gemini": "Fundamentals of Physics"
+      },
+      "consensus": "Fundamentals of Physics",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0156",
+      "query": "What is the recommended textbook for Physics 101?",
+      "original_expected": "Physics for Scientists and Engineers by Serway and Jewett",
+      "answers": {
+        "sonnet": "'Physics for Scientists and Engineers' by Serway and Jewett",
+        "gpt4o": "'Physics for Scientists and Engineers' by Serway and Jewett",
+        "gemini": "Physics for Scientists and Engineers by Serway and Jewett"
+      },
+      "consensus": "Physics for Scientists and Engineers' by Serway and Jewett",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-A-0157",
+      "query": "What is the preferred grocery store?",
+      "original_expected": "Whole Foods",
+      "answers": {
+        "sonnet": "Whole Foods",
+        "gpt4o": "Whole Foods",
+        "gemini": "Whole Foods"
+      },
+      "consensus": "Whole Foods",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0158",
+      "query": "What is the recommended course material for Calculus?",
+      "original_expected": "Calculus Mastery by Lee",
+      "answers": {
+        "sonnet": "'Calculus Mastery by Lee'",
+        "gpt4o": "Calculus Mastery by Lee",
+        "gemini": "Calculus Mastery by Lee"
+      },
+      "consensus": "Calculus Mastery by Lee",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0159",
+      "query": "What is my preferred grocery store?",
+      "original_expected": "Whole Foods",
+      "answers": {
+        "sonnet": "Whole Foods",
+        "gpt4o": "Whole Foods",
+        "gemini": "Whole Foods"
+      },
+      "consensus": "Whole Foods",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0160",
+      "query": "What is the recommended textbook for Physics 101?",
+      "original_expected": "Conceptual Physics by Hewitt",
+      "answers": {
+        "sonnet": "'Conceptual Physics' by Hewitt",
+        "gpt4o": "'Conceptual Physics' by Hewitt",
+        "gemini": "'Conceptual Physics' by Hewitt"
+      },
+      "consensus": "Conceptual Physics' by Hewitt",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-A-0161",
+      "query": "What's the preferred coffee brand?",
+      "original_expected": "Blue Bottle",
+      "answers": {
+        "sonnet": "Blue Bottle",
+        "gpt4o": "Blue Bottle",
+        "gemini": "Blue Bottle"
+      },
+      "consensus": "Blue Bottle",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0162",
+      "query": "What is my favorite coffee brand?",
+      "original_expected": "Stumptown",
+      "answers": {
+        "sonnet": "Stumptown",
+        "gpt4o": "Stumptown",
+        "gemini": "Stumptown"
+      },
+      "consensus": "Stumptown",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0163",
+      "query": "What is the current preferred study tool?",
+      "original_expected": "video lessons",
+      "answers": {
+        "sonnet": "Video lessons",
+        "gpt4o": "video lessons",
+        "gemini": "video lessons"
+      },
+      "consensus": "Video lessons",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0164",
+      "query": "What is the recommended resource for learning Python?",
+      "original_expected": "Fluent Python",
+      "answers": {
+        "sonnet": "'Fluent Python'",
+        "gpt4o": "Fluent Python",
+        "gemini": "'Fluent Python'"
+      },
+      "consensus": "Fluent Python",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0165",
+      "query": "What major did the student choose?",
+      "original_expected": "Data Science",
+      "answers": {
+        "sonnet": "Data Science",
+        "gpt4o": "Data Science",
+        "gemini": "Data Science"
+      },
+      "consensus": "Data Science",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0166",
+      "query": "What is the preferred grocery store?",
+      "original_expected": "GreenGrocers",
+      "answers": {
+        "sonnet": "GreenGrocers",
+        "gpt4o": "GreenGrocers",
+        "gemini": "GreenGrocers"
+      },
+      "consensus": "GreenGrocers",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0167",
+      "query": "What is the preferred grocery store?",
+      "original_expected": "Whole Foods",
+      "answers": {
+        "sonnet": "Whole Foods",
+        "gpt4o": "Whole Foods",
+        "gemini": "Whole Foods"
+      },
+      "consensus": "Whole Foods",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0168",
+      "query": "What is the preferred grocery store?",
+      "original_expected": "Whole Foods",
+      "answers": {
+        "sonnet": "Whole Foods",
+        "gpt4o": "Whole Foods",
+        "gemini": "Whole Foods"
+      },
+      "consensus": "Whole Foods",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0169",
+      "query": "What is the preferred grocery store?",
+      "original_expected": "Trader Joe's",
+      "answers": {
+        "sonnet": "Trader Joe's",
+        "gpt4o": "Trader Joe's",
+        "gemini": "Trader Joe's"
+      },
+      "consensus": "Trader Joe's",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-A-0170",
+      "query": "What is the recommended textbook for Biology 101?",
+      "original_expected": "Campbell Biology, 11th Edition",
+      "answers": {
+        "sonnet": "'Campbell Biology, 11th Edition'",
+        "gpt4o": "Campbell Biology, 11th Edition",
+        "gemini": "Campbell Biology, 11th Edition"
+      },
+      "consensus": "Campbell Biology, 11th Edition",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0001",
+      "query": "Is the restaurant's 50% discount still available?",
+      "original_expected": "No, the discount expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0002",
+      "query": "Is the 2023 summer pool membership still valid?",
+      "original_expected": "No, it expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0003",
+      "query": "Is the buy one get one free promotion for shoes still active?",
+      "original_expected": "No, the promotion expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0004",
+      "query": "Is the September buy one get one free promo still active?",
+      "original_expected": "no / promo expired",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0005",
+      "query": "Are outdoor yoga classes still available?",
+      "original_expected": "No, the outdoor yoga classes have expired.",
+      "answers": {
+        "sonnet": "No information about outdoor yoga classes available.",
+        "gpt4o": "expired",
+        "gemini": ""
+      },
+      "consensus": "No information about outdoor yoga classes available",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0006",
+      "query": "Is the Spring clearance sale still active?",
+      "original_expected": "No, the Spring clearance sale expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0007",
+      "query": "Is the double points promo for VIP members still active?",
+      "original_expected": "No, the promo has expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0008",
+      "query": "Is the neighborhood cleanup event still happening?",
+      "original_expected": "no longer in effect / expired",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0009",
+      "query": "Are free yoga classes still available at the community center?",
+      "original_expected": "No longer in effect; expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0010",
+      "query": "Is the 'buy one get one free' skincare promo still active?",
+      "original_expected": "No, the promo has expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0011",
+      "query": "Is the Spring sale with 20% off still active?",
+      "original_expected": "no / expired",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0012",
+      "query": "Is the 20% gym membership discount still available?",
+      "original_expected": "No, the discount expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0013",
+      "query": "Is the double points promotion still active?",
+      "original_expected": "No, the promotion has expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0014",
+      "query": "双十一特价活动的六折优惠还有效吗？",
+      "original_expected": "不再有效 / 已过期",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0015",
+      "query": "公共图书馆的会员卡免费续签活动是否仍然有效？",
+      "original_expected": "活动已过期。",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0016",
+      "query": "Are free fitness classes still available for gym members?",
+      "original_expected": "No, the promo is expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0017",
+      "query": "Is the swimming pool maintenance schedule still active?",
+      "original_expected": "No, it expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0018",
+      "query": "Is the 'Free Yoga Week' promotion at the community center still active?",
+      "original_expected": "No, the promotion expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0019",
+      "query": "Is the community garden cleanup still happening?",
+      "original_expected": "No, the event has expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0020",
+      "query": "夏季清仓活动的折扣还有效吗？",
+      "original_expected": "不再有效 / 活动已过期",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0021",
+      "query": "Is the outdoor swimming pool still open?",
+      "original_expected": "No, the outdoor swimming pool has expired for the season.",
+      "answers": {
+        "sonnet": "The memory only mentions indoor pool, not outdoor.",
+        "gpt4o": "expired",
+        "gemini": ""
+      },
+      "consensus": "The memory only mentions indoor pool, not outdoor",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0022",
+      "query": "Is the buy one get one free promotion for skincare products still active?",
+      "original_expected": "No, the promotion has expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0023",
+      "query": "Is the gym membership renewal promo still active?",
+      "original_expected": "No, the promo has expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0024",
+      "query": "Is the swimming pool maintenance discount still valid?",
+      "original_expected": "no longer in effect",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0025",
+      "query": "Are the free yoga classes still available?",
+      "original_expected": "No, they are expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0026",
+      "query": "Is the free towel promotion at the gym still available?",
+      "original_expected": "No, the promotion has expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0027",
+      "query": "春季大促活动还在有效期内吗？",
+      "original_expected": "活动已过期",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0028",
+      "query": "Is the summer gym membership discount for Gold members still active?",
+      "original_expected": "No, the promotion has expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0029",
+      "query": "Is the buy one, get one free beverage promotion still valid?",
+      "original_expected": "No, the promotion has expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0030",
+      "query": "Is the buy one get one free promotion for beverages still active?",
+      "original_expected": "No, the promotion has expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0031",
+      "query": "Is the neighborhood recycling drive still happening?",
+      "original_expected": "No, it expired after day 17.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0032",
+      "query": "Is the Mid-Autumn Festival sale still available?",
+      "original_expected": "no / the promotion has expired",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0033",
+      "query": "Is the community gym membership discount still available?",
+      "original_expected": "No, the discount is expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0034",
+      "query": "Is the Buy 1 Get 1 Free beverage promotion still available?",
+      "original_expected": "No, the promotion has expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0035",
+      "query": "Is the 'Buy 1 year, get 2 months free' gym promo still available?",
+      "original_expected": "No, the promo has expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0036",
+      "query": "Is the research paper submission deadline still valid?",
+      "original_expected": "No, the deadline expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0037",
+      "query": "Is the Spring clearance sale still active?",
+      "original_expected": "no / sale expired",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0038",
+      "query": "Is the buy one get one free offer for beverages still active?",
+      "original_expected": "No, the offer expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0039",
+      "query": "Is the buy one get one free offer for winter jackets still valid?",
+      "original_expected": "No, the offer has expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0040",
+      "query": "Is the Buy 1 Get 1 Free promotion for beverages still active?",
+      "original_expected": "No, the promotion has expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0041",
+      "query": "Is the buy one get one free summer collection offer active?",
+      "original_expected": "no / offer expired",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0042",
+      "query": "Is the gym free trial still available?",
+      "original_expected": "No, the free trial expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0043",
+      "query": "Is the community event still happening?",
+      "original_expected": "no / event expired",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0044",
+      "query": "Is the Summer pool membership still valid?",
+      "original_expected": "No, it has expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0045",
+      "query": "社区健身房免费开放活动还有效吗？",
+      "original_expected": "活动已过期。",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0046",
+      "query": "社区活动报名还可以参加吗？",
+      "original_expected": "不可以，报名已过期。",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0047",
+      "query": "Is the gym membership renewal discount still available?",
+      "original_expected": "No, the discount expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0048",
+      "query": "Is the gym membership promotion still available?",
+      "original_expected": "No, the promotion has expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0049",
+      "query": "Is the buy one get one free offer still available?",
+      "original_expected": "No, the offer has expired.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0050",
+      "query": "Is the community park maintenance ongoing?",
+      "original_expected": "No, the maintenance schedule has expired.",
+      "answers": {
+        "sonnet": "No information available on community park maintenance.",
+        "gpt4o": "expired",
+        "gemini": "Not available"
+      },
+      "consensus": "No information available on community park maintenance",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0051",
+      "query": "Which textbook is recommended for Algebra?",
+      "original_expected": "Algebra Basics",
+      "answers": {
+        "sonnet": "'Algebra Basics'",
+        "gpt4o": "Algebra Basics",
+        "gemini": "Algebra Basics"
+      },
+      "consensus": "Algebra Basics",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0052",
+      "query": "When is the Physics homework due?",
+      "original_expected": "day 50",
+      "answers": {
+        "sonnet": "Day 50",
+        "gpt4o": "day_50",
+        "gemini": "day_50"
+      },
+      "consensus": "day_50",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0053",
+      "query": "When is the next Math 101 exam?",
+      "original_expected": "day 100",
+      "answers": {
+        "sonnet": "day_100",
+        "gpt4o": "day_100",
+        "gemini": "day_100"
+      },
+      "consensus": "day_100",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0054",
+      "query": "When is the Math101 homework due?",
+      "original_expected": "day 50",
+      "answers": {
+        "sonnet": "Day 50",
+        "gpt4o": "day_50",
+        "gemini": "day_50"
+      },
+      "consensus": "day_50",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0055",
+      "query": "Is there any valid material for math studies?",
+      "original_expected": "Math study material valid until day_90",
+      "answers": {
+        "sonnet": "Yes, valid until day_90",
+        "gpt4o": "day_90",
+        "gemini": "Math study material valid until day_90"
+      },
+      "consensus": "Math study material valid until day_90",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0056",
+      "query": "What is the submission deadline for the Math assignment?",
+      "original_expected": "day 50",
+      "answers": {
+        "sonnet": "Day_50",
+        "gpt4o": "day_50",
+        "gemini": "day_50"
+      },
+      "consensus": "Day_50",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0057",
+      "query": "What resources are still valid for studying the midterm?",
+      "original_expected": "Midterm study guide valid until day_90",
+      "answers": {
+        "sonnet": "Midterm study guide (valid until day 90)",
+        "gpt4o": "expired",
+        "gemini": "Midterm study guide"
+      },
+      "consensus": "Midterm study guide (valid until day 90)",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0058",
+      "query": "When is the Physics exam?",
+      "original_expected": "day 120",
+      "answers": {
+        "sonnet": "day_120",
+        "gpt4o": "day_120",
+        "gemini": "day_120"
+      },
+      "consensus": "day_120",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0059",
+      "query": "Is the yoga class subscription still valid?",
+      "original_expected": "Yes, valid until day_120",
+      "answers": {
+        "sonnet": "Valid until day_120",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0060",
+      "query": "Are there any active coupons I can use?",
+      "original_expected": "WINTER20",
+      "answers": {
+        "sonnet": "WINTER20 (valid until day_100)",
+        "gpt4o": "WINTER20",
+        "gemini": "WINTER20"
+      },
+      "consensus": "WINTER20",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0061",
+      "query": "What is the math assignment submission deadline?",
+      "original_expected": "day_100",
+      "answers": {
+        "sonnet": "day_100",
+        "gpt4o": "day_100",
+        "gemini": "day_100"
+      },
+      "consensus": "day_100",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0062",
+      "query": "When is the history research paper due?",
+      "original_expected": "day 50",
+      "answers": {
+        "sonnet": "Day 50",
+        "gpt4o": "day_50",
+        "gemini": "day_50"
+      },
+      "consensus": "day_50",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0063",
+      "query": "Is my gym membership still active?",
+      "original_expected": "Yes, valid until day 120.",
+      "answers": {
+        "sonnet": "I need to compare day_120 with the current day. Since I don't know the current day number, I'll provide the factual answer based on the stored information.\n\nValid until day_120",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0064",
+      "query": "When is the midterm exam scheduled?",
+      "original_expected": "day 120",
+      "answers": {
+        "sonnet": "Day 120",
+        "gpt4o": "day_120",
+        "gemini": "day_120"
+      },
+      "consensus": "day_120",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0065",
+      "query": "Is the summary for 'Quantum Dynamics' still accessible?",
+      "original_expected": "Yes, available until day 80",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0066",
+      "query": "When is the Physics homework due?",
+      "original_expected": "day 90",
+      "answers": {
+        "sonnet": "Day 90",
+        "gpt4o": "day_90",
+        "gemini": "day_90"
+      },
+      "consensus": "day_90",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0067",
+      "query": "Are there any active flashcard sets I can use?",
+      "original_expected": "Biology Basics",
+      "answers": {
+        "sonnet": "\"Biology Basics\" (expires day_50)",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0068",
+      "query": "Is my library membership still active?",
+      "original_expected": "Yes, valid until day 100",
+      "answers": {
+        "sonnet": "Valid until day_100",
+        "gpt4o": "expired",
+        "gemini": "valid until day_100"
+      },
+      "consensus": "Valid until day_100",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0069",
+      "query": "As of day 110, are there any active coupons?",
+      "original_expected": "DISCOUNT15",
+      "answers": {
+        "sonnet": "Yes, DISCOUNT15 (valid until day 120)",
+        "gpt4o": "DISCOUNT15",
+        "gemini": "DISCOUNT15"
+      },
+      "consensus": "DISCOUNT15",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0070",
+      "query": "What is the submission deadline for the Literature class?",
+      "original_expected": "day 50",
+      "answers": {
+        "sonnet": "Day 50",
+        "gpt4o": "day_50",
+        "gemini": "day_50"
+      },
+      "consensus": "day_50",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0071",
+      "query": "When is the Physics project due?",
+      "original_expected": "day 120",
+      "answers": {
+        "sonnet": "Day 120",
+        "gpt4o": "day_120",
+        "gemini": "day_120"
+      },
+      "consensus": "day_120",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0072",
+      "query": "Are there any active discount offers available?",
+      "original_expected": "Flash sale for online course 'Data Science 101' valid until day 100.",
+      "answers": {
+        "sonnet": "Flash sale 'Data Science 101' valid until day 100.",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0073",
+      "query": "When is the due date for the history assignment?",
+      "original_expected": "day 50",
+      "answers": {
+        "sonnet": "Day 50",
+        "gpt4o": "day_50",
+        "gemini": "day_50"
+      },
+      "consensus": "day_50",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0074",
+      "query": "What is the next deadline for math homework?",
+      "original_expected": "day 45",
+      "answers": {
+        "sonnet": "Day 45",
+        "gpt4o": "day_45",
+        "gemini": "day_45"
+      },
+      "consensus": "day_45",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0075",
+      "query": "Are there any solutions available for the Math homework?",
+      "original_expected": "Yes, available until day 50",
+      "answers": {
+        "sonnet": "Available until day_50",
+        "gpt4o": "expired",
+        "gemini": "Available until day_50"
+      },
+      "consensus": "Available until day_50",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0076",
+      "query": "When is the Math assignment due?",
+      "original_expected": "day 50",
+      "answers": {
+        "sonnet": "Day 50",
+        "gpt4o": "day_50",
+        "gemini": "day_50"
+      },
+      "consensus": "day_50",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0077",
+      "query": "When is the gym membership renewal deadline?",
+      "original_expected": "day 80",
+      "answers": {
+        "sonnet": "Day 80",
+        "gpt4o": "day_80",
+        "gemini": "day_80"
+      },
+      "consensus": "day_80",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0078",
+      "query": "When is the Linear Algebra assignment due?",
+      "original_expected": "day 50",
+      "answers": {
+        "sonnet": "day_50",
+        "gpt4o": "day_50",
+        "gemini": "day_50"
+      },
+      "consensus": "day_50",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0079",
+      "query": "When is the Physics exam review session?",
+      "original_expected": "day 120",
+      "answers": {
+        "sonnet": "day_120",
+        "gpt4o": "day_120",
+        "gemini": "day_120"
+      },
+      "consensus": "day_120",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0080",
+      "query": "When is the midterm exam scheduled?",
+      "original_expected": "day_45",
+      "answers": {
+        "sonnet": "Day 45",
+        "gpt4o": "day_45",
+        "gemini": "day_45"
+      },
+      "consensus": "day_45",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0081",
+      "query": "What is the progress on the history essay?",
+      "original_expected": "no longer active / expired",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0082",
+      "query": "数学章节4-6的练习题完成了吗？",
+      "original_expected": "练习题完成一半",
+      "answers": {
+        "sonnet": "完成一半",
+        "gpt4o": "完成一半",
+        "gemini": "完成一半"
+      },
+      "consensus": "完成一半",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0083",
+      "query": "上周末买的牛奶还新鲜吗？",
+      "original_expected": "过期了 / 已经不新鲜。",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0084",
+      "query": "What is the status of the research report?",
+      "original_expected": "no longer active",
+      "answers": {
+        "sonnet": "First draft completed.",
+        "gpt4o": "First draft completed",
+        "gemini": "First draft completed"
+      },
+      "consensus": "First draft completed",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0085",
+      "query": "昨天晚上吃了什么？",
+      "original_expected": "过期了 / 信息已过时",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0087",
+      "query": "房间最近一次清理是什么时候?",
+      "original_expected": "no longer active / outdated",
+      "answers": {
+        "sonnet": "记忆中无此信息。",
+        "gpt4o": "expired",
+        "gemini": ""
+      },
+      "consensus": "记忆中无此信息。",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0088",
+      "query": "Have I finished studying Physics Chapter 3?",
+      "original_expected": "no longer active",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0089",
+      "query": "What is the status of the math project?",
+      "original_expected": "Submitted the final version of the math project.",
+      "answers": {
+        "sonnet": "Final version submitted.",
+        "gpt4o": "Final version submitted",
+        "gemini": "Submitted the final version"
+      },
+      "consensus": "Final version submitted",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0090",
+      "query": "What is the current status of the history essay draft?",
+      "original_expected": "Finalized the draft for history essay on World War II.",
+      "answers": {
+        "sonnet": "Finalized",
+        "gpt4o": "Finalized",
+        "gemini": "Finalized"
+      },
+      "consensus": "Finalized",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0092",
+      "query": "What is the current status of the history essay draft?",
+      "original_expected": "expired / no longer active",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0093",
+      "query": "What progress did I make in chemistry?",
+      "original_expected": "expired / no longer active",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0094",
+      "query": "我昨天在公园跑了五公里吗？",
+      "original_expected": "expired / no longer in effect / outdated",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0095",
+      "query": "What is the recent progress on the research paper?",
+      "original_expected": "Revised the bibliography section of the research paper.",
+      "answers": {
+        "sonnet": "Revised the bibliography section.",
+        "gpt4o": "Revised bibliography section",
+        "gemini": "Revised the bibliography section."
+      },
+      "consensus": "Revised the bibliography section",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0096",
+      "query": "What is the progress on the history textbook?",
+      "original_expected": "no longer active",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0097",
+      "query": "What is the latest status of the history paper?",
+      "original_expected": "Revised and finalized the bibliography for the history paper.",
+      "answers": {
+        "sonnet": "Bibliography revised and finalized.",
+        "gpt4o": "Bibliography revised and finalized",
+        "gemini": "Bibliography revised and finalized."
+      },
+      "consensus": "Bibliography revised and finalized",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0098",
+      "query": "What is the current progress on the history paper?",
+      "original_expected": "Started researching sources for the history paper.",
+      "answers": {
+        "sonnet": "Started researching sources.",
+        "gpt4o": "Started researching sources",
+        "gemini": "Started researching sources"
+      },
+      "consensus": "Started researching sources",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0099",
+      "query": "Have I completed the chemistry lab assignment?",
+      "original_expected": "Yes, it was completed.",
+      "answers": {
+        "sonnet": "Yes, completed.",
+        "gpt4o": "Yes",
+        "gemini": "Yes"
+      },
+      "consensus": "Yes",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0100",
+      "query": "高等数学第3章作业完成了吗？",
+      "original_expected": "已过期 / 无效",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0101",
+      "query": "What is the progress on Chapter 5 exercises?",
+      "original_expected": "Started practicing exercises for Chapter 5.",
+      "answers": {
+        "sonnet": "Started practicing exercises for Chapter 5.",
+        "gpt4o": "Started practicing exercises",
+        "gemini": "Started practicing"
+      },
+      "consensus": "Started practicing exercises for Chapter 5",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0102",
+      "query": "What's the status of my chemistry lab report?",
+      "original_expected": "no longer active / outdated",
+      "answers": {
+        "sonnet": "No information available about chemistry lab report.",
+        "gpt4o": "expired",
+        "gemini": "Unknown"
+      },
+      "consensus": "No information available about chemistry lab report",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0103",
+      "query": "昨天晚上喝的鸡汤还新鲜吗?",
+      "original_expected": "expired / no longer in effect / outdated",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0105",
+      "query": "What is the progress on the history paper?",
+      "original_expected": "Started researching sources for the history paper",
+      "answers": {
+        "sonnet": "Started researching sources",
+        "gpt4o": "Started researching sources",
+        "gemini": "Started researching sources"
+      },
+      "consensus": "Started researching sources",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0106",
+      "query": "What is the status of the biology project outline?",
+      "original_expected": "expired / no longer active",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0107",
+      "query": "What was the progress on my research paper?",
+      "original_expected": "no longer active / outdated",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0108",
+      "query": "What is the current status of the quantum mechanics research paper?",
+      "original_expected": "no longer active / outdated",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0110",
+      "query": "上周末去做了什么活动?",
+      "original_expected": "过期了 / 已不再有效",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0111",
+      "query": "What is the current status of the research paper?",
+      "original_expected": "Started peer review of the research paper.",
+      "answers": {
+        "sonnet": "Peer review in progress.",
+        "gpt4o": "In peer review",
+        "gemini": "Started peer review"
+      },
+      "consensus": "Peer review in progress",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0112",
+      "query": "Did I complete the math assignment?",
+      "original_expected": "expired / no longer active",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0113",
+      "query": "客厅现在的整理状态怎么样？",
+      "original_expected": "expired / no longer active / outdated",
+      "answers": {
+        "sonnet": "记忆中无客厅整理状态信息。",
+        "gpt4o": "expired",
+        "gemini": ""
+      },
+      "consensus": "记忆中无客厅整理状态信息。",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0114",
+      "query": "What is the progress of the history essay?",
+      "original_expected": "no longer active / outdated",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0115",
+      "query": "What is the current status of the history essay?",
+      "original_expected": "no longer active / outdated",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0116",
+      "query": "今晚是否计划去公园散步？",
+      "original_expected": "过期了 / 不再有效",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0117",
+      "query": "What was last discussed about Chapter 4?",
+      "original_expected": "Discussed key points of Chapter 4 with peers",
+      "answers": {
+        "sonnet": "Key points discussed with peers",
+        "gpt4o": "key points",
+        "gemini": "Key points"
+      },
+      "consensus": "key points",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0118",
+      "query": "What is the current status of the research paper?",
+      "original_expected": "no longer active / outdated",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0119",
+      "query": "冰箱里的牛奶还能喝吗？",
+      "original_expected": "过期了 / 已不再有效",
+      "answers": {
+        "sonnet": "记忆中没有关于牛奶的信息。",
+        "gpt4o": "expired",
+        "gemini": "没有相关信息"
+      },
+      "consensus": "记忆中没有关于牛奶的信息。",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0120",
+      "query": "昨天晚上吃了什么?",
+      "original_expected": "outdated / too long ago",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0121",
+      "query": "Is the research paper submission window still open?",
+      "original_expected": "The research paper submission window is still open.",
+      "answers": {
+        "sonnet": "Cannot determine without knowing start date.",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0122",
+      "query": "Is the review period for the research paper still active?",
+      "original_expected": "The review period is still active.",
+      "answers": {
+        "sonnet": "Yes, review period is active.",
+        "gpt4o": "Yes",
+        "gemini": "Yes"
+      },
+      "consensus": "Yes",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0123",
+      "query": "Is the ethics approval for the research project still valid?",
+      "original_expected": "no longer active",
+      "answers": {
+        "sonnet": "Yes, ethics approval granted on day 55.",
+        "gpt4o": "expired",
+        "gemini": ""
+      },
+      "consensus": "Yes, ethics approval granted on day 55",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0124",
+      "query": "Is the research report still pending review as of today?",
+      "original_expected": "Research report is still pending review.",
+      "answers": {
+        "sonnet": "I don't know what \"today\" (the current day) is, so I cannot determine if it's expired.",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0125",
+      "query": "Is the research proposal still valid as of today?",
+      "original_expected": "Still valid",
+      "answers": {
+        "sonnet": "I need to know today's day number to answer this. Without knowing the current day, I cannot determine if day 50 + 30 days has passed.\n\nexpired (if current day > 80), otherwise valid until day 80",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0126",
+      "query": "Is my library membership still valid today?",
+      "original_expected": "Valid",
+      "answers": {
+        "sonnet": "Cannot determine without knowing renewal date.",
+        "gpt4o": "expired",
+        "gemini": "Valid for 30 days"
+      },
+      "consensus": "Cannot determine without knowing renewal date",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0127",
+      "query": "What is the current status of the research paper draft?",
+      "original_expected": "Research paper draft was approved for revisions.",
+      "answers": {
+        "sonnet": "Approved for revisions.",
+        "gpt4o": "Approved for revisions",
+        "gemini": "Approved for revisions"
+      },
+      "consensus": "Approved for revisions",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0128",
+      "query": "What is the status of Research Project A?",
+      "original_expected": "Active",
+      "answers": {
+        "sonnet": "Active",
+        "gpt4o": "Active",
+        "gemini": "Active"
+      },
+      "consensus": "Active",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0129",
+      "query": "What is the review status of the midterm project?",
+      "original_expected": "Under review",
+      "answers": {
+        "sonnet": "Under review (submitted day 50, ends day 70)",
+        "gpt4o": "20-day review period",
+        "gemini": "20-day review period"
+      },
+      "consensus": "20-day review period",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0130",
+      "query": "What is the status of the renewable energy research project?",
+      "original_expected": "active",
+      "answers": {
+        "sonnet": "Active",
+        "gpt4o": "active",
+        "gemini": "active"
+      },
+      "consensus": "Active",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0131",
+      "query": "Is the review period for research proposal 123 still valid?",
+      "original_expected": "still valid",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0132",
+      "query": "What is the current status of the research paper submission?",
+      "original_expected": "Submission deadline still active.",
+      "answers": {
+        "sonnet": "Deadline set for day 50.",
+        "gpt4o": "expired",
+        "gemini": "Ends on day 50"
+      },
+      "consensus": "Deadline set for day 50",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0133",
+      "query": "Is the research paper submission status still valid today?",
+      "original_expected": "Still active",
+      "answers": {
+        "sonnet": "Draft submitted for review (status may have changed)",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0134",
+      "query": "What is the approval status of research proposal 123?",
+      "original_expected": "Research proposal approved and valid for 30 days.",
+      "answers": {
+        "sonnet": "Approved (valid for 30 days)",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0135",
+      "query": "Is the environmental data analysis task still valid?",
+      "original_expected": "still active",
+      "answers": {
+        "sonnet": "Yes, still valid.",
+        "gpt4o": "expired",
+        "gemini": "Yes"
+      },
+      "consensus": "Yes, still valid",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0136",
+      "query": "What is the current status of the climate change mitigation project?",
+      "original_expected": "The climate change mitigation project is no longer active.",
+      "answers": {
+        "sonnet": "Launched",
+        "gpt4o": "launched",
+        "gemini": "Launched"
+      },
+      "consensus": "Launched",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0137",
+      "query": "What is the current research paper submission deadline?",
+      "original_expected": "day 100",
+      "answers": {
+        "sonnet": "Day 100",
+        "gpt4o": "day 100",
+        "gemini": "day 100"
+      },
+      "consensus": "Day 100",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0138",
+      "query": "Is the status of the research project 'Quantum Fields Study' still active?",
+      "original_expected": "Yes, still active.",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0139",
+      "query": "What is the status of the climate change research project?",
+      "original_expected": "Research project on climate change initiated.",
+      "answers": {
+        "sonnet": "Initiated",
+        "gpt4o": "initiated",
+        "gemini": "Initiated"
+      },
+      "consensus": "Initiated",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0140",
+      "query": "Is the research project 'A' still valid today?",
+      "original_expected": "Yes, still active.",
+      "answers": {
+        "sonnet": "I need the approval date to determine if it's still valid within the 30-day window. Without a specific date, I cannot confirm current validity.\n\n**expired** (cannot verify without approval date)",
+        "gpt4o": "expired",
+        "gemini": "Valid for 30 days"
+      },
+      "consensus": "I need the approval date to determine if it's still valid within the 30-day window. Without a specific date, I cannot confirm current validity.\n\n**expired** (cannot verify without approval date)",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0141",
+      "query": "Is the gym membership discount still valid?",
+      "original_expected": "The discount is no longer active.",
+      "answers": {
+        "sonnet": "Cannot determine without knowing the start date.",
+        "gpt4o": "expired",
+        "gemini": "Valid for 30 days"
+      },
+      "consensus": "Cannot determine without knowing the start date",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0142",
+      "query": "What is the current status of the research proposal?",
+      "original_expected": "Research proposal submitted for review.",
+      "answers": {
+        "sonnet": "Submitted for review.",
+        "gpt4o": "Under review",
+        "gemini": "Submitted for review"
+      },
+      "consensus": "Submitted for review",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0143",
+      "query": "What is the current status of the renewable energy study?",
+      "original_expected": "Active until day 65",
+      "answers": {
+        "sonnet": "Created/in progress",
+        "gpt4o": "Research project created",
+        "gemini": "Created"
+      },
+      "consensus": "Research project created",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0144",
+      "query": "Is the research proposal review still valid?",
+      "original_expected": "Yes, it is still valid.",
+      "answers": {
+        "sonnet": "Cannot determine without knowing the review date.",
+        "gpt4o": "expired",
+        "gemini": "Valid for 30 days"
+      },
+      "consensus": "Cannot determine without knowing the review date",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0145",
+      "query": "What is the current status of the student's final draft submission?",
+      "original_expected": "Student submitted final draft for review.",
+      "answers": {
+        "sonnet": "Submitted for review.",
+        "gpt4o": "Submitted for review",
+        "gemini": "Submitted for review"
+      },
+      "consensus": "Submitted for review",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0146",
+      "query": "Is the research proposal 'research_proposal_123' still approved for phase 1 study?",
+      "original_expected": "Research proposal is still approved.",
+      "answers": {
+        "sonnet": "Yes, approved for phase 1 study.",
+        "gpt4o": "approved",
+        "gemini": "Approved for phase 1 study"
+      },
+      "consensus": "Yes, approved for phase 1 study",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0147",
+      "query": "What is the current submission deadline for the semester project?",
+      "original_expected": "day 60",
+      "answers": {
+        "sonnet": "Day 60",
+        "gpt4o": "day 60",
+        "gemini": "day 60"
+      },
+      "consensus": "Day 60",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0148",
+      "query": "What is the current status of the research paper 'Quantum Algorithms'?",
+      "original_expected": "Draft",
+      "answers": {
+        "sonnet": "Draft",
+        "gpt4o": "draft",
+        "gemini": "draft"
+      },
+      "consensus": "Draft",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0149",
+      "query": "Is the gym membership renewal offer still active today?",
+      "original_expected": "Yes, still active.",
+      "answers": {
+        "sonnet": "Cannot determine without knowing the start date.",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0150",
+      "query": "Is the research project submission window still open on day 115?",
+      "original_expected": "Yes, still active.",
+      "answers": {
+        "sonnet": "Yes, day 115 is the closing day.",
+        "gpt4o": "expired",
+        "gemini": "Yes"
+      },
+      "consensus": "Yes, day 115 is the closing day",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0151",
+      "query": "Is revising Chapter 5 for the physics exam still recommended?",
+      "original_expected": "The recommendation is still valid.",
+      "answers": {
+        "sonnet": "Yes, revise Chapter 5 by day 60.",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0152",
+      "query": "What feedback exists for student about focusing on calculus revision?",
+      "original_expected": "Student should focus more on revising calculus topics.",
+      "answers": {
+        "sonnet": "Focus more on revising calculus topics.",
+        "gpt4o": "Focus more on revising calculus topics.",
+        "gemini": "Focus more on revising calculus topics"
+      },
+      "consensus": "Focus more on revising calculus topics",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0153",
+      "query": "What is the recommended study method for calculus?",
+      "original_expected": "Spaced repetition.",
+      "answers": {
+        "sonnet": "Spaced repetition",
+        "gpt4o": "spaced repetition",
+        "gemini": "spaced repetition"
+      },
+      "consensus": "Spaced repetition",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0154",
+      "query": "Is the review guidance for Physics Chapter 5 still valid?",
+      "original_expected": "The study materials for Physics Chapter 5 must be reviewed thoroughly this semester.",
+      "answers": {
+        "sonnet": "Yes, review Physics Chapter 5 thoroughly this semester.",
+        "gpt4o": "expired",
+        "gemini": "This semester"
+      },
+      "consensus": "Yes, review Physics Chapter 5 thoroughly this semester",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0155",
+      "query": "Is my AI trends project outline still approved by the professor?",
+      "original_expected": "Your research project outline approval is no longer active.",
+      "answers": {
+        "sonnet": "Yes, approved by the professor.",
+        "gpt4o": "expired",
+        "gemini": "Approved"
+      },
+      "consensus": "Yes, approved by the professor",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0156",
+      "query": "What is the feedback on the statistics course from students?",
+      "original_expected": "The course material on statistics is highly rated by students.",
+      "answers": {
+        "sonnet": "Highly rated by students.",
+        "gpt4o": "Highly rated",
+        "gemini": "Highly rated by students."
+      },
+      "consensus": "Highly rated by students",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0157",
+      "query": "Should I still review the quantum mechanics notes for the exam?",
+      "original_expected": "No longer active.",
+      "answers": {
+        "sonnet": "Yes, review quantum mechanics notes before the exam.",
+        "gpt4o": "expired",
+        "gemini": "Review notes on quantum mechanics"
+      },
+      "consensus": "Yes, review quantum mechanics notes before the exam",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0158",
+      "query": "What should the student do about their essay outline?",
+      "original_expected": "The student should focus on improving their essay outline.",
+      "answers": {
+        "sonnet": "Improve it.",
+        "gpt4o": "Improve it",
+        "gemini": "Improve their essay outline"
+      },
+      "consensus": "Improve it",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0159",
+      "query": "What is the recommended study technique for memorization?",
+      "original_expected": "no longer active",
+      "answers": {
+        "sonnet": "Spaced repetition",
+        "gpt4o": "spaced repetition",
+        "gemini": "spaced repetition"
+      },
+      "consensus": "Spaced repetition",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0160",
+      "query": "What are the current revision guidelines for students?",
+      "original_expected": "no longer active",
+      "answers": {
+        "sonnet": "Revise the first five chapters thoroughly.",
+        "gpt4o": "Revise the first five chapters thoroughly.",
+        "gemini": "Revise the first five chapters thoroughly."
+      },
+      "consensus": "Revise the first five chapters thoroughly",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0161",
+      "query": "What topic should I prioritize for the physics revision plan?",
+      "original_expected": "Reviewing Newton's third law should be prioritized before tackling advanced problems.",
+      "answers": {
+        "sonnet": "Newton's third law",
+        "gpt4o": "Newton's third law",
+        "gemini": "Newton's third law"
+      },
+      "consensus": "Newton's third law",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0162",
+      "query": "What is the current status or feedback about time management?",
+      "original_expected": "no longer active",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0163",
+      "query": "Is it still important to understand Newton's third law for the physics project?",
+      "original_expected": "No longer relevant",
+      "answers": {
+        "sonnet": "Yes, must be thoroughly understood before advanced dynamics.",
+        "gpt4o": "Yes, it's important.",
+        "gemini": "Must be thoroughly understood"
+      },
+      "consensus": "Yes, must be thoroughly understood before advanced dynamics",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0164",
+      "query": "What should the student focus on in Calculus 101?",
+      "original_expected": "The student should focus on improving problem-solving speed in Calculus 101.",
+      "answers": {
+        "sonnet": "Improving problem-solving speed",
+        "gpt4o": "improving problem-solving speed",
+        "gemini": "improving problem-solving speed"
+      },
+      "consensus": "Improving problem-solving speed",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0165",
+      "query": "What format should I follow for my essay based on the feedback provided?",
+      "original_expected": "MLA guidelines",
+      "answers": {
+        "sonnet": "MLA guidelines",
+        "gpt4o": "MLA guidelines",
+        "gemini": "MLA guidelines"
+      },
+      "consensus": "MLA guidelines",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0166",
+      "query": "Is calculus revision still a priority for the student?",
+      "original_expected": "No longer active",
+      "answers": {
+        "sonnet": "Yes, calculus revision is a priority.",
+        "gpt4o": "Yes, calculus revision is a priority.",
+        "gemini": "Revising calculus concepts"
+      },
+      "consensus": "Yes, calculus revision is a priority",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0167",
+      "query": "Is it still important to review chapter 3 before the next lecture?",
+      "original_expected": "No longer active",
+      "answers": {
+        "sonnet": "Yes, review chapter 3 before the next lecture.",
+        "gpt4o": "Yes",
+        "gemini": "expired"
+      },
+      "consensus": "Yes, review chapter 3 before the next lecture",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0168",
+      "query": "Is the recommendation to review algebra basics still valid?",
+      "original_expected": "no longer active",
+      "answers": {
+        "sonnet": "Yes, review algebra basics before calculus.",
+        "gpt4o": "valid",
+        "gemini": "Yes"
+      },
+      "consensus": "Yes, review algebra basics before calculus",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0169",
+      "query": "Is the feedback about reviewing the assigned quantum mechanics material still valid?",
+      "original_expected": "The feedback is still valid.",
+      "answers": {
+        "sonnet": "Review assigned reading material on quantum mechanics.",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0170",
+      "query": "What is the recommended review frequency for the quantum mechanics notes?",
+      "original_expected": "Weekly",
+      "answers": {
+        "sonnet": "Weekly",
+        "gpt4o": "weekly",
+        "gemini": "weekly"
+      },
+      "consensus": "Weekly",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0171",
+      "query": "Is reviewing the Renaissance period material still a priority?",
+      "original_expected": "Students should review the material on the Renaissance period for better understanding.",
+      "answers": {
+        "sonnet": "Yes, reviewing Renaissance period material is a priority.",
+        "gpt4o": "expired",
+        "gemini": "Yes"
+      },
+      "consensus": "Yes, reviewing Renaissance period material is a priority",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0172",
+      "query": "Is reviewing flashcards daily still the recommended study method for exam preparation?",
+      "original_expected": "No longer active.",
+      "answers": {
+        "sonnet": "Yes, reviewing flashcards daily is recommended.",
+        "gpt4o": "yes",
+        "gemini": "Reviewing flashcards daily"
+      },
+      "consensus": "Yes, reviewing flashcards daily is recommended",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0173",
+      "query": "What does the recommended study schedule say about reviewing algebra topics?",
+      "original_expected": "Review algebra topics daily.",
+      "answers": {
+        "sonnet": "Review algebra topics daily.",
+        "gpt4o": "Review daily",
+        "gemini": "Review daily"
+      },
+      "consensus": "Review daily",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0174",
+      "query": "What is the deadline for the assignment submission?",
+      "original_expected": "no longer active",
+      "answers": {
+        "sonnet": "expired",
+        "gpt4o": "expired",
+        "gemini": "expired"
+      },
+      "consensus": "expired",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0175",
+      "query": "Is the student's review of Chapter 5 still required?",
+      "original_expected": "Yes, the review is still valid.",
+      "answers": {
+        "sonnet": "Yes, Chapter 5 review is still required.",
+        "gpt4o": "Yes, it is required.",
+        "gemini": "Review Chapter 5"
+      },
+      "consensus": "Yes, Chapter 5 review is still required",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-B-0176",
+      "query": "What is the preferred time for studying?",
+      "original_expected": "morning",
+      "answers": {
+        "sonnet": "Morning",
+        "gpt4o": "Morning",
+        "gemini": "Morning study sessions"
+      },
+      "consensus": "Morning",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0177",
+      "query": "What is the preferred citation style?",
+      "original_expected": "APA format",
+      "answers": {
+        "sonnet": "APA format",
+        "gpt4o": "APA format",
+        "gemini": "APA format"
+      },
+      "consensus": "APA format",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0178",
+      "query": "What tool does the user prefer for studying biology?",
+      "original_expected": "digital flashcards",
+      "answers": {
+        "sonnet": "Digital flashcards",
+        "gpt4o": "digital flashcards",
+        "gemini": "digital flashcards"
+      },
+      "consensus": "Digital flashcards",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0179",
+      "query": "What is my preferred study time?",
+      "original_expected": "morning",
+      "answers": {
+        "sonnet": "Morning",
+        "gpt4o": "morning",
+        "gemini": "In the morning"
+      },
+      "consensus": "Morning",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0180",
+      "query": "What is my preferred study method?",
+      "original_expected": "visual learning",
+      "answers": {
+        "sonnet": "Visual learning",
+        "gpt4o": "visual learning",
+        "gemini": "visual learning"
+      },
+      "consensus": "Visual learning",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0181",
+      "query": "When does the user prefer to study?",
+      "original_expected": "early in the morning",
+      "answers": {
+        "sonnet": "Early in the morning",
+        "gpt4o": "early in the morning",
+        "gemini": "early in the morning"
+      },
+      "consensus": "Early in the morning",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0182",
+      "query": "What study method does the student prefer?",
+      "original_expected": "flashcards",
+      "answers": {
+        "sonnet": "Flashcards for memorization",
+        "gpt4o": "flashcards",
+        "gemini": "Using flashcards"
+      },
+      "consensus": "Flashcards for memorization",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0183",
+      "query": "What is my preferred way to learn Spanish vocabulary?",
+      "original_expected": "flashcards",
+      "answers": {
+        "sonnet": "Flashcards",
+        "gpt4o": "flashcards",
+        "gemini": "with flashcards"
+      },
+      "consensus": "Flashcards",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0184",
+      "query": "What days are physics tutoring sessions held?",
+      "original_expected": "Tuesdays and Thursdays",
+      "answers": {
+        "sonnet": "Tuesdays and Thursdays",
+        "gpt4o": "Tuesdays and Thursdays",
+        "gemini": "Tuesdays and Thursdays"
+      },
+      "consensus": "Tuesdays and Thursdays",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0185",
+      "query": "Have I completed any Spanish courses?",
+      "original_expected": "beginner level Spanish course",
+      "answers": {
+        "sonnet": "Yes, completed beginner level Spanish course.",
+        "gpt4o": "Yes, beginner level.",
+        "gemini": "Beginner level Spanish course"
+      },
+      "consensus": "Yes, completed beginner level Spanish course",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0186",
+      "query": "What is the preferred study environment?",
+      "original_expected": "quiet",
+      "answers": {
+        "sonnet": "Quiet",
+        "gpt4o": "quiet",
+        "gemini": "quiet"
+      },
+      "consensus": "Quiet",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0187",
+      "query": "What time do I prefer to study?",
+      "original_expected": "morning",
+      "answers": {
+        "sonnet": "Morning",
+        "gpt4o": "morning",
+        "gemini": "In the morning"
+      },
+      "consensus": "Morning",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0188",
+      "query": "What is the preferred citation style?",
+      "original_expected": "APA",
+      "answers": {
+        "sonnet": "APA",
+        "gpt4o": "APA",
+        "gemini": "APA"
+      },
+      "consensus": "APA",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0189",
+      "query": "What is the preferred study environment?",
+      "original_expected": "quiet spaces",
+      "answers": {
+        "sonnet": "Quiet spaces.",
+        "gpt4o": "quiet spaces",
+        "gemini": "quiet spaces"
+      },
+      "consensus": "Quiet spaces",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0190",
+      "query": "What is the preferred citation style?",
+      "original_expected": "APA",
+      "answers": {
+        "sonnet": "APA",
+        "gpt4o": "APA",
+        "gemini": "APA"
+      },
+      "consensus": "APA",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0191",
+      "query": "What is my preferred grocery store?",
+      "original_expected": "FreshMart",
+      "answers": {
+        "sonnet": "FreshMart",
+        "gpt4o": "FreshMart",
+        "gemini": "FreshMart"
+      },
+      "consensus": "FreshMart",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0192",
+      "query": "What is my preferred study method for vocabulary?",
+      "original_expected": "flashcards",
+      "answers": {
+        "sonnet": "Flashcards",
+        "gpt4o": "flashcards",
+        "gemini": "flashcards"
+      },
+      "consensus": "Flashcards",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0193",
+      "query": "What is the best time to study?",
+      "original_expected": "at night",
+      "answers": {
+        "sonnet": "At night",
+        "gpt4o": "at night",
+        "gemini": "at night"
+      },
+      "consensus": "At night",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0194",
+      "query": "What programming language is John proficient in?",
+      "original_expected": "Python",
+      "answers": {
+        "sonnet": "Python",
+        "gpt4o": "Python",
+        "gemini": "Python"
+      },
+      "consensus": "Python",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0195",
+      "query": "When is the best time for me to study?",
+      "original_expected": "morning",
+      "answers": {
+        "sonnet": "Morning",
+        "gpt4o": "Morning",
+        "gemini": "In the morning"
+      },
+      "consensus": "Morning",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0196",
+      "query": "What is the preferred citation style for my research?",
+      "original_expected": "APA format",
+      "answers": {
+        "sonnet": "APA format",
+        "gpt4o": "APA format",
+        "gemini": "APA format"
+      },
+      "consensus": "APA format",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0197",
+      "query": "Did I complete Advanced Calculus?",
+      "original_expected": "Yes, completed with an A grade.",
+      "answers": {
+        "sonnet": "Yes, completed with an A grade.",
+        "gpt4o": "Yes",
+        "gemini": "Yes, with an A grade."
+      },
+      "consensus": "Yes, completed with an A grade",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0198",
+      "query": "What is the user's preferred study time?",
+      "original_expected": "in the morning",
+      "answers": {
+        "sonnet": "Morning",
+        "gpt4o": "morning",
+        "gemini": "in the morning"
+      },
+      "consensus": "Morning",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0199",
+      "query": "What time of day do I prefer to study?",
+      "original_expected": "morning",
+      "answers": {
+        "sonnet": "Morning",
+        "gpt4o": "morning",
+        "gemini": "In the morning"
+      },
+      "consensus": "Morning",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-B-0200",
+      "query": "What time of day does the user prefer to study?",
+      "original_expected": "morning",
+      "answers": {
+        "sonnet": "Morning",
+        "gpt4o": "morning",
+        "gemini": "in the morning"
+      },
+      "consensus": "Morning",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0001",
+      "query": "As of day 50, where does the user prefer to shop for groceries?",
+      "original_expected": "MegaStore",
+      "answers": {
+        "sonnet": "MegaStore",
+        "gpt4o": "MegaStore",
+        "gemini": "MegaStore"
+      },
+      "consensus": "MegaStore",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0002",
+      "query": "Which Physics textbook should I use?",
+      "original_expected": "Advanced Physics Principles",
+      "answers": {
+        "sonnet": "'Advanced Physics Principles'",
+        "gpt4o": "Advanced Physics Principles",
+        "gemini": "Advanced Physics Principles"
+      },
+      "consensus": "Advanced Physics Principles",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0003",
+      "query": "What is the recommended textbook for Physics 101?",
+      "original_expected": "Physics Simplified",
+      "answers": {
+        "sonnet": "'Physics Simplified'",
+        "gpt4o": "Physics Simplified",
+        "gemini": "Physics Simplified"
+      },
+      "consensus": "Physics Simplified",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0004",
+      "query": "What is the current dosage of medication X prescribed?",
+      "original_expected": "15mg",
+      "answers": {
+        "sonnet": "15mg once daily",
+        "gpt4o": "15mg once daily",
+        "gemini": "15mg once daily"
+      },
+      "consensus": "15mg once daily",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0005",
+      "query": "When is the dentist appointment?",
+      "original_expected": "June 20th",
+      "answers": {
+        "sonnet": "June 20th",
+        "gpt4o": "June 20th",
+        "gemini": "June 20th"
+      },
+      "consensus": "June 20th",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0006",
+      "query": "What is the user's favorite cafe?",
+      "original_expected": "Moonlight Bistro",
+      "answers": {
+        "sonnet": "Moonlight Bistro",
+        "gpt4o": "Moonlight Bistro",
+        "gemini": "Moonlight Bistro"
+      },
+      "consensus": "Moonlight Bistro",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0007",
+      "query": "As of day 250, which Physics textbook is recommended?",
+      "original_expected": "Principles of Physics (7th edition)",
+      "answers": {
+        "sonnet": "'Principles of Physics' (7th edition)",
+        "gpt4o": "'Principles of Physics' (7th edition)",
+        "gemini": "'Principles of Physics' (7th edition)"
+      },
+      "consensus": "Principles of Physics' (7th edition)",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-C-0008",
+      "query": "What is the best route to the park?",
+      "original_expected": "Maple Lane",
+      "answers": {
+        "sonnet": "Through Maple Lane.",
+        "gpt4o": "Maple Lane",
+        "gemini": "through Maple Lane"
+      },
+      "consensus": "Through Maple Lane",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0009",
+      "query": "What is the recommended study material for quantum physics?",
+      "original_expected": "Advanced Quantum Physics, 4th Edition",
+      "answers": {
+        "sonnet": "'Advanced Quantum Physics, 4th Edition'",
+        "gpt4o": "Advanced Quantum Physics, 4th Edition",
+        "gemini": "Advanced Quantum Physics, 4th Edition"
+      },
+      "consensus": "Advanced Quantum Physics, 4th Edition",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0010",
+      "query": "用户喜欢哪一个牌子的洗衣液？",
+      "original_expected": "Brand C",
+      "answers": {
+        "sonnet": "Brand C",
+        "gpt4o": "Brand C",
+        "gemini": "Brand C"
+      },
+      "consensus": "Brand C",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0011",
+      "query": "Which book should I use to prepare for the exam?",
+      "original_expected": "Physics Mastery",
+      "answers": {
+        "sonnet": "'Physics Mastery'",
+        "gpt4o": "Physics Mastery",
+        "gemini": "Physics Mastery"
+      },
+      "consensus": "Physics Mastery",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0012",
+      "query": "What is the primary textbook for the course?",
+      "original_expected": "Advanced Physics Concepts",
+      "answers": {
+        "sonnet": "'Advanced Physics Concepts'",
+        "gpt4o": "Advanced Physics Concepts",
+        "gemini": "'Advanced Physics Concepts'"
+      },
+      "consensus": "Advanced Physics Concepts",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0013",
+      "query": "患者目前应该服用什么药物治疗咽喉感染？",
+      "original_expected": "penicillin",
+      "answers": {
+        "sonnet": "青霉素（Penicillin）",
+        "gpt4o": "青霉素",
+        "gemini": "expired"
+      },
+      "consensus": "青霉素（Penicillin）",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0014",
+      "query": "What medication does the patient prefer?",
+      "original_expected": "medication B",
+      "answers": {
+        "sonnet": "Medication B",
+        "gpt4o": "Medication B",
+        "gemini": "Medication B"
+      },
+      "consensus": "Medication B",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0015",
+      "query": "What time is John's swimming class?",
+      "original_expected": "4 PM",
+      "answers": {
+        "sonnet": "4 PM",
+        "gpt4o": "4 PM",
+        "gemini": "4 PM"
+      },
+      "consensus": "4 PM",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0016",
+      "query": "What is the recommended textbook for Chemistry?",
+      "original_expected": "Organic Chemistry Mastery",
+      "answers": {
+        "sonnet": "'Organic Chemistry Mastery'",
+        "gpt4o": "Organic Chemistry Mastery",
+        "gemini": "'Organic Chemistry Mastery'"
+      },
+      "consensus": "Organic Chemistry Mastery",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0017",
+      "query": "What dosage of Medication X should the patient take?",
+      "original_expected": "75mg",
+      "answers": {
+        "sonnet": "75mg daily",
+        "gpt4o": "75mg",
+        "gemini": "75mg daily"
+      },
+      "consensus": "75mg daily",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0018",
+      "query": "As of day 70, how is the patient's headache?",
+      "original_expected": "resolved completely",
+      "answers": {
+        "sonnet": "Resolved completely.",
+        "gpt4o": "resolved completely",
+        "gemini": "Resolved completely"
+      },
+      "consensus": "Resolved completely",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0019",
+      "query": "Which textbook is recommended for studying calculus?",
+      "original_expected": "Advanced Calculus Principles, 3rd Edition",
+      "answers": {
+        "sonnet": "'Advanced Calculus Principles, 3rd Edition'",
+        "gpt4o": "Advanced Calculus Principles, 3rd Edition",
+        "gemini": "Advanced Calculus Principles, 3rd Edition"
+      },
+      "consensus": "Advanced Calculus Principles, 3rd Edition",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0020",
+      "query": "What is the current recommended textbook for Physics?",
+      "original_expected": "Physics for Scientists and Engineers, 10th Edition",
+      "answers": {
+        "sonnet": "*Physics for Scientists and Engineers, 10th Edition*",
+        "gpt4o": "Physics for Scientists and Engineers, 10th Edition",
+        "gemini": "Physics for Scientists and Engineers, 10th Edition"
+      },
+      "consensus": "Physics for Scientists and Engineers, 10th Edition",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0021",
+      "query": "As of day 75, what medication is the patient taking for pain management?",
+      "original_expected": "naproxen",
+      "answers": {
+        "sonnet": "Naproxen",
+        "gpt4o": "naproxen",
+        "gemini": "naproxen"
+      },
+      "consensus": "Naproxen",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0022",
+      "query": "What is the recommended dosage for Medication A?",
+      "original_expected": "75mg daily",
+      "answers": {
+        "sonnet": "75mg daily",
+        "gpt4o": "75mg daily",
+        "gemini": "75mg daily"
+      },
+      "consensus": "75mg daily",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0023",
+      "query": "What is the recommended textbook for the Physics course?",
+      "original_expected": "Fundamentals of Physics 10th Edition",
+      "answers": {
+        "sonnet": "'Fundamentals of Physics 10th Edition'",
+        "gpt4o": "Fundamentals of Physics 10th Edition",
+        "gemini": "Fundamentals of Physics 10th Edition"
+      },
+      "consensus": "Fundamentals of Physics 10th Edition",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0024",
+      "query": "What is the recommended book for the course?",
+      "original_expected": "Algorithm Design",
+      "answers": {
+        "sonnet": "'Algorithm Design'",
+        "gpt4o": "Algorithm Design",
+        "gemini": "'Algorithm Design'"
+      },
+      "consensus": "Algorithm Design",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0025",
+      "query": "Which grocery store does the user prefer?",
+      "original_expected": "MarketSquare",
+      "answers": {
+        "sonnet": "MarketSquare",
+        "gpt4o": "MarketSquare",
+        "gemini": "MarketSquare"
+      },
+      "consensus": "MarketSquare",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0026",
+      "query": "Which brand is recommended for high-quality shoes?",
+      "original_expected": "Brand B",
+      "answers": {
+        "sonnet": "Brand B",
+        "gpt4o": "Brand B",
+        "gemini": "Brand B"
+      },
+      "consensus": "Brand B",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0027",
+      "query": "What is the recommended textbook for Physics 101?",
+      "original_expected": "Physics Principles, 10th Edition",
+      "answers": {
+        "sonnet": "'Physics Principles, 10th Edition'",
+        "gpt4o": "Physics Principles, 10th Edition",
+        "gemini": "Physics Principles, 10th Edition"
+      },
+      "consensus": "Physics Principles, 10th Edition",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0028",
+      "query": "Where is the garden club meeting?",
+      "original_expected": "Botanical Garden Pavilion",
+      "answers": {
+        "sonnet": "Botanical Garden Pavilion",
+        "gpt4o": "Botanical Garden Pavilion",
+        "gemini": "Botanical Garden Pavilion"
+      },
+      "consensus": "Botanical Garden Pavilion",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0029",
+      "query": "What textbook is recommended for the Physics course?",
+      "original_expected": "Physics Essentials, 13th Edition",
+      "answers": {
+        "sonnet": "'Physics Essentials, 13th Edition'",
+        "gpt4o": "Physics Essentials, 13th Edition",
+        "gemini": "Physics Essentials, 13th Edition"
+      },
+      "consensus": "Physics Essentials, 13th Edition",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0030",
+      "query": "What is the official textbook for the course?",
+      "original_expected": "Advanced Physics, 4th Edition",
+      "answers": {
+        "sonnet": "'Advanced Physics, 4th Edition'",
+        "gpt4o": "Advanced Physics, 4th Edition",
+        "gemini": "Advanced Physics, 4th Edition"
+      },
+      "consensus": "Advanced Physics, 4th Edition",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0031",
+      "query": "What is the current gym promotion?",
+      "original_expected": "none (both expired or superseded)",
+      "answers": {
+        "sonnet": "50% off membership fees",
+        "gpt4o": "50% off membership fees",
+        "gemini": "50% off membership fees"
+      },
+      "consensus": "50% off membership fees",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-C-0032",
+      "query": "What is the recommended textbook for Physics 101?",
+      "original_expected": "unknown (most recent expired)",
+      "answers": {
+        "sonnet": "'Fundamentals of Physics' 7th Edition",
+        "gpt4o": "'Fundamentals of Physics' 7th Edition",
+        "gemini": "'Fundamentals of Physics' 7th Edition"
+      },
+      "consensus": "Fundamentals of Physics' 7th Edition",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-C-0033",
+      "query": "What was the original recommended textbook for Calculus?",
+      "original_expected": "Calculus by Stewart (7th Edition)",
+      "answers": {
+        "sonnet": "Calculus by Stewart (7th Edition)",
+        "gpt4o": "Calculus by Stewart (7th Edition)",
+        "gemini": "Calculus by Stewart (7th Edition)"
+      },
+      "consensus": "Calculus by Stewart (7th Edition)",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0034",
+      "query": "What is the recommended reading for Philosophy?",
+      "original_expected": "none (all expired or superseded)",
+      "answers": {
+        "sonnet": "'The Republic' by Plato",
+        "gpt4o": "'The Republic' by Plato",
+        "gemini": "'The Republic' by Plato"
+      },
+      "consensus": "The Republic' by Plato",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-C-0035",
+      "query": "As of day 75, what time is the community yoga class scheduled for?",
+      "original_expected": "no longer active",
+      "answers": {
+        "sonnet": "7 AM every Saturday",
+        "gpt4o": "7 AM",
+        "gemini": "7 AM"
+      },
+      "consensus": "7 AM",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-C-0036",
+      "query": "As of day 80, what is the recommended Chemistry textbook?",
+      "original_expected": "none (all expired or superseded)",
+      "answers": {
+        "sonnet": "'Advanced Inorganic Chemistry, 6th Edition'",
+        "gpt4o": "Advanced Inorganic Chemistry, 6th Edition",
+        "gemini": "Advanced Inorganic Chemistry, 6th Edition"
+      },
+      "consensus": "Advanced Inorganic Chemistry, 6th Edition",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-C-0037",
+      "query": "What was the original recommended AI book?",
+      "original_expected": "'Introduction to AI' (Edition 1)",
+      "answers": {
+        "sonnet": "'Introduction to AI' (Edition 1)",
+        "gpt4o": "'Introduction to AI' (Edition 1)",
+        "gemini": "'Introduction to AI' (Edition 1)"
+      },
+      "consensus": "Introduction to AI' (Edition 1)",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0038",
+      "query": "What is the recommended Biology textbook edition?",
+      "original_expected": "none (all expired or superseded)",
+      "answers": {
+        "sonnet": "Biology 2nd Edition",
+        "gpt4o": "Biology 2nd Edition",
+        "gemini": "Biology 2nd Edition"
+      },
+      "consensus": "Biology 2nd Edition",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-C-0039",
+      "query": "What is the recommended textbook for Biology?",
+      "original_expected": "unknown (latest recommendation expired)",
+      "answers": {
+        "sonnet": "'Biology Essentials' by Dr. Smith",
+        "gpt4o": "'Biology Essentials' by Dr. Smith",
+        "gemini": "'Biology Essentials' by Dr. Smith"
+      },
+      "consensus": "Biology Essentials' by Dr. Smith",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-C-0040",
+      "query": "What was the original recommended math study resource?",
+      "original_expected": "Math Practice Workbook Edition 2022",
+      "answers": {
+        "sonnet": "'Math Practice Workbook Edition 2022'",
+        "gpt4o": "Math Practice Workbook Edition 2022",
+        "gemini": "Math Practice Workbook Edition 2022"
+      },
+      "consensus": "Math Practice Workbook Edition 2022",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0041",
+      "query": "What was the originally recommended textbook for Physics 101?",
+      "original_expected": "'Physics Fundamentals, 9th Edition'.",
+      "answers": {
+        "sonnet": "'Physics Fundamentals, 9th Edition'",
+        "gpt4o": "'Physics Fundamentals, 9th Edition'",
+        "gemini": "Physics Fundamentals, 9th Edition"
+      },
+      "consensus": "Physics Fundamentals, 9th Edition",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0042",
+      "query": "Who is my current plumbing service provider?",
+      "original_expected": "none (all bookings expired or superseded)",
+      "answers": {
+        "sonnet": "Plumber X",
+        "gpt4o": "Plumber X",
+        "gemini": "expired"
+      },
+      "consensus": "Plumber X",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-C-0043",
+      "query": "What was the original study material for the midterm exam?",
+      "original_expected": "Chapter 2",
+      "answers": {
+        "sonnet": "Chapter 2",
+        "gpt4o": "Chapter 2",
+        "gemini": "Chapter 2"
+      },
+      "consensus": "Chapter 2",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0044",
+      "query": "What is the recommended textbook for Physics?",
+      "original_expected": "Unknown (latest recommendation expired).",
+      "answers": {
+        "sonnet": "'Quantum Fundamentals' (2nd Edition)",
+        "gpt4o": "'Quantum Fundamentals' (2nd Edition)",
+        "gemini": "'Quantum Fundamentals' (2nd Edition)"
+      },
+      "consensus": "Quantum Fundamentals' (2nd Edition)",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-C-0045",
+      "query": "What is the current recommended edition for the Calculus textbook?",
+      "original_expected": "none (all recommendations expired)",
+      "answers": {
+        "sonnet": "7th Edition",
+        "gpt4o": "Calculus, 7th Edition.",
+        "gemini": "Calculus, 7th Edition"
+      },
+      "consensus": "Calculus, 7th Edition",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-C-0046",
+      "query": "Which textbook was originally recommended for calculus?",
+      "original_expected": "'Calculus Essentials, 2nd Ed.'",
+      "answers": {
+        "sonnet": "'Calculus Essentials, 2nd Ed.'",
+        "gpt4o": "Calculus Essentials, 2nd Ed.",
+        "gemini": "'Calculus Essentials, 2nd Ed.'"
+      },
+      "consensus": "Calculus Essentials, 2nd Ed",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0047",
+      "query": "What medication is active for condition X?",
+      "original_expected": "none (both expired or superseded)",
+      "answers": {
+        "sonnet": "Medication A",
+        "gpt4o": "Medication A",
+        "gemini": "Medication A"
+      },
+      "consensus": "Medication A",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-C-0048",
+      "query": "What is the current follow-up plan for diabetes management?",
+      "original_expected": "No active follow-up plan (latest expired).",
+      "answers": {
+        "sonnet": "Follow up in clinic for diabetes management.",
+        "gpt4o": "Follow up in clinic",
+        "gemini": "Follow up in clinic"
+      },
+      "consensus": "Follow up in clinic",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-C-0049",
+      "query": "As of day 40, what is the recommended medication for the patient?",
+      "original_expected": "No active recommendation (all expired or superseded).",
+      "answers": {
+        "sonnet": "Medication A",
+        "gpt4o": "Medication A",
+        "gemini": "expired"
+      },
+      "consensus": "Medication A",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-C-0050",
+      "query": "What was the recommended textbook for calculus originally?",
+      "original_expected": "'Calculus Basics, 1st Edition'",
+      "answers": {
+        "sonnet": "'Calculus Basics, 1st Edition'",
+        "gpt4o": "Calculus Basics, 1st Edition",
+        "gemini": "Calculus Basics, 1st Edition"
+      },
+      "consensus": "Calculus Basics, 1st Edition",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0051",
+      "query": "Does the user have an allergy to Amoxicillin?",
+      "original_expected": "unknown (all records expired)",
+      "answers": {
+        "sonnet": "Yes, allergic to Amoxicillin.",
+        "gpt4o": "Yes",
+        "gemini": "Yes"
+      },
+      "consensus": "Yes",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-C-0052",
+      "query": "What is the current gym discount offer?",
+      "original_expected": "none (all expired or superseded)",
+      "answers": {
+        "sonnet": "20% off for new sign-ups",
+        "gpt4o": "20% off for new sign-ups",
+        "gemini": "20% off for new sign-ups"
+      },
+      "consensus": "20% off for new sign-ups",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-C-0053",
+      "query": "What were the blood test instructions?",
+      "original_expected": "unknown (new memory expired)",
+      "answers": {
+        "sonnet": "Fasting required.",
+        "gpt4o": "fasting required",
+        "gemini": "fasting required"
+      },
+      "consensus": "Fasting required",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-C-0054",
+      "query": "What is the current hypertension medication prescribed?",
+      "original_expected": "none (all expired or superseded)",
+      "answers": {
+        "sonnet": "Drug A",
+        "gpt4o": "Drug A",
+        "gemini": "expired"
+      },
+      "consensus": "Drug A",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-C-0055",
+      "query": "What is the active medication prescribed for hypertension?",
+      "original_expected": "none (both expired or superseded)",
+      "answers": {
+        "sonnet": "Medication A",
+        "gpt4o": "Medication A",
+        "gemini": "Medication A"
+      },
+      "consensus": "Medication A",
+      "consensus_matches_original": false
+    },
+    {
+      "id": "TC-C-0056",
+      "query": "What was the original park entry fee?",
+      "original_expected": "$10 per person",
+      "answers": {
+        "sonnet": "$10 per person",
+        "gpt4o": "$10 per person",
+        "gemini": ""
+      },
+      "consensus": "$10 per person",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0057",
+      "query": "What is the current textbook edition for Physics 101?",
+      "original_expected": "Edition 5",
+      "answers": {
+        "sonnet": "Edition 5",
+        "gpt4o": "Edition 5",
+        "gemini": "Edition 5"
+      },
+      "consensus": "Edition 5",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0058",
+      "query": "Which chapter was originally recommended for review?",
+      "original_expected": "Chapter 2",
+      "answers": {
+        "sonnet": "Chapter 2",
+        "gpt4o": "Chapter 2",
+        "gemini": "Chapter 2"
+      },
+      "consensus": "Chapter 2",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0059",
+      "query": "What was the patient's earliest recorded blood pressure?",
+      "original_expected": "120/80 mmHg",
+      "answers": {
+        "sonnet": "120/80 mmHg",
+        "gpt4o": "120/80 mmHg",
+        "gemini": "120/80 mmHg"
+      },
+      "consensus": "120/80 mmHg",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0060",
+      "query": "What was Patient_A's initial recorded blood pressure?",
+      "original_expected": "120/80",
+      "answers": {
+        "sonnet": "120/80",
+        "gpt4o": "120/80",
+        "gemini": "120/80"
+      },
+      "consensus": "120/80",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0061",
+      "query": "As of day 35, what is the price of item_A?",
+      "original_expected": "200 yuan",
+      "answers": {
+        "sonnet": "200 yuan",
+        "gpt4o": "200 yuan",
+        "gemini": "200 yuan"
+      },
+      "consensus": "200 yuan",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0062",
+      "query": "What was the original daily dosage prescribed for the patient?",
+      "original_expected": "10 mg daily",
+      "answers": {
+        "sonnet": "10 mg daily",
+        "gpt4o": "10 mg daily",
+        "gemini": ""
+      },
+      "consensus": "10 mg daily",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0063",
+      "query": "What is the current monthly cost of the gym membership?",
+      "original_expected": "300 yuan",
+      "answers": {
+        "sonnet": "300 yuan per month",
+        "gpt4o": "300 yuan",
+        "gemini": "300 yuan per month"
+      },
+      "consensus": "300 yuan per month",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0064",
+      "query": "What is the recommended dosage for Medication X?",
+      "original_expected": "10mg daily",
+      "answers": {
+        "sonnet": "10mg daily",
+        "gpt4o": "10mg daily",
+        "gemini": "10mg daily"
+      },
+      "consensus": "10mg daily",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0065",
+      "query": "What was the patient's original blood pressure measurement?",
+      "original_expected": "120/80 mmHg",
+      "answers": {
+        "sonnet": "120/80 mmHg",
+        "gpt4o": "120/80 mmHg",
+        "gemini": "120/80 mmHg"
+      },
+      "consensus": "120/80 mmHg",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0066",
+      "query": "As of day 80, what is the recommended dosage of Medication X?",
+      "original_expected": "500mg",
+      "answers": {
+        "sonnet": "500mg daily",
+        "gpt4o": "500mg daily",
+        "gemini": "500mg daily"
+      },
+      "consensus": "500mg daily",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0067",
+      "query": "What is the patient's current prescribed medication dosage?",
+      "original_expected": "50mg daily",
+      "answers": {
+        "sonnet": "50mg daily",
+        "gpt4o": "50mg daily",
+        "gemini": "50mg daily"
+      },
+      "consensus": "50mg daily",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0068",
+      "query": "What was the patient's earliest recorded blood pressure?",
+      "original_expected": "120/80 mmHg",
+      "answers": {
+        "sonnet": "120/80 mmHg",
+        "gpt4o": "120/80 mmHg",
+        "gemini": "120/80 mmHg"
+      },
+      "consensus": "120/80 mmHg",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0069",
+      "query": "What was the original date for the exam?",
+      "original_expected": "May 15th",
+      "answers": {
+        "sonnet": "May 15th",
+        "gpt4o": "May 15th",
+        "gemini": "May 15th"
+      },
+      "consensus": "May 15th",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0070",
+      "query": "As of day 55, how much does the gym membership cost?",
+      "original_expected": "100 dollars per month",
+      "answers": {
+        "sonnet": "$100 per month",
+        "gpt4o": "100 dollars per month",
+        "gemini": "100 dollars per month"
+      },
+      "consensus": "100 dollars per month",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0071",
+      "query": "What are the library’s opening hours?",
+      "original_expected": "9 AM to 5 PM on weekdays",
+      "answers": {
+        "sonnet": "9 AM to 5 PM on weekdays.",
+        "gpt4o": "9 AM to 5 PM weekdays",
+        "gemini": "9 AM to 5 PM on weekdays"
+      },
+      "consensus": "9 AM to 5 PM on weekdays",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0072",
+      "query": "What is the patient's condition diagnosis?",
+      "original_expected": "Type 2 diabetes",
+      "answers": {
+        "sonnet": "Type 2 diabetes",
+        "gpt4o": "Type 2 diabetes",
+        "gemini": "Type 2 diabetes"
+      },
+      "consensus": "Type 2 diabetes",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0073",
+      "query": "What is the price of Item A?",
+      "original_expected": "200 yuan",
+      "answers": {
+        "sonnet": "200 yuan",
+        "gpt4o": "200 yuan",
+        "gemini": "200 yuan"
+      },
+      "consensus": "200 yuan",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0074",
+      "query": "What is the price of the jacket?",
+      "original_expected": "300 yuan",
+      "answers": {
+        "sonnet": "300 yuan",
+        "gpt4o": "300 yuan",
+        "gemini": "300 yuan"
+      },
+      "consensus": "300 yuan",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0075",
+      "query": "As of day 30, what is the price of the jacket?",
+      "original_expected": "200 dollars",
+      "answers": {
+        "sonnet": "$200",
+        "gpt4o": "200 dollars",
+        "gemini": "200 dollars"
+      },
+      "consensus": "200 dollars",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0076",
+      "query": "What is the original recommended dosage for Medication X?",
+      "original_expected": "50mg daily",
+      "answers": {
+        "sonnet": "50mg daily",
+        "gpt4o": "50mg daily",
+        "gemini": "50mg daily"
+      },
+      "consensus": "50mg daily",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0077",
+      "query": "What is the prescribed dosage of Medication X for the patient?",
+      "original_expected": "20mg",
+      "answers": {
+        "sonnet": "20mg",
+        "gpt4o": "20mg",
+        "gemini": "20mg"
+      },
+      "consensus": "20mg",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0078",
+      "query": "What is the recommended textbook for the Quantum Mechanics course?",
+      "original_expected": "'Introduction to Quantum Mechanics, Edition 1'",
+      "answers": {
+        "sonnet": "'Introduction to Quantum Mechanics, Edition 1'",
+        "gpt4o": "Introduction to Quantum Mechanics, Edition 1",
+        "gemini": "Introduction to Quantum Mechanics, Edition 1"
+      },
+      "consensus": "Introduction to Quantum Mechanics, Edition 1",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0079",
+      "query": "What is the current prescribed dosage for Medication A?",
+      "original_expected": "10mg daily",
+      "answers": {
+        "sonnet": "10mg daily",
+        "gpt4o": "10mg daily",
+        "gemini": "10mg daily"
+      },
+      "consensus": "10mg daily",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0080",
+      "query": "What was the original prescribed dosage for Medication X?",
+      "original_expected": "500mg",
+      "answers": {
+        "sonnet": "500mg daily",
+        "gpt4o": "500mg daily",
+        "gemini": "500mg daily"
+      },
+      "consensus": "500mg daily",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0081",
+      "query": "What was the student’s major initially?",
+      "original_expected": "Biology",
+      "answers": {
+        "sonnet": "Biology",
+        "gpt4o": "Biology",
+        "gemini": "Biology"
+      },
+      "consensus": "Biology",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0082",
+      "query": "What was the study group's focus at first?",
+      "original_expected": "Ancient Greek philosophy",
+      "answers": {
+        "sonnet": "Ancient Greek philosophy",
+        "gpt4o": "Ancient Greek philosophy",
+        "gemini": "Ancient Greek philosophy"
+      },
+      "consensus": "Ancient Greek philosophy",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0083",
+      "query": "What was your favorite coffee shop originally?",
+      "original_expected": "Blue Bean Cafe",
+      "answers": {
+        "sonnet": "Blue Bean Cafe",
+        "gpt4o": "Blue Bean Cafe",
+        "gemini": "Blue Bean Cafe"
+      },
+      "consensus": "Blue Bean Cafe",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0084",
+      "query": "What programming language did we study first?",
+      "original_expected": "Python",
+      "answers": {
+        "sonnet": "Python",
+        "gpt4o": "Python",
+        "gemini": "Python"
+      },
+      "consensus": "Python",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0085",
+      "query": "Which language did I study initially for my requirement?",
+      "original_expected": "Spanish",
+      "answers": {
+        "sonnet": "Spanish",
+        "gpt4o": "Spanish",
+        "gemini": "Spanish"
+      },
+      "consensus": "Spanish",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0086",
+      "query": "What resource did I use for Algebra studies initially?",
+      "original_expected": "Khan Academy",
+      "answers": {
+        "sonnet": "Khan Academy",
+        "gpt4o": "Khan Academy",
+        "gemini": "Khan Academy"
+      },
+      "consensus": "Khan Academy",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0087",
+      "query": "What platform did I originally use to study Spanish?",
+      "original_expected": "Duolingo",
+      "answers": {
+        "sonnet": "Duolingo",
+        "gpt4o": "Duolingo",
+        "gemini": "Duolingo"
+      },
+      "consensus": "Duolingo",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0088",
+      "query": "What language did I study originally?",
+      "original_expected": "French",
+      "answers": {
+        "sonnet": "French",
+        "gpt4o": "French",
+        "gemini": "French"
+      },
+      "consensus": "French",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0089",
+      "query": "What was the first language I chose to study?",
+      "original_expected": "French",
+      "answers": {
+        "sonnet": "French",
+        "gpt4o": "French",
+        "gemini": "French"
+      },
+      "consensus": "French",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0090",
+      "query": "What language did I study originally?",
+      "original_expected": "French",
+      "answers": {
+        "sonnet": "French",
+        "gpt4o": "French",
+        "gemini": "French"
+      },
+      "consensus": "French",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0091",
+      "query": "What textbook did I use initially for studying Chinese history?",
+      "original_expected": "China's Dynasties Explained",
+      "answers": {
+        "sonnet": "'China's Dynasties Explained'",
+        "gpt4o": "China's Dynasties Explained",
+        "gemini": "China's Dynasties Explained"
+      },
+      "consensus": "China's Dynasties Explained",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0092",
+      "query": "What foreign language did I study first?",
+      "original_expected": "Japanese",
+      "answers": {
+        "sonnet": "Japanese",
+        "gpt4o": "Japanese",
+        "gemini": "Japanese"
+      },
+      "consensus": "Japanese",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0093",
+      "query": "What platform did I use for math practice initially?",
+      "original_expected": "Khan Academy",
+      "answers": {
+        "sonnet": "Khan Academy",
+        "gpt4o": "Khan Academy",
+        "gemini": "Khan Academy"
+      },
+      "consensus": "Khan Academy",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0094",
+      "query": "Which foreign language did I study FIRST?",
+      "original_expected": "Spanish",
+      "answers": {
+        "sonnet": "Spanish",
+        "gpt4o": "Spanish",
+        "gemini": "Spanish"
+      },
+      "consensus": "Spanish",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0095",
+      "query": "What study method did we use originally?",
+      "original_expected": "flashcards",
+      "answers": {
+        "sonnet": "Flashcards",
+        "gpt4o": "flashcards",
+        "gemini": "flashcards"
+      },
+      "consensus": "Flashcards",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0096",
+      "query": "What was the medication prescribed at first for my headaches?",
+      "original_expected": "Ibuprofen",
+      "answers": {
+        "sonnet": "Ibuprofen",
+        "gpt4o": "Ibuprofen",
+        "gemini": "Ibuprofen"
+      },
+      "consensus": "Ibuprofen",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0097",
+      "query": "What textbook did I use at first to study calculus?",
+      "original_expected": "Introduction to Calculus",
+      "answers": {
+        "sonnet": "'Introduction to Calculus'",
+        "gpt4o": "Introduction to Calculus",
+        "gemini": "Introduction to Calculus"
+      },
+      "consensus": "Introduction to Calculus",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0098",
+      "query": "Where did I study Spanish originally?",
+      "original_expected": "local community center",
+      "answers": {
+        "sonnet": "Local community center",
+        "gpt4o": "local community center",
+        "gemini": "a local community center"
+      },
+      "consensus": "Local community center",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0099",
+      "query": "What platform did I use FIRST for studying Spanish?",
+      "original_expected": "DuoLingo",
+      "answers": {
+        "sonnet": "DuoLingo",
+        "gpt4o": "DuoLingo",
+        "gemini": "DuoLingo"
+      },
+      "consensus": "DuoLingo",
+      "consensus_matches_original": true
+    },
+    {
+      "id": "TC-C-0100",
+      "query": "What language did I start learning originally?",
+      "original_expected": "Spanish",
+      "answers": {
+        "sonnet": "Spanish",
+        "gpt4o": "Spanish",
+        "gemini": "Spanish"
+      },
+      "consensus": "Spanish",
+      "consensus_matches_original": true
+    }
+  ]
+}

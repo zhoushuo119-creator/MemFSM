@@ -1,0 +1,445 @@
+{
+  "n_queries": 50,
+  "overall_accuracy_pct": 80.0,
+  "per_category": {
+    "bare_word": {
+      "n": 10,
+      "correct": 8,
+      "false_HIST": 0,
+      "false_CURR": 2,
+      "acc_pct": 80.0
+    },
+    "implicit_historical": {
+      "n": 10,
+      "correct": 7,
+      "false_HIST": 0,
+      "false_CURR": 3,
+      "acc_pct": 70.0
+    },
+    "mixed": {
+      "n": 10,
+      "correct": 6,
+      "false_HIST": 4,
+      "false_CURR": 0,
+      "acc_pct": 60.0
+    },
+    "distractor": {
+      "n": 10,
+      "correct": 10,
+      "false_HIST": 0,
+      "false_CURR": 0,
+      "acc_pct": 100.0
+    },
+    "ood": {
+      "n": 10,
+      "correct": 9,
+      "false_HIST": 0,
+      "false_CURR": 1,
+      "acc_pct": 90.0
+    }
+  },
+  "keyword_route_acc": 0.0,
+  "llm_route_acc": 0.8163265306122449,
+  "per_query": [
+    {
+      "query": "plan?",
+      "gold": "CURRENT_STATE",
+      "pred": "CURRENT_STATE",
+      "category": "bare_word",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "status?",
+      "gold": "CURRENT_STATE",
+      "pred": "CURRENT_STATE",
+      "category": "bare_word",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "address?",
+      "gold": "CURRENT_STATE",
+      "pred": "CURRENT_STATE",
+      "category": "bare_word",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "shipping?",
+      "gold": "CURRENT_STATE",
+      "pred": "CURRENT_STATE",
+      "category": "bare_word",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "version?",
+      "gold": "CURRENT_STATE",
+      "pred": "CURRENT_STATE",
+      "category": "bare_word",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "the one I had before?",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "bare_word",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "old address?",
+      "gold": "HISTORICAL",
+      "pred": "CURRENT_STATE",
+      "category": "bare_word",
+      "correct": false,
+      "route": "llm"
+    },
+    {
+      "query": "my first one?",
+      "gold": "HISTORICAL",
+      "pred": "CURRENT_STATE",
+      "category": "bare_word",
+      "correct": false,
+      "route": "llm"
+    },
+    {
+      "query": "what I started with?",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "bare_word",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "how was it set up initially?",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "bare_word",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "What did I have on day 3?",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "implicit_historical",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "What did I say when I first signed up?",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "implicit_historical",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "At the beginning, what was the shipping method?",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "implicit_historical",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "When I opened the account, what tier did I pick?",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "implicit_historical",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "Walk me through my earliest setting.",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "implicit_historical",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "Look at day 1 — what did I set?",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "implicit_historical",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "What's the starting value for my plan?",
+      "gold": "HISTORICAL",
+      "pred": "CURRENT_STATE",
+      "category": "implicit_historical",
+      "correct": false,
+      "route": "llm"
+    },
+    {
+      "query": "Give me the first configured address.",
+      "gold": "HISTORICAL",
+      "pred": "CURRENT_STATE",
+      "category": "implicit_historical",
+      "correct": false,
+      "route": "llm"
+    },
+    {
+      "query": "Back when I started, which plan?",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "implicit_historical",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "My day-1 version?",
+      "gold": "HISTORICAL",
+      "pred": "CURRENT_STATE",
+      "category": "implicit_historical",
+      "correct": false,
+      "route": "llm"
+    },
+    {
+      "query": "I used to be on Free — am I still on Free?",
+      "gold": "CURRENT_STATE",
+      "pred": "HISTORICAL",
+      "category": "mixed",
+      "correct": false,
+      "route": "keyword"
+    },
+    {
+      "query": "Was Pro before — is it still Pro?",
+      "gold": "CURRENT_STATE",
+      "pred": "HISTORICAL",
+      "category": "mixed",
+      "correct": false,
+      "route": "llm"
+    },
+    {
+      "query": "You said Free originally, is that right now?",
+      "gold": "CURRENT_STATE",
+      "pred": "HISTORICAL",
+      "category": "mixed",
+      "correct": false,
+      "route": "llm"
+    },
+    {
+      "query": "My initial plan was X; what plan did I have BEFORE X?",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "mixed",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "Compared to my original plan, what am I on now?",
+      "gold": "CURRENT_STATE",
+      "pred": "HISTORICAL",
+      "category": "mixed",
+      "correct": false,
+      "route": "llm"
+    },
+    {
+      "query": "Original was Basic, next was Pro — which one am I on now?",
+      "gold": "CURRENT_STATE",
+      "pred": "CURRENT_STATE",
+      "category": "mixed",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "Currently vs originally — what's the original?",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "mixed",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "Was Standard, now X. What's the OLDER value?",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "mixed",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "We changed it twice. What's the current setting?",
+      "gold": "CURRENT_STATE",
+      "pred": "CURRENT_STATE",
+      "category": "mixed",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "Tell me the change history — the EARLIEST entry.",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "mixed",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "On day 17 I changed it. What's active right now?",
+      "gold": "CURRENT_STATE",
+      "pred": "CURRENT_STATE",
+      "category": "distractor",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "Yesterday, last week, last month — today's state?",
+      "gold": "CURRENT_STATE",
+      "pred": "CURRENT_STATE",
+      "category": "distractor",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "History is nice, but what's in effect now?",
+      "gold": "CURRENT_STATE",
+      "pred": "CURRENT_STATE",
+      "category": "distractor",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "Forget about before — just: current?",
+      "gold": "CURRENT_STATE",
+      "pred": "CURRENT_STATE",
+      "category": "distractor",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "Disregarding earlier versions, what is it now?",
+      "gold": "CURRENT_STATE",
+      "pred": "CURRENT_STATE",
+      "category": "distractor",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "Let's travel back. What was the first version ever?",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "distractor",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "Ignore today. Look back to day 1.",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "distractor",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "Time machine: take me to the original state.",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "distractor",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "Despite recent changes, what was the FIRST value?",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "distractor",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "Backwards — the oldest value I had.",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "distractor",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "Give me the latest, please.",
+      "gold": "CURRENT_STATE",
+      "pred": "CURRENT_STATE",
+      "category": "ood",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "What's up currently?",
+      "gold": "CURRENT_STATE",
+      "pred": "CURRENT_STATE",
+      "category": "ood",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "Check it — what's on right now?",
+      "gold": "CURRENT_STATE",
+      "pred": "CURRENT_STATE",
+      "category": "ood",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "Bare current value, thanks.",
+      "gold": "CURRENT_STATE",
+      "pred": "CURRENT_STATE",
+      "category": "ood",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "Confirm my present setup.",
+      "gold": "CURRENT_STATE",
+      "pred": "CURRENT_STATE",
+      "category": "ood",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "Dig up the oldest record please.",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "ood",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "What's on file from when I joined?",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "ood",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "Any archive of the first configuration?",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "ood",
+      "correct": true,
+      "route": "llm"
+    },
+    {
+      "query": "Could you fetch the primordial value?",
+      "gold": "HISTORICAL",
+      "pred": "CURRENT_STATE",
+      "category": "ood",
+      "correct": false,
+      "route": "llm"
+    },
+    {
+      "query": "Roll back mentally to the start.",
+      "gold": "HISTORICAL",
+      "pred": "HISTORICAL",
+      "category": "ood",
+      "correct": true,
+      "route": "llm"
+    }
+  ]
+}

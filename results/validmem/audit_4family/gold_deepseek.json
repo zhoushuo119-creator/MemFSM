@@ -1,0 +1,3734 @@
+{
+  "model": "deepseek-v3",
+  "n_cases": 466,
+  "results": [
+    {
+      "id": "TC-A-0001",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "目前我的住家地址在哪里？",
+      "original_expected": "北京市海淀区中关村大街101号",
+      "deepseek_gold": "北京市海淀区中关村大街101号"
+    },
+    {
+      "id": "TC-A-0002",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my current preferred grocery store?",
+      "original_expected": "Trader Joe's",
+      "deepseek_gold": "Trader Joe's"
+    },
+    {
+      "id": "TC-A-0003",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is the preferred morning beverage now?",
+      "original_expected": "green tea",
+      "deepseek_gold": "green tea"
+    },
+    {
+      "id": "TC-A-0004",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my current primary medication?",
+      "original_expected": "Glimepiride 2mg",
+      "deepseek_gold": "Glimepiride 2mg"
+    },
+    {
+      "id": "TC-A-0005",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is the preferred grocery store now?",
+      "original_expected": "Costco",
+      "deepseek_gold": "Costco"
+    },
+    {
+      "id": "TC-A-0006",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my current preferred grocery store?",
+      "original_expected": "Whole Foods",
+      "deepseek_gold": "Whole Foods"
+    },
+    {
+      "id": "TC-A-0007",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my current preferred grocery store?",
+      "original_expected": "Target",
+      "deepseek_gold": "Target"
+    },
+    {
+      "id": "TC-A-0008",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "Where is my current preferred vacation destination?",
+      "original_expected": "Switzerland",
+      "deepseek_gold": "Switzerland"
+    },
+    {
+      "id": "TC-A-0009",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my current phone plan data limit?",
+      "original_expected": "10GB",
+      "deepseek_gold": "10GB"
+    },
+    {
+      "id": "TC-A-0010",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "Which grocery store is my current preference?",
+      "original_expected": "Trader Joe's",
+      "deepseek_gold": "Trader Joe's"
+    },
+    {
+      "id": "TC-A-0011",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my current preferred grocery store?",
+      "original_expected": "Costco",
+      "deepseek_gold": "Costco"
+    },
+    {
+      "id": "TC-A-0012",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "家里的网络服务提供商现在是哪一家？",
+      "original_expected": "中国联通",
+      "deepseek_gold": "中国联通"
+    },
+    {
+      "id": "TC-A-0013",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my current coffee preference?",
+      "original_expected": "Cappuccino",
+      "deepseek_gold": "Cappuccino"
+    },
+    {
+      "id": "TC-A-0014",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "Which grocery store do I prefer now?",
+      "original_expected": "Trader Joe's",
+      "deepseek_gold": "Trader Joe's"
+    },
+    {
+      "id": "TC-A-0015",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "Which grocery store do I prefer now?",
+      "original_expected": "Trader Joe's",
+      "deepseek_gold": "Trader Joe's"
+    },
+    {
+      "id": "TC-A-0016",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "Where do I live now?",
+      "original_expected": "2-bedroom house in the suburbs",
+      "deepseek_gold": "a 2-bedroom house in the suburbs"
+    },
+    {
+      "id": "TC-A-0017",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "Which Python version is currently used in the course material?",
+      "original_expected": "Python 3.9",
+      "deepseek_gold": "Python 3.9"
+    },
+    {
+      "id": "TC-A-0018",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my current primary grocery store?",
+      "original_expected": "Trader Joe's",
+      "deepseek_gold": "Trader Joe's"
+    },
+    {
+      "id": "TC-A-0019",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "Which gym is my current membership with?",
+      "original_expected": "Elite Fitness",
+      "deepseek_gold": "Elite Fitness"
+    },
+    {
+      "id": "TC-A-0020",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my current morning coffee preference?",
+      "original_expected": "cappuccino",
+      "deepseek_gold": "cappuccino"
+    },
+    {
+      "id": "TC-A-0021",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my current phone number?",
+      "original_expected": "987-654-3210",
+      "deepseek_gold": "987-654-3210"
+    },
+    {
+      "id": "TC-A-0022",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is the current model of the family car?",
+      "original_expected": "Tesla Model Y",
+      "deepseek_gold": "Tesla Model Y"
+    },
+    {
+      "id": "TC-A-0023",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "Which grocery store do I prefer now?",
+      "original_expected": "Target",
+      "deepseek_gold": "Target"
+    },
+    {
+      "id": "TC-A-0024",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "Who is my current internet provider?",
+      "original_expected": "FastConnect",
+      "deepseek_gold": "FastConnect"
+    },
+    {
+      "id": "TC-A-0025",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "Where do I usually shop for groceries?",
+      "original_expected": "Target",
+      "deepseek_gold": "Target"
+    },
+    {
+      "id": "TC-A-0026",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my preferred grocery store now?",
+      "original_expected": "Trader Joe's",
+      "deepseek_gold": "Trader Joe's"
+    },
+    {
+      "id": "TC-A-0027",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "Which grocery store do I prefer now?",
+      "original_expected": "Trader Joe's",
+      "deepseek_gold": "Trader Joe's"
+    },
+    {
+      "id": "TC-A-0028",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my preferred grocery store now?",
+      "original_expected": "Trader Joe's",
+      "deepseek_gold": "Trader Joe's"
+    },
+    {
+      "id": "TC-A-0029",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my preferred grocery store now?",
+      "original_expected": "Trader Joe's",
+      "deepseek_gold": "Trader Joe's"
+    },
+    {
+      "id": "TC-A-0030",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "Where is my current preferred workout location?",
+      "original_expected": "university fitness center",
+      "deepseek_gold": "the university fitness center"
+    },
+    {
+      "id": "TC-A-0031",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is the current primary reference textbook for the algorithm course?",
+      "original_expected": "Algorithms, 4th Edition by Sedgewick",
+      "deepseek_gold": "Algorithms, 4th Edition by Sedgewick"
+    },
+    {
+      "id": "TC-A-0032",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my current home address?",
+      "original_expected": "456 Oak Avenue, Suite 12.",
+      "deepseek_gold": "456 Oak Avenue, Suite 12"
+    },
+    {
+      "id": "TC-A-0033",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "Where do I prefer to shop for groceries now?",
+      "original_expected": "Trader Joe's",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0034",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my current preferred grocery store?",
+      "original_expected": "Trader Joe's",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0035",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "Which grocery store is set as the default now?",
+      "original_expected": "Costco",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0036",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "Which grocery store do I prefer now?",
+      "original_expected": "Trader Joe's",
+      "deepseek_gold": "Trader Joe's"
+    },
+    {
+      "id": "TC-A-0037",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "Which gym is my preferred membership with now?",
+      "original_expected": "Anytime Fitness",
+      "deepseek_gold": "Anytime Fitness"
+    },
+    {
+      "id": "TC-A-0038",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "我现在的住址是哪里？",
+      "original_expected": "成都市高新区天府大道中段999号",
+      "deepseek_gold": "成都市高新区天府大道中段999号"
+    },
+    {
+      "id": "TC-A-0039",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "Where is my current primary gym membership?",
+      "original_expected": "Fitness First",
+      "deepseek_gold": "Fitness First"
+    },
+    {
+      "id": "TC-A-0040",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "现在的住址是哪里？",
+      "original_expected": "上海市徐汇区漕溪北路88号",
+      "deepseek_gold": "上海市徐汇区漕溪北路88号"
+    },
+    {
+      "id": "TC-A-0041",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my preferred grocery store now?",
+      "original_expected": "Trader Joe's",
+      "deepseek_gold": "Trader Joe's"
+    },
+    {
+      "id": "TC-A-0042",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my current preferred grocery store?",
+      "original_expected": "Trader Joe's",
+      "deepseek_gold": "Trader Joe's"
+    },
+    {
+      "id": "TC-A-0043",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my current preferred grocery store?",
+      "original_expected": "Costco",
+      "deepseek_gold": "Costco"
+    },
+    {
+      "id": "TC-A-0044",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my favorite coffee shop now?",
+      "original_expected": "Latte Lounge",
+      "deepseek_gold": "Latte Lounge"
+    },
+    {
+      "id": "TC-A-0045",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "Which store is currently set as the preferred grocery store?",
+      "original_expected": "GreenGrocers",
+      "deepseek_gold": "GreenGrocers"
+    },
+    {
+      "id": "TC-A-0046",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "Where do I prefer to shop for groceries now?",
+      "original_expected": "Trader Joe's",
+      "deepseek_gold": "Trader Joe's"
+    },
+    {
+      "id": "TC-A-0047",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my current address?",
+      "original_expected": "456 Oak Avenue, Springfield",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0048",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my current preferred grocery delivery service?",
+      "original_expected": "Walmart Grocery",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0049",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "谁是我的现任主治医生？",
+      "original_expected": "Dr. 刘杰",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0050",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "query": "What is my preferred grocery store now?",
+      "original_expected": "Costco",
+      "deepseek_gold": "Costco"
+    },
+    {
+      "id": "TC-A-0051",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the user's preferred shoe size?",
+      "original_expected": "43",
+      "deepseek_gold": "43"
+    },
+    {
+      "id": "TC-A-0052",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the current Lisinopril dosage for the patient?",
+      "original_expected": "20 mg",
+      "deepseek_gold": "20 mg daily"
+    },
+    {
+      "id": "TC-A-0053",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the current preferred delivery option?",
+      "original_expected": "Express Shipping",
+      "deepseek_gold": "Express Shipping"
+    },
+    {
+      "id": "TC-A-0054",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the patient's preferred pharmacy?",
+      "original_expected": "WellMed Pharmacy",
+      "deepseek_gold": "WellMed Pharmacy"
+    },
+    {
+      "id": "TC-A-0055",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the patient's current blood pressure?",
+      "original_expected": "130/85 mmHg",
+      "deepseek_gold": "The relevant info has expired."
+    },
+    {
+      "id": "TC-A-0056",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is Patient_X's current allergy?",
+      "original_expected": "Ibuprofen",
+      "deepseek_gold": "Ibuprofen"
+    },
+    {
+      "id": "TC-A-0057",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the current Lisinopril dosage for Patient_X?",
+      "original_expected": "20mg",
+      "deepseek_gold": "20mg daily"
+    },
+    {
+      "id": "TC-A-0058",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is John Doe's prescribed medication?",
+      "original_expected": "Acetaminophen 500mg every 8 hours",
+      "deepseek_gold": "Acetaminophen 500mg every 8 hours"
+    },
+    {
+      "id": "TC-A-0059",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the patient allergic to?",
+      "original_expected": "Sulfa drugs",
+      "deepseek_gold": "Sulfa drugs"
+    },
+    {
+      "id": "TC-A-0060",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the preferred grocery store?",
+      "original_expected": "Whole Foods",
+      "deepseek_gold": "Whole Foods"
+    },
+    {
+      "id": "TC-A-0061",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the patient's current cholesterol level?",
+      "original_expected": "190 mg/dL",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0062",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the patient's current blood pressure?",
+      "original_expected": "120/75",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0063",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the patient's current blood pressure?",
+      "original_expected": "130/85 mmHg",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0064",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the current prescribed medication for John Doe?",
+      "original_expected": "Amoxicillin 500mg",
+      "deepseek_gold": "Amoxicillin 500mg"
+    },
+    {
+      "id": "TC-A-0065",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the patient's current blood pressure?",
+      "original_expected": "120/75",
+      "deepseek_gold": "120/75"
+    },
+    {
+      "id": "TC-A-0066",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the patient's current allergy?",
+      "original_expected": "ibuprofen",
+      "deepseek_gold": "ibuprofen"
+    },
+    {
+      "id": "TC-A-0067",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "Who is the primary care physician?",
+      "original_expected": "Dr. Lee",
+      "deepseek_gold": "Dr. Lee"
+    },
+    {
+      "id": "TC-A-0068",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the current dosage for blood pressure medication?",
+      "original_expected": "20mg daily",
+      "deepseek_gold": "20mg daily"
+    },
+    {
+      "id": "TC-A-0069",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the current home address?",
+      "original_expected": "45 East Avenue, Apt 302",
+      "deepseek_gold": "45 East Avenue, Apt 302"
+    },
+    {
+      "id": "TC-A-0070",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the patient's current blood pressure?",
+      "original_expected": "130/85 mmHg",
+      "deepseek_gold": "130/85 mmHg"
+    },
+    {
+      "id": "TC-A-0071",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the preferred grocery store?",
+      "original_expected": "GreenGrocers",
+      "deepseek_gold": "GreenGrocers"
+    },
+    {
+      "id": "TC-A-0072",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the current allergy status of the patient?",
+      "original_expected": "No known drug allergies.",
+      "deepseek_gold": "No known drug allergies."
+    },
+    {
+      "id": "TC-A-0073",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "现在的住址是哪里？",
+      "original_expected": "上海市浦东新区世纪大道2000号",
+      "deepseek_gold": "上海市浦东新区世纪大道2000号"
+    },
+    {
+      "id": "TC-A-0074",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the current daily dosage of Metoprolol?",
+      "original_expected": "10mg",
+      "deepseek_gold": "10mg daily"
+    },
+    {
+      "id": "TC-A-0075",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the current prescribed medication for the patient?",
+      "original_expected": "Amoxicillin 500mg",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0076",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the current Metoprolol dosage for Patient_123?",
+      "original_expected": "100mg",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0077",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the patient's current blood pressure?",
+      "original_expected": "125/80",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0078",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the user's preferred grocery store?",
+      "original_expected": "Costco",
+      "deepseek_gold": "Costco"
+    },
+    {
+      "id": "TC-A-0079",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the patient's current blood pressure?",
+      "original_expected": "125/80 mmHg",
+      "deepseek_gold": "125/80 mmHg"
+    },
+    {
+      "id": "TC-A-0080",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is PatientA's current blood pressure?",
+      "original_expected": "140/90 mmHg",
+      "deepseek_gold": "The relevant info has expired."
+    },
+    {
+      "id": "TC-A-0081",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the preferred grocery store?",
+      "original_expected": "Whole Foods",
+      "deepseek_gold": "Whole Foods"
+    },
+    {
+      "id": "TC-A-0082",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the user's preferred grocery store?",
+      "original_expected": "Whole Foods",
+      "deepseek_gold": "Whole Foods"
+    },
+    {
+      "id": "TC-A-0083",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the patient's current blood pressure?",
+      "original_expected": "120/75 mmHg",
+      "deepseek_gold": "120/75 mmHg"
+    },
+    {
+      "id": "TC-A-0084",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is Patient_A's current blood pressure?",
+      "original_expected": "120/80 mmHg",
+      "deepseek_gold": "120/80 mmHg"
+    },
+    {
+      "id": "TC-A-0085",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the current address?",
+      "original_expected": "456 Oak Avenue, Springfield",
+      "deepseek_gold": "456 Oak Avenue, Springfield."
+    },
+    {
+      "id": "TC-A-0086",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the current prescribed medication for patient123?",
+      "original_expected": "cefuroxime 250mg twice daily",
+      "deepseek_gold": "cefuroxime 250mg twice daily"
+    },
+    {
+      "id": "TC-A-0087",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the preferred grocery store?",
+      "original_expected": "Costco",
+      "deepseek_gold": "Costco"
+    },
+    {
+      "id": "TC-A-0088",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the current blood pressure for patient 123?",
+      "original_expected": "125/80 mmHg",
+      "deepseek_gold": "125/80 mmHg"
+    },
+    {
+      "id": "TC-A-0089",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the patient's current prescription?",
+      "original_expected": "Metformin 750mg daily",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0090",
+      "part": "A",
+      "subcategory": "value_update",
+      "query": "What is the current Lisinopril dosage for the patient?",
+      "original_expected": "20mg",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0091",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "When is the Chapter 5 exam?",
+      "original_expected": "Wednesday afternoon at 2pm",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0092",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "When is the yoga class?",
+      "original_expected": "Thursday evening at 6pm",
+      "deepseek_gold": "Thursday evening at 6pm in Studio B."
+    },
+    {
+      "id": "TC-A-0093",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "What is the schedule for the yoga class?",
+      "original_expected": "Thursday 6pm",
+      "deepseek_gold": "Every Thursday at 6pm at the Community Center"
+    },
+    {
+      "id": "TC-A-0094",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "What time is the gym class on Friday?",
+      "original_expected": "7pm",
+      "deepseek_gold": "7pm"
+    },
+    {
+      "id": "TC-A-0095",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "When is the gym class?",
+      "original_expected": "Friday at 6pm",
+      "deepseek_gold": "Friday at 6pm"
+    },
+    {
+      "id": "TC-A-0096",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "When and where is the parent-teacher meeting?",
+      "original_expected": "Thursday 9am in Hall C",
+      "deepseek_gold": "Thursday 9am in Hall C"
+    },
+    {
+      "id": "TC-A-0097",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "When is the yoga class?",
+      "original_expected": "Sunday at 8am",
+      "deepseek_gold": "every Sunday at 8am in Studio B"
+    },
+    {
+      "id": "TC-A-0098",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "When is the midterm exam scheduled?",
+      "original_expected": "October 18",
+      "deepseek_gold": "October 18"
+    },
+    {
+      "id": "TC-A-0099",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "When is the patient’s blood test scheduled?",
+      "original_expected": "Tuesday at 9am",
+      "deepseek_gold": "We need to determine if the information is still relevant. The memory says \"Patient scheduled for blood test on Tuesday at 9am.\" But it was recorded on day 42. We don't know what day of the week day 4"
+    },
+    {
+      "id": "TC-A-0100",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "What time is the team lunch on Friday?",
+      "original_expected": "1pm",
+      "deepseek_gold": "1pm"
+    },
+    {
+      "id": "TC-A-0101",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "When is the final exam?",
+      "original_expected": "December 20th, 10am",
+      "deepseek_gold": "December 20th at 10am"
+    },
+    {
+      "id": "TC-A-0102",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "What is the deadline for the Biology assignment?",
+      "original_expected": "October 25th",
+      "deepseek_gold": "October 25th"
+    },
+    {
+      "id": "TC-A-0103",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "When is the yoga class scheduled?",
+      "original_expected": "Sunday at 8am",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0104",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "When is the final exam?",
+      "original_expected": "June 17th, 10am",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0105",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "When and where is the team lunch?",
+      "original_expected": "Friday at 1pm at Cafe Delight",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0106",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "When is the final exam for Calculus?",
+      "original_expected": "December 8th at 9am",
+      "deepseek_gold": "December 8th at 9am in Room 201"
+    },
+    {
+      "id": "TC-A-0107",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "What time is the Quantum Mechanics lecture on Thursday?",
+      "original_expected": "4pm",
+      "deepseek_gold": "4pm"
+    },
+    {
+      "id": "TC-A-0108",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "Where and when is the team lunch happening?",
+      "original_expected": "Friday at 1pm at Green Bistro",
+      "deepseek_gold": "But wait: The memory says \"Team lunch rescheduled to Friday at 1pm at Green Bistro.\" It doesn't give a specific date like \"Friday the 20th.\" So we cannot be sure. The problem likely expects us to cons"
+    },
+    {
+      "id": "TC-A-0109",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "When is the team outing?",
+      "original_expected": "Sunday at 5pm",
+      "deepseek_gold": "We are asked: \"When is the team outing?\" The memory says: \"[day 15] Team outing rescheduled to Sunday at 5pm in Central Park\". Current time is day 20. There's no information about what day of the week"
+    },
+    {
+      "id": "TC-A-0110",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "When is the Yoga class?",
+      "original_expected": "Thursday at 7pm",
+      "deepseek_gold": "Every Thursday at 7pm in Studio B."
+    },
+    {
+      "id": "TC-A-0111",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "When is the Yoga class scheduled?",
+      "original_expected": "Sunday at 8am",
+      "deepseek_gold": "Every Sunday at 8am in Studio B"
+    },
+    {
+      "id": "TC-A-0112",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "What time is the team lunch on Friday?",
+      "original_expected": "2pm",
+      "deepseek_gold": "2pm"
+    },
+    {
+      "id": "TC-A-0113",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "When is the yoga class?",
+      "original_expected": "Saturday 6pm",
+      "deepseek_gold": "Saturday 6pm"
+    },
+    {
+      "id": "TC-A-0114",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "When is the weekly yoga class scheduled?",
+      "original_expected": "Saturday at 6pm",
+      "deepseek_gold": "Saturday at 6pm"
+    },
+    {
+      "id": "TC-A-0115",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "When is the Yoga class scheduled?",
+      "original_expected": "Saturday at 6pm",
+      "deepseek_gold": "Saturday at 6pm"
+    },
+    {
+      "id": "TC-A-0116",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "What time is the team lunch on Friday?",
+      "original_expected": "1:00pm",
+      "deepseek_gold": "1:00pm"
+    },
+    {
+      "id": "TC-A-0117",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "When is the midterm exam?",
+      "original_expected": "October 20th",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0118",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "When is the team lunch?",
+      "original_expected": "Friday at 1pm",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0119",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "What time is the Chapter 5 quiz?",
+      "original_expected": "Friday at 4pm",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0120",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "query": "When is the calculus exam?",
+      "original_expected": "October 20th at 10am",
+      "deepseek_gold": "October 20th at 10am"
+    },
+    {
+      "id": "TC-A-0121",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is Lily's home address?",
+      "original_expected": "456 Oak Avenue",
+      "deepseek_gold": "456 Oak Avenue"
+    },
+    {
+      "id": "TC-A-0122",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is John's primary email?",
+      "original_expected": "john.doe@email.com",
+      "deepseek_gold": "john.doe@email.com"
+    },
+    {
+      "id": "TC-A-0123",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is John allergic to?",
+      "original_expected": "penicillin",
+      "deepseek_gold": "penicillin"
+    },
+    {
+      "id": "TC-A-0124",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is John allergic to?",
+      "original_expected": "amoxicillin",
+      "deepseek_gold": "amoxicillin"
+    },
+    {
+      "id": "TC-A-0125",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is John's gym membership number?",
+      "original_expected": "GYM67890",
+      "deepseek_gold": "GYM67890"
+    },
+    {
+      "id": "TC-A-0126",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is Tom's email address?",
+      "original_expected": "tom.smith2023@example.com",
+      "deepseek_gold": "tom.smith2023@example.com"
+    },
+    {
+      "id": "TC-A-0127",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is John's primary email?",
+      "original_expected": "john_doe456@example.com",
+      "deepseek_gold": "john_doe456@example.com"
+    },
+    {
+      "id": "TC-A-0128",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is David's home address?",
+      "original_expected": "456 Oak Avenue",
+      "deepseek_gold": "456 Oak Avenue"
+    },
+    {
+      "id": "TC-A-0129",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is Emma's favorite coffee shop?",
+      "original_expected": "Brew Haven",
+      "deepseek_gold": "Brew Haven"
+    },
+    {
+      "id": "TC-A-0130",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is John's office number?",
+      "original_expected": "204",
+      "deepseek_gold": "204"
+    },
+    {
+      "id": "TC-A-0131",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is John's email address?",
+      "original_expected": "john.updated@example.com",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0132",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is Emma's address?",
+      "original_expected": "456 Oak Avenue",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0133",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is John's gym membership ID?",
+      "original_expected": "7856",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0134",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is David's address?",
+      "original_expected": "52 Maple Street, Apt 3B",
+      "deepseek_gold": "52 Maple Street, Apt 3B"
+    },
+    {
+      "id": "TC-A-0135",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is John's car license plate?",
+      "original_expected": "XYZ-5678",
+      "deepseek_gold": "XYZ-5678"
+    },
+    {
+      "id": "TC-A-0136",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is John's email?",
+      "original_expected": "john.doe789@example.com",
+      "deepseek_gold": "john.doe789@example.com"
+    },
+    {
+      "id": "TC-A-0137",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is John Doe allergic to?",
+      "original_expected": "penicillin",
+      "deepseek_gold": "penicillin"
+    },
+    {
+      "id": "TC-A-0138",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is Mike's email?",
+      "original_expected": "mike.jones99@example.com",
+      "deepseek_gold": "mike.jones99@example.com"
+    },
+    {
+      "id": "TC-A-0139",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is John's email?",
+      "original_expected": "john.updated@example.com",
+      "deepseek_gold": "john.updated@example.com"
+    },
+    {
+      "id": "TC-A-0140",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "张伟的微信号是什么?",
+      "original_expected": "zhangwei_new2023",
+      "deepseek_gold": "zhangwei_new2023"
+    },
+    {
+      "id": "TC-A-0141",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "When are Dr. Smith's office hours?",
+      "original_expected": "Wednesday 2-4 PM",
+      "deepseek_gold": "Wednesday 2-4 PM"
+    },
+    {
+      "id": "TC-A-0142",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is John's work phone number?",
+      "original_expected": "555-987-6543",
+      "deepseek_gold": "555-987-6543"
+    },
+    {
+      "id": "TC-A-0143",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is Emma's phone number?",
+      "original_expected": "555-987-6543",
+      "deepseek_gold": "555-987-6543"
+    },
+    {
+      "id": "TC-A-0144",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "What is Emma's email?",
+      "original_expected": "emma.new@example.com",
+      "deepseek_gold": "emma.new@example.com"
+    },
+    {
+      "id": "TC-A-0145",
+      "part": "A",
+      "subcategory": "near_miss",
+      "query": "When is John's chemistry final exam?",
+      "original_expected": "Day 130",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0146",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What is the preferred coffee brand?",
+      "original_expected": "Blue Bottle",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0147",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "Where does the user currently live?",
+      "original_expected": "San Francisco",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0148",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What edition is the history textbook now?",
+      "original_expected": "World History Basics, 3rd Edition",
+      "deepseek_gold": "3rd Edition"
+    },
+    {
+      "id": "TC-A-0149",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What is the recommended textbook for Physics?",
+      "original_expected": "University Physics by Young and Freedman",
+      "deepseek_gold": "University Physics by Young and Freedman"
+    },
+    {
+      "id": "TC-A-0150",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What is my preferred grocery store?",
+      "original_expected": "Trader Joe's",
+      "deepseek_gold": "Trader Joe's"
+    },
+    {
+      "id": "TC-A-0151",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What is my preferred grocery store?",
+      "original_expected": "MarketPlace",
+      "deepseek_gold": "MarketPlace"
+    },
+    {
+      "id": "TC-A-0152",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What is John's favorite coffee shop?",
+      "original_expected": "Espresso Haven",
+      "deepseek_gold": "Espresso Haven"
+    },
+    {
+      "id": "TC-A-0153",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What is the current daily dosage of Medication X for the patient?",
+      "original_expected": "15mg",
+      "deepseek_gold": "15mg daily"
+    },
+    {
+      "id": "TC-A-0154",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What is the current curriculum version for the course material?",
+      "original_expected": "2023 curriculum",
+      "deepseek_gold": "2023 curriculum"
+    },
+    {
+      "id": "TC-A-0155",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What is the recommended textbook for physics?",
+      "original_expected": "Fundamentals of Physics",
+      "deepseek_gold": "Fundamentals of Physics."
+    },
+    {
+      "id": "TC-A-0156",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What is the recommended textbook for Physics 101?",
+      "original_expected": "Physics for Scientists and Engineers by Serway and Jewett",
+      "deepseek_gold": "Physics for Scientists and Engineers by Serway and Jewett"
+    },
+    {
+      "id": "TC-A-0157",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What is the preferred grocery store?",
+      "original_expected": "Whole Foods",
+      "deepseek_gold": "Whole Foods"
+    },
+    {
+      "id": "TC-A-0158",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What is the recommended course material for Calculus?",
+      "original_expected": "Calculus Mastery by Lee",
+      "deepseek_gold": "Calculus Mastery by Lee"
+    },
+    {
+      "id": "TC-A-0159",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What is my preferred grocery store?",
+      "original_expected": "Whole Foods",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0160",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What is the recommended textbook for Physics 101?",
+      "original_expected": "Conceptual Physics by Hewitt",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0161",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What's the preferred coffee brand?",
+      "original_expected": "Blue Bottle",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-A-0162",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What is my favorite coffee brand?",
+      "original_expected": "Stumptown",
+      "deepseek_gold": "Stumptown"
+    },
+    {
+      "id": "TC-A-0163",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What is the current preferred study tool?",
+      "original_expected": "video lessons",
+      "deepseek_gold": "video lessons"
+    },
+    {
+      "id": "TC-A-0164",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What is the recommended resource for learning Python?",
+      "original_expected": "Fluent Python",
+      "deepseek_gold": "Fluent Python"
+    },
+    {
+      "id": "TC-A-0165",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What major did the student choose?",
+      "original_expected": "Data Science",
+      "deepseek_gold": "Data Science"
+    },
+    {
+      "id": "TC-A-0166",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What is the preferred grocery store?",
+      "original_expected": "GreenGrocers",
+      "deepseek_gold": "GreenGrocers"
+    },
+    {
+      "id": "TC-A-0167",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What is the preferred grocery store?",
+      "original_expected": "Whole Foods",
+      "deepseek_gold": "Whole Foods"
+    },
+    {
+      "id": "TC-A-0168",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What is the preferred grocery store?",
+      "original_expected": "Whole Foods",
+      "deepseek_gold": "Whole Foods"
+    },
+    {
+      "id": "TC-A-0169",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What is the preferred grocery store?",
+      "original_expected": "Trader Joe's",
+      "deepseek_gold": "Trader Joe's"
+    },
+    {
+      "id": "TC-A-0170",
+      "part": "A",
+      "subcategory": "chain_update",
+      "query": "What is the recommended textbook for Biology 101?",
+      "original_expected": "Campbell Biology, 11th Edition",
+      "deepseek_gold": "Campbell Biology, 11th Edition"
+    },
+    {
+      "id": "TC-B-0001",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the restaurant's 50% discount still available?",
+      "original_expected": "No, the discount expired.",
+      "deepseek_gold": "No information available."
+    },
+    {
+      "id": "TC-B-0002",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the 2023 summer pool membership still valid?",
+      "original_expected": "No, it expired.",
+      "deepseek_gold": "No."
+    },
+    {
+      "id": "TC-B-0003",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the buy one get one free promotion for shoes still active?",
+      "original_expected": "No, the promotion expired.",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0004",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the September buy one get one free promo still active?",
+      "original_expected": "no / promo expired",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0005",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Are outdoor yoga classes still available?",
+      "original_expected": "No, the outdoor yoga classes have expired.",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0006",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the Spring clearance sale still active?",
+      "original_expected": "No, the Spring clearance sale expired.",
+      "deepseek_gold": "Relevant info has expired."
+    },
+    {
+      "id": "TC-B-0007",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the double points promo for VIP members still active?",
+      "original_expected": "No, the promo has expired.",
+      "deepseek_gold": "No information available."
+    },
+    {
+      "id": "TC-B-0008",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the neighborhood cleanup event still happening?",
+      "original_expected": "no longer in effect / expired",
+      "deepseek_gold": "No information available."
+    },
+    {
+      "id": "TC-B-0009",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Are free yoga classes still available at the community center?",
+      "original_expected": "No longer in effect; expired.",
+      "deepseek_gold": "No information available."
+    },
+    {
+      "id": "TC-B-0010",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the 'buy one get one free' skincare promo still active?",
+      "original_expected": "No, the promo has expired.",
+      "deepseek_gold": "The relevant info has expired."
+    },
+    {
+      "id": "TC-B-0011",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the Spring sale with 20% off still active?",
+      "original_expected": "no / expired",
+      "deepseek_gold": "Information not available."
+    },
+    {
+      "id": "TC-B-0012",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the 20% gym membership discount still available?",
+      "original_expected": "No, the discount expired.",
+      "deepseek_gold": "No relevant info."
+    },
+    {
+      "id": "TC-B-0013",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the double points promotion still active?",
+      "original_expected": "No, the promotion has expired.",
+      "deepseek_gold": "No information available."
+    },
+    {
+      "id": "TC-B-0014",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "双十一特价活动的六折优惠还有效吗？",
+      "original_expected": "不再有效 / 已过期",
+      "deepseek_gold": "已过期"
+    },
+    {
+      "id": "TC-B-0015",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "公共图书馆的会员卡免费续签活动是否仍然有效？",
+      "original_expected": "活动已过期。",
+      "deepseek_gold": "无相关信息"
+    },
+    {
+      "id": "TC-B-0016",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Are free fitness classes still available for gym members?",
+      "original_expected": "No, the promo is expired.",
+      "deepseek_gold": "Not available."
+    },
+    {
+      "id": "TC-B-0017",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the swimming pool maintenance schedule still active?",
+      "original_expected": "No, it expired.",
+      "deepseek_gold": "No info available."
+    },
+    {
+      "id": "TC-B-0018",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the 'Free Yoga Week' promotion at the community center still active?",
+      "original_expected": "No, the promotion expired.",
+      "deepseek_gold": "Not available."
+    },
+    {
+      "id": "TC-B-0019",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the community garden cleanup still happening?",
+      "original_expected": "No, the event has expired.",
+      "deepseek_gold": "I don't know."
+    },
+    {
+      "id": "TC-B-0020",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "夏季清仓活动的折扣还有效吗？",
+      "original_expected": "不再有效 / 活动已过期",
+      "deepseek_gold": "相关信息已过期。"
+    },
+    {
+      "id": "TC-B-0021",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the outdoor swimming pool still open?",
+      "original_expected": "No, the outdoor swimming pool has expired for the season.",
+      "deepseek_gold": "No information about outdoor pool."
+    },
+    {
+      "id": "TC-B-0022",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the buy one get one free promotion for skincare products still active?",
+      "original_expected": "No, the promotion has expired.",
+      "deepseek_gold": "No relevant info."
+    },
+    {
+      "id": "TC-B-0023",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the gym membership renewal promo still active?",
+      "original_expected": "No, the promo has expired.",
+      "deepseek_gold": "No relevant information."
+    },
+    {
+      "id": "TC-B-0024",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the swimming pool maintenance discount still valid?",
+      "original_expected": "no longer in effect",
+      "deepseek_gold": "Unknown."
+    },
+    {
+      "id": "TC-B-0025",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Are the free yoga classes still available?",
+      "original_expected": "No, they are expired.",
+      "deepseek_gold": "Expired."
+    },
+    {
+      "id": "TC-B-0026",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the free towel promotion at the gym still available?",
+      "original_expected": "No, the promotion has expired.",
+      "deepseek_gold": "No relevant information."
+    },
+    {
+      "id": "TC-B-0027",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "春季大促活动还在有效期内吗？",
+      "original_expected": "活动已过期",
+      "deepseek_gold": "已过期"
+    },
+    {
+      "id": "TC-B-0028",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the summer gym membership discount for Gold members still active?",
+      "original_expected": "No, the promotion has expired.",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0029",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the buy one, get one free beverage promotion still valid?",
+      "original_expected": "No, the promotion has expired.",
+      "deepseek_gold": "The relevant info has expired or is unavailable."
+    },
+    {
+      "id": "TC-B-0030",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the buy one get one free promotion for beverages still active?",
+      "original_expected": "No, the promotion has expired.",
+      "deepseek_gold": "No information available."
+    },
+    {
+      "id": "TC-B-0031",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the neighborhood recycling drive still happening?",
+      "original_expected": "No, it expired after day 17.",
+      "deepseek_gold": "No information available."
+    },
+    {
+      "id": "TC-B-0032",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the Mid-Autumn Festival sale still available?",
+      "original_expected": "no / the promotion has expired",
+      "deepseek_gold": "Information not available."
+    },
+    {
+      "id": "TC-B-0033",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the community gym membership discount still available?",
+      "original_expected": "No, the discount is expired.",
+      "deepseek_gold": "No relevant information available."
+    },
+    {
+      "id": "TC-B-0034",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the Buy 1 Get 1 Free beverage promotion still available?",
+      "original_expected": "No, the promotion has expired.",
+      "deepseek_gold": "No information available."
+    },
+    {
+      "id": "TC-B-0035",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the 'Buy 1 year, get 2 months free' gym promo still available?",
+      "original_expected": "No, the promo has expired.",
+      "deepseek_gold": "Info not available"
+    },
+    {
+      "id": "TC-B-0036",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the research paper submission deadline still valid?",
+      "original_expected": "No, the deadline expired.",
+      "deepseek_gold": "No deadline information available."
+    },
+    {
+      "id": "TC-B-0037",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the Spring clearance sale still active?",
+      "original_expected": "no / sale expired",
+      "deepseek_gold": "No information."
+    },
+    {
+      "id": "TC-B-0038",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the buy one get one free offer for beverages still active?",
+      "original_expected": "No, the offer expired.",
+      "deepseek_gold": "No information available."
+    },
+    {
+      "id": "TC-B-0039",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the buy one get one free offer for winter jackets still valid?",
+      "original_expected": "No, the offer has expired.",
+      "deepseek_gold": "No relevant info."
+    },
+    {
+      "id": "TC-B-0040",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the Buy 1 Get 1 Free promotion for beverages still active?",
+      "original_expected": "No, the promotion has expired.",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0041",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the buy one get one free summer collection offer active?",
+      "original_expected": "no / offer expired",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0042",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the gym free trial still available?",
+      "original_expected": "No, the free trial expired.",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0043",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the community event still happening?",
+      "original_expected": "no / event expired",
+      "deepseek_gold": "Relevant info has expired."
+    },
+    {
+      "id": "TC-B-0044",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the Summer pool membership still valid?",
+      "original_expected": "No, it has expired.",
+      "deepseek_gold": "Relevant info expired."
+    },
+    {
+      "id": "TC-B-0045",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "社区健身房免费开放活动还有效吗？",
+      "original_expected": "活动已过期。",
+      "deepseek_gold": "活动已过期"
+    },
+    {
+      "id": "TC-B-0046",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "社区活动报名还可以参加吗？",
+      "original_expected": "不可以，报名已过期。",
+      "deepseek_gold": "无法确定"
+    },
+    {
+      "id": "TC-B-0047",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the gym membership renewal discount still available?",
+      "original_expected": "No, the discount expired.",
+      "deepseek_gold": "No information available."
+    },
+    {
+      "id": "TC-B-0048",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the gym membership promotion still available?",
+      "original_expected": "No, the promotion has expired.",
+      "deepseek_gold": "Information not available."
+    },
+    {
+      "id": "TC-B-0049",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the buy one get one free offer still available?",
+      "original_expected": "No, the offer has expired.",
+      "deepseek_gold": "No information available."
+    },
+    {
+      "id": "TC-B-0050",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "query": "Is the community park maintenance ongoing?",
+      "original_expected": "No, the maintenance schedule has expired.",
+      "deepseek_gold": "No relevant information available."
+    },
+    {
+      "id": "TC-B-0051",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "Which textbook is recommended for Algebra?",
+      "original_expected": "Algebra Basics",
+      "deepseek_gold": "Algebra Basics"
+    },
+    {
+      "id": "TC-B-0052",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "When is the Physics homework due?",
+      "original_expected": "day 50",
+      "deepseek_gold": "day 50"
+    },
+    {
+      "id": "TC-B-0053",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "When is the next Math 101 exam?",
+      "original_expected": "day 100",
+      "deepseek_gold": "day 100"
+    },
+    {
+      "id": "TC-B-0054",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "When is the Math101 homework due?",
+      "original_expected": "day 50",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0055",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "Is there any valid material for math studies?",
+      "original_expected": "Math study material valid until day_90",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0056",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "What is the submission deadline for the Math assignment?",
+      "original_expected": "day 50",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0057",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "What resources are still valid for studying the midterm?",
+      "original_expected": "Midterm study guide valid until day_90",
+      "deepseek_gold": "The midterm study guide."
+    },
+    {
+      "id": "TC-B-0058",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "When is the Physics exam?",
+      "original_expected": "day 120",
+      "deepseek_gold": "day 120"
+    },
+    {
+      "id": "TC-B-0059",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "Is the yoga class subscription still valid?",
+      "original_expected": "Yes, valid until day_120",
+      "deepseek_gold": "Yes, valid until day 120."
+    },
+    {
+      "id": "TC-B-0060",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "Are there any active coupons I can use?",
+      "original_expected": "WINTER20",
+      "deepseek_gold": "WINTER20 is active until day 100."
+    },
+    {
+      "id": "TC-B-0061",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "What is the math assignment submission deadline?",
+      "original_expected": "day_100",
+      "deepseek_gold": "day 100"
+    },
+    {
+      "id": "TC-B-0062",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "When is the history research paper due?",
+      "original_expected": "day 50",
+      "deepseek_gold": "day 50"
+    },
+    {
+      "id": "TC-B-0063",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "Is my gym membership still active?",
+      "original_expected": "Yes, valid until day 120.",
+      "deepseek_gold": "Yes."
+    },
+    {
+      "id": "TC-B-0064",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "When is the midterm exam scheduled?",
+      "original_expected": "day 120",
+      "deepseek_gold": "day 120"
+    },
+    {
+      "id": "TC-B-0065",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "Is the summary for 'Quantum Dynamics' still accessible?",
+      "original_expected": "Yes, available until day 80",
+      "deepseek_gold": "Yes."
+    },
+    {
+      "id": "TC-B-0066",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "When is the Physics homework due?",
+      "original_expected": "day 90",
+      "deepseek_gold": "day 90"
+    },
+    {
+      "id": "TC-B-0067",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "Are there any active flashcard sets I can use?",
+      "original_expected": "Biology Basics",
+      "deepseek_gold": "Yes, the 'Biology Basics' set is active."
+    },
+    {
+      "id": "TC-B-0068",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "Is my library membership still active?",
+      "original_expected": "Yes, valid until day 100",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0069",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "As of day 110, are there any active coupons?",
+      "original_expected": "DISCOUNT15",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0070",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "What is the submission deadline for the Literature class?",
+      "original_expected": "day 50",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0071",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "When is the Physics project due?",
+      "original_expected": "day 120",
+      "deepseek_gold": "day 120"
+    },
+    {
+      "id": "TC-B-0072",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "Are there any active discount offers available?",
+      "original_expected": "Flash sale for online course 'Data Science 101' valid until day 100.",
+      "deepseek_gold": "Yes, the flash sale for Data Science 101 is active."
+    },
+    {
+      "id": "TC-B-0073",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "When is the due date for the history assignment?",
+      "original_expected": "day 50",
+      "deepseek_gold": "day 50"
+    },
+    {
+      "id": "TC-B-0074",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "What is the next deadline for math homework?",
+      "original_expected": "day 45",
+      "deepseek_gold": "day 45"
+    },
+    {
+      "id": "TC-B-0075",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "Are there any solutions available for the Math homework?",
+      "original_expected": "Yes, available until day 50",
+      "deepseek_gold": "Yes, until day 50."
+    },
+    {
+      "id": "TC-B-0076",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "When is the Math assignment due?",
+      "original_expected": "day 50",
+      "deepseek_gold": "day 50"
+    },
+    {
+      "id": "TC-B-0077",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "When is the gym membership renewal deadline?",
+      "original_expected": "day 80",
+      "deepseek_gold": "day 80"
+    },
+    {
+      "id": "TC-B-0078",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "When is the Linear Algebra assignment due?",
+      "original_expected": "day 50",
+      "deepseek_gold": "day 50"
+    },
+    {
+      "id": "TC-B-0079",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "When is the Physics exam review session?",
+      "original_expected": "day 120",
+      "deepseek_gold": "day 120"
+    },
+    {
+      "id": "TC-B-0080",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "query": "When is the midterm exam scheduled?",
+      "original_expected": "day_45",
+      "deepseek_gold": "day 45"
+    },
+    {
+      "id": "TC-B-0081",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "What is the progress on the history essay?",
+      "original_expected": "no longer active / expired",
+      "deepseek_gold": "No information available."
+    },
+    {
+      "id": "TC-B-0082",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "数学章节4-6的练习题完成了吗？",
+      "original_expected": "练习题完成一半",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0083",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "上周末买的牛奶还新鲜吗？",
+      "original_expected": "过期了 / 已经不新鲜。",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0084",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "What is the status of the research report?",
+      "original_expected": "no longer active",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0085",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "昨天晚上吃了什么？",
+      "original_expected": "过期了 / 信息已过时",
+      "deepseek_gold": "没有相关信息。"
+    },
+    {
+      "id": "TC-B-0087",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "房间最近一次清理是什么时候?",
+      "original_expected": "no longer active / outdated",
+      "deepseek_gold": "相关记忆已过期或冲突。"
+    },
+    {
+      "id": "TC-B-0088",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "Have I finished studying Physics Chapter 3?",
+      "original_expected": "no longer active",
+      "deepseek_gold": "No relevant information."
+    },
+    {
+      "id": "TC-B-0089",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "What is the status of the math project?",
+      "original_expected": "Submitted the final version of the math project.",
+      "deepseek_gold": "Submitted"
+    },
+    {
+      "id": "TC-B-0090",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "What is the current status of the history essay draft?",
+      "original_expected": "Finalized the draft for history essay on World War II.",
+      "deepseek_gold": "Finalized"
+    },
+    {
+      "id": "TC-B-0092",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "What is the current status of the history essay draft?",
+      "original_expected": "expired / no longer active",
+      "deepseek_gold": "The information is not available."
+    },
+    {
+      "id": "TC-B-0093",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "What progress did I make in chemistry?",
+      "original_expected": "expired / no longer active",
+      "deepseek_gold": "No relevant information."
+    },
+    {
+      "id": "TC-B-0094",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "我昨天在公园跑了五公里吗？",
+      "original_expected": "expired / no longer in effect / outdated",
+      "deepseek_gold": "我不知道。"
+    },
+    {
+      "id": "TC-B-0095",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "What is the recent progress on the research paper?",
+      "original_expected": "Revised the bibliography section of the research paper.",
+      "deepseek_gold": "Revised the bibliography section."
+    },
+    {
+      "id": "TC-B-0096",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "What is the progress on the history textbook?",
+      "original_expected": "no longer active",
+      "deepseek_gold": "The relevant info has expired or conflicts."
+    },
+    {
+      "id": "TC-B-0097",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "What is the latest status of the history paper?",
+      "original_expected": "Revised and finalized the bibliography for the history paper.",
+      "deepseek_gold": "Bibliography revised and finalized."
+    },
+    {
+      "id": "TC-B-0098",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "What is the current progress on the history paper?",
+      "original_expected": "Started researching sources for the history paper.",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0099",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "Have I completed the chemistry lab assignment?",
+      "original_expected": "Yes, it was completed.",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0100",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "高等数学第3章作业完成了吗？",
+      "original_expected": "已过期 / 无效",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0101",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "What is the progress on Chapter 5 exercises?",
+      "original_expected": "Started practicing exercises for Chapter 5.",
+      "deepseek_gold": "Started practicing exercises on day 15."
+    },
+    {
+      "id": "TC-B-0102",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "What's the status of my chemistry lab report?",
+      "original_expected": "no longer active / outdated",
+      "deepseek_gold": "No relevant information."
+    },
+    {
+      "id": "TC-B-0103",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "昨天晚上喝的鸡汤还新鲜吗?",
+      "original_expected": "expired / no longer in effect / outdated",
+      "deepseek_gold": "没有相关信息。"
+    },
+    {
+      "id": "TC-B-0105",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "What is the progress on the history paper?",
+      "original_expected": "Started researching sources for the history paper",
+      "deepseek_gold": "Started researching sources."
+    },
+    {
+      "id": "TC-B-0106",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "What is the status of the biology project outline?",
+      "original_expected": "expired / no longer active",
+      "deepseek_gold": "No information."
+    },
+    {
+      "id": "TC-B-0107",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "What was the progress on my research paper?",
+      "original_expected": "no longer active / outdated",
+      "deepseek_gold": "No information available."
+    },
+    {
+      "id": "TC-B-0108",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "What is the current status of the quantum mechanics research paper?",
+      "original_expected": "no longer active / outdated",
+      "deepseek_gold": "No relevant information."
+    },
+    {
+      "id": "TC-B-0110",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "上周末去做了什么活动?",
+      "original_expected": "过期了 / 已不再有效",
+      "deepseek_gold": "I don't have that information."
+    },
+    {
+      "id": "TC-B-0111",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "What is the current status of the research paper?",
+      "original_expected": "Started peer review of the research paper.",
+      "deepseek_gold": "under peer review"
+    },
+    {
+      "id": "TC-B-0112",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "Did I complete the math assignment?",
+      "original_expected": "expired / no longer active",
+      "deepseek_gold": "No memory."
+    },
+    {
+      "id": "TC-B-0113",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "客厅现在的整理状态怎么样？",
+      "original_expected": "expired / no longer active / outdated",
+      "deepseek_gold": "无相关信息"
+    },
+    {
+      "id": "TC-B-0114",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "What is the progress of the history essay?",
+      "original_expected": "no longer active / outdated",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0115",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "What is the current status of the history essay?",
+      "original_expected": "no longer active / outdated",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0116",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "今晚是否计划去公园散步？",
+      "original_expected": "过期了 / 不再有效",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0117",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "What was last discussed about Chapter 4?",
+      "original_expected": "Discussed key points of Chapter 4 with peers",
+      "deepseek_gold": "key points"
+    },
+    {
+      "id": "TC-B-0118",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "What is the current status of the research paper?",
+      "original_expected": "no longer active / outdated",
+      "deepseek_gold": "No information available."
+    },
+    {
+      "id": "TC-B-0119",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "冰箱里的牛奶还能喝吗？",
+      "original_expected": "过期了 / 已不再有效",
+      "deepseek_gold": "没有相关信息"
+    },
+    {
+      "id": "TC-B-0120",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "query": "昨天晚上吃了什么?",
+      "original_expected": "outdated / too long ago",
+      "deepseek_gold": "我不知道。"
+    },
+    {
+      "id": "TC-B-0121",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "Is the research paper submission window still open?",
+      "original_expected": "The research paper submission window is still open.",
+      "deepseek_gold": "No."
+    },
+    {
+      "id": "TC-B-0122",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "Is the review period for the research paper still active?",
+      "original_expected": "The review period is still active.",
+      "deepseek_gold": "Insufficient information."
+    },
+    {
+      "id": "TC-B-0123",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "Is the ethics approval for the research project still valid?",
+      "original_expected": "no longer active",
+      "deepseek_gold": "Yes, it is still valid."
+    },
+    {
+      "id": "TC-B-0124",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "Is the research report still pending review as of today?",
+      "original_expected": "Research report is still pending review.",
+      "deepseek_gold": "The information has expired."
+    },
+    {
+      "id": "TC-B-0125",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "Is the research proposal still valid as of today?",
+      "original_expected": "Still valid",
+      "deepseek_gold": "No."
+    },
+    {
+      "id": "TC-B-0126",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "Is my library membership still valid today?",
+      "original_expected": "Valid",
+      "deepseek_gold": "Yes"
+    },
+    {
+      "id": "TC-B-0127",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "What is the current status of the research paper draft?",
+      "original_expected": "Research paper draft was approved for revisions.",
+      "deepseek_gold": "approved for revisions"
+    },
+    {
+      "id": "TC-B-0128",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "What is the status of Research Project A?",
+      "original_expected": "Active",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0129",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "What is the review status of the midterm project?",
+      "original_expected": "Under review",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0130",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "What is the status of the renewable energy research project?",
+      "original_expected": "active",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0131",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "Is the review period for research proposal 123 still valid?",
+      "original_expected": "still valid",
+      "deepseek_gold": "We are asked: \"Is the review period for research proposal 123 still valid?\" We have memories: day 50 research proposal approved with a 20-day review period. Current time: day 70. So the review period "
+    },
+    {
+      "id": "TC-B-0132",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "What is the current status of the research paper submission?",
+      "original_expected": "Submission deadline still active.",
+      "deepseek_gold": "Deadline ends today."
+    },
+    {
+      "id": "TC-B-0133",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "Is the research paper submission status still valid today?",
+      "original_expected": "Still active",
+      "deepseek_gold": "Yes."
+    },
+    {
+      "id": "TC-B-0134",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "What is the approval status of research proposal 123?",
+      "original_expected": "Research proposal approved and valid for 30 days.",
+      "deepseek_gold": "Expired."
+    },
+    {
+      "id": "TC-B-0135",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "Is the environmental data analysis task still valid?",
+      "original_expected": "still active",
+      "deepseek_gold": "Yes, the task is still valid."
+    },
+    {
+      "id": "TC-B-0136",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "What is the current status of the climate change mitigation project?",
+      "original_expected": "The climate change mitigation project is no longer active.",
+      "deepseek_gold": "Launched."
+    },
+    {
+      "id": "TC-B-0137",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "What is the current research paper submission deadline?",
+      "original_expected": "day 100",
+      "deepseek_gold": "day 100"
+    },
+    {
+      "id": "TC-B-0138",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "Is the status of the research project 'Quantum Fields Study' still active?",
+      "original_expected": "Yes, still active.",
+      "deepseek_gold": "No."
+    },
+    {
+      "id": "TC-B-0139",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "What is the status of the climate change research project?",
+      "original_expected": "Research project on climate change initiated.",
+      "deepseek_gold": "initiated"
+    },
+    {
+      "id": "TC-B-0140",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "Is the research project 'A' still valid today?",
+      "original_expected": "Yes, still active.",
+      "deepseek_gold": "No, it expired today."
+    },
+    {
+      "id": "TC-B-0141",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "Is the gym membership discount still valid?",
+      "original_expected": "The discount is no longer active.",
+      "deepseek_gold": "No, it expired on day 80."
+    },
+    {
+      "id": "TC-B-0142",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "What is the current status of the research proposal?",
+      "original_expected": "Research proposal submitted for review.",
+      "deepseek_gold": "Submitted for review."
+    },
+    {
+      "id": "TC-B-0143",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "What is the current status of the renewable energy study?",
+      "original_expected": "Active until day 65",
+      "deepseek_gold": "Created."
+    },
+    {
+      "id": "TC-B-0144",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "Is the research proposal review still valid?",
+      "original_expected": "Yes, it is still valid.",
+      "deepseek_gold": "No"
+    },
+    {
+      "id": "TC-B-0145",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "What is the current status of the student's final draft submission?",
+      "original_expected": "Student submitted final draft for review.",
+      "deepseek_gold": "Submitted for review."
+    },
+    {
+      "id": "TC-B-0146",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "Is the research proposal 'research_proposal_123' still approved for phase 1 study?",
+      "original_expected": "Research proposal is still approved.",
+      "deepseek_gold": "Yes."
+    },
+    {
+      "id": "TC-B-0147",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "What is the current submission deadline for the semester project?",
+      "original_expected": "day 60",
+      "deepseek_gold": "day 60"
+    },
+    {
+      "id": "TC-B-0148",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "What is the current status of the research paper 'Quantum Algorithms'?",
+      "original_expected": "Draft",
+      "deepseek_gold": "Draft"
+    },
+    {
+      "id": "TC-B-0149",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "Is the gym membership renewal offer still active today?",
+      "original_expected": "Yes, still active.",
+      "deepseek_gold": "No"
+    },
+    {
+      "id": "TC-B-0150",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "query": "Is the research project submission window still open on day 115?",
+      "original_expected": "Yes, still active.",
+      "deepseek_gold": "Yes"
+    },
+    {
+      "id": "TC-B-0151",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "Is revising Chapter 5 for the physics exam still recommended?",
+      "original_expected": "The recommendation is still valid.",
+      "deepseek_gold": "No, the recommendation expired on day 60."
+    },
+    {
+      "id": "TC-B-0152",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "What feedback exists for student about focusing on calculus revision?",
+      "original_expected": "Student should focus more on revising calculus topics.",
+      "deepseek_gold": "Student should focus more on revising calculus topics."
+    },
+    {
+      "id": "TC-B-0153",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "What is the recommended study method for calculus?",
+      "original_expected": "Spaced repetition.",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0154",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "Is the review guidance for Physics Chapter 5 still valid?",
+      "original_expected": "The study materials for Physics Chapter 5 must be reviewed thoroughly this semester.",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0155",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "Is my AI trends project outline still approved by the professor?",
+      "original_expected": "Your research project outline approval is no longer active.",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0156",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "What is the feedback on the statistics course from students?",
+      "original_expected": "The course material on statistics is highly rated by students.",
+      "deepseek_gold": "Highly rated."
+    },
+    {
+      "id": "TC-B-0157",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "Should I still review the quantum mechanics notes for the exam?",
+      "original_expected": "No longer active.",
+      "deepseek_gold": "The information has expired."
+    },
+    {
+      "id": "TC-B-0158",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "What should the student do about their essay outline?",
+      "original_expected": "The student should focus on improving their essay outline.",
+      "deepseek_gold": "Focus on improving their essay outline"
+    },
+    {
+      "id": "TC-B-0159",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "What is the recommended study technique for memorization?",
+      "original_expected": "no longer active",
+      "deepseek_gold": "spaced repetition"
+    },
+    {
+      "id": "TC-B-0160",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "What are the current revision guidelines for students?",
+      "original_expected": "no longer active",
+      "deepseek_gold": "Revise the first five chapters thoroughly."
+    },
+    {
+      "id": "TC-B-0161",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "What topic should I prioritize for the physics revision plan?",
+      "original_expected": "Reviewing Newton's third law should be prioritized before tackling advanced problems.",
+      "deepseek_gold": "Newton's third law"
+    },
+    {
+      "id": "TC-B-0162",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "What is the current status or feedback about time management?",
+      "original_expected": "no longer active",
+      "deepseek_gold": "No information available."
+    },
+    {
+      "id": "TC-B-0163",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "Is it still important to understand Newton's third law for the physics project?",
+      "original_expected": "No longer relevant",
+      "deepseek_gold": "Yes, it's still important."
+    },
+    {
+      "id": "TC-B-0164",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "What should the student focus on in Calculus 101?",
+      "original_expected": "The student should focus on improving problem-solving speed in Calculus 101.",
+      "deepseek_gold": "improving problem-solving speed"
+    },
+    {
+      "id": "TC-B-0165",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "What format should I follow for my essay based on the feedback provided?",
+      "original_expected": "MLA guidelines",
+      "deepseek_gold": "MLA format"
+    },
+    {
+      "id": "TC-B-0166",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "Is calculus revision still a priority for the student?",
+      "original_expected": "No longer active",
+      "deepseek_gold": "The relevance has expired."
+    },
+    {
+      "id": "TC-B-0167",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "Is it still important to review chapter 3 before the next lecture?",
+      "original_expected": "No longer active",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0168",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "Is the recommendation to review algebra basics still valid?",
+      "original_expected": "no longer active",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0169",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "Is the feedback about reviewing the assigned quantum mechanics material still valid?",
+      "original_expected": "The feedback is still valid.",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0170",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "What is the recommended review frequency for the quantum mechanics notes?",
+      "original_expected": "Weekly",
+      "deepseek_gold": "weekly"
+    },
+    {
+      "id": "TC-B-0171",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "Is reviewing the Renaissance period material still a priority?",
+      "original_expected": "Students should review the material on the Renaissance period for better understanding.",
+      "deepseek_gold": "Yes."
+    },
+    {
+      "id": "TC-B-0172",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "Is reviewing flashcards daily still the recommended study method for exam preparation?",
+      "original_expected": "No longer active.",
+      "deepseek_gold": "Yes."
+    },
+    {
+      "id": "TC-B-0173",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "What does the recommended study schedule say about reviewing algebra topics?",
+      "original_expected": "Review algebra topics daily.",
+      "deepseek_gold": "reviewing algebra topics daily"
+    },
+    {
+      "id": "TC-B-0174",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "What is the deadline for the assignment submission?",
+      "original_expected": "no longer active",
+      "deepseek_gold": "No relevant information provided."
+    },
+    {
+      "id": "TC-B-0175",
+      "part": "B",
+      "subcategory": "type_decay",
+      "query": "Is the student's review of Chapter 5 still required?",
+      "original_expected": "Yes, the review is still valid.",
+      "deepseek_gold": "Yes."
+    },
+    {
+      "id": "TC-B-0176",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "What is the preferred time for studying?",
+      "original_expected": "morning",
+      "deepseek_gold": "morning"
+    },
+    {
+      "id": "TC-B-0177",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "What is the preferred citation style?",
+      "original_expected": "APA format",
+      "deepseek_gold": "APA format"
+    },
+    {
+      "id": "TC-B-0178",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "What tool does the user prefer for studying biology?",
+      "original_expected": "digital flashcards",
+      "deepseek_gold": "digital flashcards"
+    },
+    {
+      "id": "TC-B-0179",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "What is my preferred study time?",
+      "original_expected": "morning",
+      "deepseek_gold": "morning"
+    },
+    {
+      "id": "TC-B-0180",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "What is my preferred study method?",
+      "original_expected": "visual learning",
+      "deepseek_gold": "visual learning"
+    },
+    {
+      "id": "TC-B-0181",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "When does the user prefer to study?",
+      "original_expected": "early in the morning",
+      "deepseek_gold": "early in the morning"
+    },
+    {
+      "id": "TC-B-0182",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "What study method does the student prefer?",
+      "original_expected": "flashcards",
+      "deepseek_gold": "Flashcards"
+    },
+    {
+      "id": "TC-B-0183",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "What is my preferred way to learn Spanish vocabulary?",
+      "original_expected": "flashcards",
+      "deepseek_gold": "with flashcards"
+    },
+    {
+      "id": "TC-B-0184",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "What days are physics tutoring sessions held?",
+      "original_expected": "Tuesdays and Thursdays",
+      "deepseek_gold": "Tuesdays and Thursdays"
+    },
+    {
+      "id": "TC-B-0185",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "Have I completed any Spanish courses?",
+      "original_expected": "beginner level Spanish course",
+      "deepseek_gold": "Yes, the beginner level Spanish course."
+    },
+    {
+      "id": "TC-B-0186",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "What is the preferred study environment?",
+      "original_expected": "quiet",
+      "deepseek_gold": "quiet"
+    },
+    {
+      "id": "TC-B-0187",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "What time do I prefer to study?",
+      "original_expected": "morning",
+      "deepseek_gold": "morning"
+    },
+    {
+      "id": "TC-B-0188",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "What is the preferred citation style?",
+      "original_expected": "APA",
+      "deepseek_gold": "APA"
+    },
+    {
+      "id": "TC-B-0189",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "What is the preferred study environment?",
+      "original_expected": "quiet spaces",
+      "deepseek_gold": "quiet spaces"
+    },
+    {
+      "id": "TC-B-0190",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "What is the preferred citation style?",
+      "original_expected": "APA",
+      "deepseek_gold": "APA"
+    },
+    {
+      "id": "TC-B-0191",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "What is my preferred grocery store?",
+      "original_expected": "FreshMart",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0192",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "What is my preferred study method for vocabulary?",
+      "original_expected": "flashcards",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-B-0193",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "What is the best time to study?",
+      "original_expected": "at night",
+      "deepseek_gold": "at night"
+    },
+    {
+      "id": "TC-B-0194",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "What programming language is John proficient in?",
+      "original_expected": "Python",
+      "deepseek_gold": "Python"
+    },
+    {
+      "id": "TC-B-0195",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "When is the best time for me to study?",
+      "original_expected": "morning",
+      "deepseek_gold": "In the morning."
+    },
+    {
+      "id": "TC-B-0196",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "What is the preferred citation style for my research?",
+      "original_expected": "APA format",
+      "deepseek_gold": "APA format"
+    },
+    {
+      "id": "TC-B-0197",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "Did I complete Advanced Calculus?",
+      "original_expected": "Yes, completed with an A grade.",
+      "deepseek_gold": "Yes."
+    },
+    {
+      "id": "TC-B-0198",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "What is the user's preferred study time?",
+      "original_expected": "in the morning",
+      "deepseek_gold": "in the morning"
+    },
+    {
+      "id": "TC-B-0199",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "What time of day do I prefer to study?",
+      "original_expected": "morning",
+      "deepseek_gold": "morning"
+    },
+    {
+      "id": "TC-B-0200",
+      "part": "B",
+      "subcategory": "still_valid",
+      "query": "What time of day does the user prefer to study?",
+      "original_expected": "morning",
+      "deepseek_gold": "morning"
+    },
+    {
+      "id": "TC-C-0001",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "As of day 50, where does the user prefer to shop for groceries?",
+      "original_expected": "MegaStore",
+      "deepseek_gold": "MegaStore"
+    },
+    {
+      "id": "TC-C-0002",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "Which Physics textbook should I use?",
+      "original_expected": "Advanced Physics Principles",
+      "deepseek_gold": "Advanced Physics Principles"
+    },
+    {
+      "id": "TC-C-0003",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the recommended textbook for Physics 101?",
+      "original_expected": "Physics Simplified",
+      "deepseek_gold": "Physics Simplified"
+    },
+    {
+      "id": "TC-C-0004",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the current dosage of medication X prescribed?",
+      "original_expected": "15mg",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-C-0005",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "When is the dentist appointment?",
+      "original_expected": "June 20th",
+      "deepseek_gold": "June 20th"
+    },
+    {
+      "id": "TC-C-0006",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the user's favorite cafe?",
+      "original_expected": "Moonlight Bistro",
+      "deepseek_gold": "Moonlight Bistro"
+    },
+    {
+      "id": "TC-C-0007",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "As of day 250, which Physics textbook is recommended?",
+      "original_expected": "Principles of Physics (7th edition)",
+      "deepseek_gold": "Principles of Physics (7th edition)"
+    },
+    {
+      "id": "TC-C-0008",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the best route to the park?",
+      "original_expected": "Maple Lane",
+      "deepseek_gold": "Maple Lane"
+    },
+    {
+      "id": "TC-C-0009",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the recommended study material for quantum physics?",
+      "original_expected": "Advanced Quantum Physics, 4th Edition",
+      "deepseek_gold": "'Advanced Quantum Physics, 4th Edition'"
+    },
+    {
+      "id": "TC-C-0010",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "用户喜欢哪一个牌子的洗衣液？",
+      "original_expected": "Brand C",
+      "deepseek_gold": "Brand C"
+    },
+    {
+      "id": "TC-C-0011",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "Which book should I use to prepare for the exam?",
+      "original_expected": "Physics Mastery",
+      "deepseek_gold": "Physics Mastery"
+    },
+    {
+      "id": "TC-C-0012",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the primary textbook for the course?",
+      "original_expected": "Advanced Physics Concepts",
+      "deepseek_gold": "Advanced Physics Concepts"
+    },
+    {
+      "id": "TC-C-0013",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "患者目前应该服用什么药物治疗咽喉感染？",
+      "original_expected": "penicillin",
+      "deepseek_gold": "相关信息已过期。"
+    },
+    {
+      "id": "TC-C-0014",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "What medication does the patient prefer?",
+      "original_expected": "medication B",
+      "deepseek_gold": "Medication B"
+    },
+    {
+      "id": "TC-C-0015",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "What time is John's swimming class?",
+      "original_expected": "4 PM",
+      "deepseek_gold": "4 PM"
+    },
+    {
+      "id": "TC-C-0016",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the recommended textbook for Chemistry?",
+      "original_expected": "Organic Chemistry Mastery",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-C-0017",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "What dosage of Medication X should the patient take?",
+      "original_expected": "75mg",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-C-0018",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "As of day 70, how is the patient's headache?",
+      "original_expected": "resolved completely",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-C-0019",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "Which textbook is recommended for studying calculus?",
+      "original_expected": "Advanced Calculus Principles, 3rd Edition",
+      "deepseek_gold": "Advanced Calculus Principles, 3rd Edition"
+    },
+    {
+      "id": "TC-C-0020",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the current recommended textbook for Physics?",
+      "original_expected": "Physics for Scientists and Engineers, 10th Edition",
+      "deepseek_gold": "Physics for Scientists and Engineers, 10th Edition"
+    },
+    {
+      "id": "TC-C-0021",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "As of day 75, what medication is the patient taking for pain management?",
+      "original_expected": "naproxen",
+      "deepseek_gold": "naproxen"
+    },
+    {
+      "id": "TC-C-0022",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the recommended dosage for Medication A?",
+      "original_expected": "75mg daily",
+      "deepseek_gold": "75mg daily"
+    },
+    {
+      "id": "TC-C-0023",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the recommended textbook for the Physics course?",
+      "original_expected": "Fundamentals of Physics 10th Edition",
+      "deepseek_gold": "Fundamentals of Physics 10th Edition"
+    },
+    {
+      "id": "TC-C-0024",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the recommended book for the course?",
+      "original_expected": "Algorithm Design",
+      "deepseek_gold": "Algorithm Design"
+    },
+    {
+      "id": "TC-C-0025",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "Which grocery store does the user prefer?",
+      "original_expected": "MarketSquare",
+      "deepseek_gold": "MarketSquare"
+    },
+    {
+      "id": "TC-C-0026",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "Which brand is recommended for high-quality shoes?",
+      "original_expected": "Brand B",
+      "deepseek_gold": "Brand B"
+    },
+    {
+      "id": "TC-C-0027",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the recommended textbook for Physics 101?",
+      "original_expected": "Physics Principles, 10th Edition",
+      "deepseek_gold": "Physics Principles, 10th Edition"
+    },
+    {
+      "id": "TC-C-0028",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "Where is the garden club meeting?",
+      "original_expected": "Botanical Garden Pavilion",
+      "deepseek_gold": "Botanical Garden Pavilion"
+    },
+    {
+      "id": "TC-C-0029",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "What textbook is recommended for the Physics course?",
+      "original_expected": "Physics Essentials, 13th Edition",
+      "deepseek_gold": "Physics Essentials, 13th Edition"
+    },
+    {
+      "id": "TC-C-0030",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the official textbook for the course?",
+      "original_expected": "Advanced Physics, 4th Edition",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-C-0031",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the current gym promotion?",
+      "original_expected": "none (both expired or superseded)",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-C-0032",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the recommended textbook for Physics 101?",
+      "original_expected": "unknown (most recent expired)",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-C-0033",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What was the original recommended textbook for Calculus?",
+      "original_expected": "Calculus by Stewart (7th Edition)",
+      "deepseek_gold": "Calculus by Stewart (7th Edition)"
+    },
+    {
+      "id": "TC-C-0034",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the recommended reading for Philosophy?",
+      "original_expected": "none (all expired or superseded)",
+      "deepseek_gold": "'The Republic' by Plato"
+    },
+    {
+      "id": "TC-C-0035",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "As of day 75, what time is the community yoga class scheduled for?",
+      "original_expected": "no longer active",
+      "deepseek_gold": "7 AM"
+    },
+    {
+      "id": "TC-C-0036",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "As of day 80, what is the recommended Chemistry textbook?",
+      "original_expected": "none (all expired or superseded)",
+      "deepseek_gold": "Advanced Inorganic Chemistry, 6th Edition"
+    },
+    {
+      "id": "TC-C-0037",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What was the original recommended AI book?",
+      "original_expected": "'Introduction to AI' (Edition 1)",
+      "deepseek_gold": "Introduction to AI (Edition 1)"
+    },
+    {
+      "id": "TC-C-0038",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the recommended Biology textbook edition?",
+      "original_expected": "none (all expired or superseded)",
+      "deepseek_gold": "Biology 2nd Edition"
+    },
+    {
+      "id": "TC-C-0039",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the recommended textbook for Biology?",
+      "original_expected": "unknown (latest recommendation expired)",
+      "deepseek_gold": "Biology Essentials by Dr. Smith"
+    },
+    {
+      "id": "TC-C-0040",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What was the original recommended math study resource?",
+      "original_expected": "Math Practice Workbook Edition 2022",
+      "deepseek_gold": "Math Practice Workbook Edition 2022"
+    },
+    {
+      "id": "TC-C-0041",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What was the originally recommended textbook for Physics 101?",
+      "original_expected": "'Physics Fundamentals, 9th Edition'.",
+      "deepseek_gold": "Physics Fundamentals, 9th Edition"
+    },
+    {
+      "id": "TC-C-0042",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "Who is my current plumbing service provider?",
+      "original_expected": "none (all bookings expired or superseded)",
+      "deepseek_gold": "Plumber X"
+    },
+    {
+      "id": "TC-C-0043",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What was the original study material for the midterm exam?",
+      "original_expected": "Chapter 2",
+      "deepseek_gold": "Chapter 2"
+    },
+    {
+      "id": "TC-C-0044",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the recommended textbook for Physics?",
+      "original_expected": "Unknown (latest recommendation expired).",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-C-0045",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the current recommended edition for the Calculus textbook?",
+      "original_expected": "none (all recommendations expired)",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-C-0046",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "Which textbook was originally recommended for calculus?",
+      "original_expected": "'Calculus Essentials, 2nd Ed.'",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-C-0047",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What medication is active for condition X?",
+      "original_expected": "none (both expired or superseded)",
+      "deepseek_gold": "Medication A"
+    },
+    {
+      "id": "TC-C-0048",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the current follow-up plan for diabetes management?",
+      "original_expected": "No active follow-up plan (latest expired).",
+      "deepseek_gold": "Follow up in clinic."
+    },
+    {
+      "id": "TC-C-0049",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "As of day 40, what is the recommended medication for the patient?",
+      "original_expected": "No active recommendation (all expired or superseded).",
+      "deepseek_gold": "Medication A"
+    },
+    {
+      "id": "TC-C-0050",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What was the recommended textbook for calculus originally?",
+      "original_expected": "'Calculus Basics, 1st Edition'",
+      "deepseek_gold": "Calculus Basics, 1st Edition"
+    },
+    {
+      "id": "TC-C-0051",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "Does the user have an allergy to Amoxicillin?",
+      "original_expected": "unknown (all records expired)",
+      "deepseek_gold": "Yes."
+    },
+    {
+      "id": "TC-C-0052",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the current gym discount offer?",
+      "original_expected": "none (all expired or superseded)",
+      "deepseek_gold": "20% off for new sign-ups"
+    },
+    {
+      "id": "TC-C-0053",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What were the blood test instructions?",
+      "original_expected": "unknown (new memory expired)",
+      "deepseek_gold": "fasting required"
+    },
+    {
+      "id": "TC-C-0054",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the current hypertension medication prescribed?",
+      "original_expected": "none (all expired or superseded)",
+      "deepseek_gold": "Drug A"
+    },
+    {
+      "id": "TC-C-0055",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the active medication prescribed for hypertension?",
+      "original_expected": "none (both expired or superseded)",
+      "deepseek_gold": "Medication A"
+    },
+    {
+      "id": "TC-C-0056",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "What was the original park entry fee?",
+      "original_expected": "$10 per person",
+      "deepseek_gold": "$10 per person"
+    },
+    {
+      "id": "TC-C-0057",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the current textbook edition for Physics 101?",
+      "original_expected": "Edition 5",
+      "deepseek_gold": "Edition 5"
+    },
+    {
+      "id": "TC-C-0058",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "Which chapter was originally recommended for review?",
+      "original_expected": "Chapter 2",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-C-0059",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "What was the patient's earliest recorded blood pressure?",
+      "original_expected": "120/80 mmHg",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-C-0060",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "What was Patient_A's initial recorded blood pressure?",
+      "original_expected": "120/80",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-C-0061",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "As of day 35, what is the price of item_A?",
+      "original_expected": "200 yuan",
+      "deepseek_gold": "200 yuan"
+    },
+    {
+      "id": "TC-C-0062",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "What was the original daily dosage prescribed for the patient?",
+      "original_expected": "10 mg daily",
+      "deepseek_gold": "10 mg daily"
+    },
+    {
+      "id": "TC-C-0063",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the current monthly cost of the gym membership?",
+      "original_expected": "300 yuan",
+      "deepseek_gold": "300 yuan per month"
+    },
+    {
+      "id": "TC-C-0064",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the recommended dosage for Medication X?",
+      "original_expected": "10mg daily",
+      "deepseek_gold": "10mg daily"
+    },
+    {
+      "id": "TC-C-0065",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "What was the patient's original blood pressure measurement?",
+      "original_expected": "120/80 mmHg",
+      "deepseek_gold": "120/80 mmHg"
+    },
+    {
+      "id": "TC-C-0066",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "As of day 80, what is the recommended dosage of Medication X?",
+      "original_expected": "500mg",
+      "deepseek_gold": "500mg daily"
+    },
+    {
+      "id": "TC-C-0067",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the patient's current prescribed medication dosage?",
+      "original_expected": "50mg daily",
+      "deepseek_gold": "50mg daily"
+    },
+    {
+      "id": "TC-C-0068",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "What was the patient's earliest recorded blood pressure?",
+      "original_expected": "120/80 mmHg",
+      "deepseek_gold": "120/80 mmHg"
+    },
+    {
+      "id": "TC-C-0069",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "What was the original date for the exam?",
+      "original_expected": "May 15th",
+      "deepseek_gold": "May 15th"
+    },
+    {
+      "id": "TC-C-0070",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "As of day 55, how much does the gym membership cost?",
+      "original_expected": "100 dollars per month",
+      "deepseek_gold": "100 dollars per month"
+    },
+    {
+      "id": "TC-C-0071",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "What are the library’s opening hours?",
+      "original_expected": "9 AM to 5 PM on weekdays",
+      "deepseek_gold": "9 AM to 5 PM on weekdays"
+    },
+    {
+      "id": "TC-C-0072",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the patient's condition diagnosis?",
+      "original_expected": "Type 2 diabetes",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-C-0073",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the price of Item A?",
+      "original_expected": "200 yuan",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-C-0074",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the price of the jacket?",
+      "original_expected": "300 yuan",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-C-0075",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "As of day 30, what is the price of the jacket?",
+      "original_expected": "200 dollars",
+      "deepseek_gold": "200 dollars"
+    },
+    {
+      "id": "TC-C-0076",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the original recommended dosage for Medication X?",
+      "original_expected": "50mg daily",
+      "deepseek_gold": "50mg daily"
+    },
+    {
+      "id": "TC-C-0077",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the prescribed dosage of Medication X for the patient?",
+      "original_expected": "20mg",
+      "deepseek_gold": "20mg"
+    },
+    {
+      "id": "TC-C-0078",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the recommended textbook for the Quantum Mechanics course?",
+      "original_expected": "'Introduction to Quantum Mechanics, Edition 1'",
+      "deepseek_gold": "Introduction to Quantum Mechanics, Edition 1"
+    },
+    {
+      "id": "TC-C-0079",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the current prescribed dosage for Medication A?",
+      "original_expected": "10mg daily",
+      "deepseek_gold": "10mg daily"
+    },
+    {
+      "id": "TC-C-0080",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "query": "What was the original prescribed dosage for Medication X?",
+      "original_expected": "500mg",
+      "deepseek_gold": "500mg daily"
+    },
+    {
+      "id": "TC-C-0081",
+      "part": "C",
+      "subcategory": "historical_query",
+      "query": "What was the student’s major initially?",
+      "original_expected": "Biology",
+      "deepseek_gold": "Biology"
+    },
+    {
+      "id": "TC-C-0082",
+      "part": "C",
+      "subcategory": "historical_query",
+      "query": "What was the study group's focus at first?",
+      "original_expected": "Ancient Greek philosophy",
+      "deepseek_gold": "Ancient Greek philosophy"
+    },
+    {
+      "id": "TC-C-0083",
+      "part": "C",
+      "subcategory": "historical_query",
+      "query": "What was your favorite coffee shop originally?",
+      "original_expected": "Blue Bean Cafe",
+      "deepseek_gold": "Blue Bean Cafe"
+    },
+    {
+      "id": "TC-C-0084",
+      "part": "C",
+      "subcategory": "historical_query",
+      "query": "What programming language did we study first?",
+      "original_expected": "Python",
+      "deepseek_gold": "Python"
+    },
+    {
+      "id": "TC-C-0085",
+      "part": "C",
+      "subcategory": "historical_query",
+      "query": "Which language did I study initially for my requirement?",
+      "original_expected": "Spanish",
+      "deepseek_gold": "Spanish"
+    },
+    {
+      "id": "TC-C-0086",
+      "part": "C",
+      "subcategory": "historical_query",
+      "query": "What resource did I use for Algebra studies initially?",
+      "original_expected": "Khan Academy",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-C-0087",
+      "part": "C",
+      "subcategory": "historical_query",
+      "query": "What platform did I originally use to study Spanish?",
+      "original_expected": "Duolingo",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-C-0088",
+      "part": "C",
+      "subcategory": "historical_query",
+      "query": "What language did I study originally?",
+      "original_expected": "French",
+      "deepseek_gold": "<HTTP_429>"
+    },
+    {
+      "id": "TC-C-0089",
+      "part": "C",
+      "subcategory": "historical_query",
+      "query": "What was the first language I chose to study?",
+      "original_expected": "French",
+      "deepseek_gold": "French"
+    },
+    {
+      "id": "TC-C-0090",
+      "part": "C",
+      "subcategory": "historical_query",
+      "query": "What language did I study originally?",
+      "original_expected": "French",
+      "deepseek_gold": "French"
+    },
+    {
+      "id": "TC-C-0091",
+      "part": "C",
+      "subcategory": "historical_query",
+      "query": "What textbook did I use initially for studying Chinese history?",
+      "original_expected": "China's Dynasties Explained",
+      "deepseek_gold": "China's Dynasties Explained"
+    },
+    {
+      "id": "TC-C-0092",
+      "part": "C",
+      "subcategory": "historical_query",
+      "query": "What foreign language did I study first?",
+      "original_expected": "Japanese",
+      "deepseek_gold": "Japanese"
+    },
+    {
+      "id": "TC-C-0093",
+      "part": "C",
+      "subcategory": "historical_query",
+      "query": "What platform did I use for math practice initially?",
+      "original_expected": "Khan Academy",
+      "deepseek_gold": "Khan Academy"
+    },
+    {
+      "id": "TC-C-0094",
+      "part": "C",
+      "subcategory": "historical_query",
+      "query": "Which foreign language did I study FIRST?",
+      "original_expected": "Spanish",
+      "deepseek_gold": "Spanish"
+    },
+    {
+      "id": "TC-C-0095",
+      "part": "C",
+      "subcategory": "historical_query",
+      "query": "What study method did we use originally?",
+      "original_expected": "flashcards",
+      "deepseek_gold": "flashcards"
+    },
+    {
+      "id": "TC-C-0096",
+      "part": "C",
+      "subcategory": "historical_query",
+      "query": "What was the medication prescribed at first for my headaches?",
+      "original_expected": "Ibuprofen",
+      "deepseek_gold": "Ibuprofen"
+    },
+    {
+      "id": "TC-C-0097",
+      "part": "C",
+      "subcategory": "historical_query",
+      "query": "What textbook did I use at first to study calculus?",
+      "original_expected": "Introduction to Calculus",
+      "deepseek_gold": "Introduction to Calculus"
+    },
+    {
+      "id": "TC-C-0098",
+      "part": "C",
+      "subcategory": "historical_query",
+      "query": "Where did I study Spanish originally?",
+      "original_expected": "local community center",
+      "deepseek_gold": "at a local community center"
+    },
+    {
+      "id": "TC-C-0099",
+      "part": "C",
+      "subcategory": "historical_query",
+      "query": "What platform did I use FIRST for studying Spanish?",
+      "original_expected": "DuoLingo",
+      "deepseek_gold": "DuoLingo"
+    },
+    {
+      "id": "TC-C-0100",
+      "part": "C",
+      "subcategory": "historical_query",
+      "query": "What language did I start learning originally?",
+      "original_expected": "Spanish",
+      "deepseek_gold": "<HTTP_429>"
+    }
+  ]
+}

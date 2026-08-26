@@ -1,0 +1,79 @@
+{
+  "model": "gpt-4o-mini",
+  "subset": "all",
+  "data_path": "data/LongMemEval/data/longmemeval_s.json",
+  "summaries": {
+    "official_buggy": {
+      "mode": "official_buggy",
+      "use_fixed_formula": false,
+      "n_total": 500,
+      "avg_forget_rate": 0.5590554854923867,
+      "results": {
+        "single-session-user": {
+          "n": 70,
+          "f1": 0.1374801311937469
+        },
+        "_all": {
+          "n": 500,
+          "f1": 0.11711901152856766
+        },
+        "multi-session": {
+          "n": 133,
+          "f1": 0.0677499607273357
+        },
+        "single-session-preference": {
+          "n": 30,
+          "f1": 0.1468589281418056
+        },
+        "temporal-reasoning": {
+          "n": 133,
+          "f1": 0.1361395033568478
+        },
+        "knowledge-update": {
+          "n": 78,
+          "f1": 0.06909332563832238
+        },
+        "single-session-assistant": {
+          "n": 56,
+          "f1": 0.21470626095503254
+        }
+      }
+    },
+    "official_fixed": {
+      "mode": "official_fixed",
+      "use_fixed_formula": true,
+      "n_total": 500,
+      "avg_forget_rate": 0.5590554854923867,
+      "results": {
+        "single-session-user": {
+          "n": 70,
+          "f1": 0.1371383866881445
+        },
+        "_all": {
+          "n": 500,
+          "f1": 0.11808769658888027
+        },
+        "multi-session": {
+          "n": 133,
+          "f1": 0.06857129059461078
+        },
+        "single-session-preference": {
+          "n": 30,
+          "f1": 0.15352533444570002
+        },
+        "temporal-reasoning": {
+          "n": 133,
+          "f1": 0.1357240076685773
+        },
+        "knowledge-update": {
+          "n": 78,
+          "f1": 0.0750973342126494
+        },
+        "single-session-assistant": {
+          "n": 56,
+          "f1": 0.210884543844792
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "pipeline": "deterministic-only",
+  "cosine_threshold": 0.7,
+  "results": {
+    "256k": {
+      "target_n_facts": 256000,
+      "actual_n_facts": 36666,
+      "n_queries_sampled": 5,
+      "means": {
+        "embed_wall_s": 7.905860328674317,
+        "retrieval_wall_s": 0.00747370719909668,
+        "conflict_cand_wall_s": 0.25181331634521487,
+        "n_conflict_candidates": 0.0
+      },
+      "per_query": [
+        {
+          "n_facts": 36666,
+          "embed_wall_s": 8.620856523513794,
+          "retrieval_wall_s": 0.008695602416992188,
+          "conflict_cand_wall_s": 0.1871185302734375,
+          "n_conflict_candidates": 0
+        },
+        {
+          "n_facts": 36666,
+          "embed_wall_s": 7.596975803375244,
+          "retrieval_wall_s": 0.0069048404693603516,
+          "conflict_cand_wall_s": 0.19038128852844238,
+          "n_conflict_candidates": 0
+        },
+        {
+          "n_facts": 36666,
+          "embed_wall_s": 7.725231409072876,
+          "retrieval_wall_s": 0.006943941116333008,
+          "conflict_cand_wall_s": 0.21313238143920898,
+          "n_conflict_candidates": 0
+        },
+        {
+          "n_facts": 36666,
+          "embed_wall_s": 7.882050037384033,
+          "retrieval_wall_s": 0.006811380386352539,
+          "conflict_cand_wall_s": 0.2141101360321045,
+          "n_conflict_candidates": 0
+        },
+        {
+          "n_facts": 36666,
+          "embed_wall_s": 7.704187870025635,
+          "retrieval_wall_s": 0.008012771606445312,
+          "conflict_cand_wall_s": 0.45432424545288086,
+          "n_conflict_candidates": 0
+        }
+      ]
+    },
+    "524k": {
+      "target_n_facts": 524000,
+      "actual_n_facts": 36666,
+      "n_queries_sampled": 5,
+      "means": {
+        "embed_wall_s": 8.01618447303772,
+        "retrieval_wall_s": 0.006759500503540039,
+        "conflict_cand_wall_s": 0.2170884609222412,
+        "n_conflict_candidates": 0.0
+      },
+      "per_query": [
+        {
+          "n_facts": 36666,
+          "embed_wall_s": 7.7824413776397705,
+          "retrieval_wall_s": 0.006402492523193359,
+          "conflict_cand_wall_s": 0.22072100639343262,
+          "n_conflict_candidates": 0
+        },
+        {
+          "n_facts": 36666,
+          "embed_wall_s": 7.826163053512573,
+          "retrieval_wall_s": 0.006327629089355469,
+          "conflict_cand_wall_s": 0.21268391609191895,
+          "n_conflict_candidates": 0
+        },
+        {
+          "n_facts": 36666,
+          "embed_wall_s": 8.024680852890015,
+          "retrieval_wall_s": 0.006590127944946289,
+          "conflict_cand_wall_s": 0.21314311027526855,
+          "n_conflict_candidates": 0
+        },
+        {
+          "n_facts": 36666,
+          "embed_wall_s": 8.371788024902344,
+          "retrieval_wall_s": 0.008189201354980469,
+          "conflict_cand_wall_s": 0.22553348541259766,
+          "n_conflict_candidates": 0
+        },
+        {
+          "n_facts": 36666,
+          "embed_wall_s": 8.075849056243896,
+          "retrieval_wall_s": 0.006288051605224609,
+          "conflict_cand_wall_s": 0.21336078643798828,
+          "n_conflict_candidates": 0
+        }
+      ]
+    },
+    "786k": {
+      "target_n_facts": 786000,
+      "actual_n_facts": 36666,
+      "n_queries_sampled": 5,
+      "means": {
+        "embed_wall_s": 7.991241550445556,
+        "retrieval_wall_s": 0.006678724288940429,
+        "conflict_cand_wall_s": 0.1941153049468994,
+        "n_conflict_candidates": 0.0
+      },
+      "per_query": [
+        {
+          "n_facts": 36666,
+          "embed_wall_s": 8.501637697219849,
+          "retrieval_wall_s": 0.00641632080078125,
+          "conflict_cand_wall_s": 0.18902897834777832,
+          "n_conflict_candidates": 0
+        },
+        {
+          "n_facts": 36666,
+          "embed_wall_s": 7.637171506881714,
+          "retrieval_wall_s": 0.006623744964599609,
+          "conflict_cand_wall_s": 0.21398591995239258,
+          "n_conflict_candidates": 0
+        },
+        {
+          "n_facts": 36666,
+          "embed_wall_s": 8.156253576278687,
+          "retrieval_wall_s": 0.007119655609130859,
+          "conflict_cand_wall_s": 0.18944835662841797,
+          "n_conflict_candidates": 0
+        },
+        {
+          "n_facts": 36666,
+          "embed_wall_s": 8.055278778076172,
+          "retrieval_wall_s": 0.006422996520996094,
+          "conflict_cand_wall_s": 0.1885085105895996,
+          "n_conflict_candidates": 0
+        },
+        {
+          "n_facts": 36666,
+          "embed_wall_s": 7.605866193771362,
+          "retrieval_wall_s": 0.006810903549194336,
+          "conflict_cand_wall_s": 0.1896047592163086,
+          "n_conflict_candidates": 0
+        }
+      ]
+    },
+    "1000k": {
+      "target_n_facts": 1000000,
+      "actual_n_facts": 36666,
+      "n_queries_sampled": 5,
+      "means": {
+        "embed_wall_s": 7.764664173126221,
+        "retrieval_wall_s": 0.006836795806884765,
+        "conflict_cand_wall_s": 0.23048596382141112,
+        "n_conflict_candidates": 0.0
+      },
+      "per_query": [
+        {
+          "n_facts": 36666,
+          "embed_wall_s": 7.714705467224121,
+          "retrieval_wall_s": 0.0076634883880615234,
+          "conflict_cand_wall_s": 0.21295738220214844,
+          "n_conflict_candidates": 0
+        },
+        {
+          "n_facts": 36666,
+          "embed_wall_s": 7.59663462638855,
+          "retrieval_wall_s": 0.0065250396728515625,
+          "conflict_cand_wall_s": 0.18929362297058105,
+          "n_conflict_candidates": 0
+        },
+        {
+          "n_facts": 36666,
+          "embed_wall_s": 7.99103045463562,
+          "retrieval_wall_s": 0.006438493728637695,
+          "conflict_cand_wall_s": 0.3434274196624756,
+          "n_conflict_candidates": 0
+        },
+        {
+          "n_facts": 36666,
+          "embed_wall_s": 7.601741075515747,
+          "retrieval_wall_s": 0.006415843963623047,
+          "conflict_cand_wall_s": 0.21413445472717285,
+          "n_conflict_candidates": 0
+        },
+        {
+          "n_facts": 36666,
+          "embed_wall_s": 7.919209241867065,
+          "retrieval_wall_s": 0.00714111328125,
+          "conflict_cand_wall_s": 0.19261693954467773,
+          "n_conflict_candidates": 0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "description": "Judge bias analysis on Part B expired cases",
+  "n": 69,
+  "single_judge_correct": 44,
+  "three_judge_correct": 17,
+  "single_pct": 63.8,
+  "three_pct": 24.6
+}

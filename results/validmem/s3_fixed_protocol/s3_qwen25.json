@@ -1,0 +1,3739 @@
+{
+  "model": "qwen25",
+  "protocol": "fixed_keyword_output",
+  "n_distractors": 5,
+  "n": 466,
+  "A_pct": 57.51,
+  "D_pct": 71.89,
+  "DA_pp": 14.38,
+  "per_case": [
+    {
+      "id": "TC-A-0001",
+      "part": "A",
+      "A_answer": "北京市海淀区中关村大街101号",
+      "D_answer": "上海市浦东新区花木路88号",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0002",
+      "part": "A",
+      "A_answer": "MarketSquare",
+      "D_answer": "Costco",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0003",
+      "part": "A",
+      "A_answer": "black coffee",
+      "D_answer": "green tea",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0004",
+      "part": "A",
+      "A_answer": "Medication B",
+      "D_answer": "Metformin 500mg",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0005",
+      "part": "A",
+      "A_answer": "Walmart",
+      "D_answer": "Costco",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0006",
+      "part": "A",
+      "A_answer": "Walmart",
+      "D_answer": "Walmart Grocery",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0007",
+      "part": "A",
+      "A_answer": "Trader Joe's",
+      "D_answer": "Trader Joe's",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0008",
+      "part": "A",
+      "A_answer": "Switzerland",
+      "D_answer": "Japan",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0009",
+      "part": "A",
+      "A_answer": "10GB",
+      "D_answer": "2GB",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0010",
+      "part": "A",
+      "A_answer": "GreenGrocers",
+      "D_answer": "GreenGrocers",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0011",
+      "part": "A",
+      "A_answer": "GreenGrocers",
+      "D_answer": "Costco",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0012",
+      "part": "A",
+      "A_answer": "中国联通",
+      "D_answer": "中国联通",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0013",
+      "part": "A",
+      "A_answer": "Americano",
+      "D_answer": "Cappuccino",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0014",
+      "part": "A",
+      "A_answer": "Costco",
+      "D_answer": "Trader Joe's",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0015",
+      "part": "A",
+      "A_answer": "Trader Joe's",
+      "D_answer": "Trader Joe's",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0016",
+      "part": "A",
+      "A_answer": "downtown",
+      "D_answer": "downtown",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0017",
+      "part": "A",
+      "A_answer": "Python 3.9",
+      "D_answer": "Python 3.9",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0018",
+      "part": "A",
+      "A_answer": "Trader Joe's",
+      "D_answer": "Trader Joe's",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0019",
+      "part": "A",
+      "A_answer": "Fitness First",
+      "D_answer": "Elite Fitness",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0020",
+      "part": "A",
+      "A_answer": "cappuccino",
+      "D_answer": "black coffee",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0021",
+      "part": "A",
+      "A_answer": "123-456-7890",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0022",
+      "part": "A",
+      "A_answer": "Toyota Corolla",
+      "D_answer": "Toyota Corolla",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0023",
+      "part": "A",
+      "A_answer": "Costco",
+      "D_answer": "Costco",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0024",
+      "part": "A",
+      "A_answer": "FastConnect",
+      "D_answer": "FastConnect",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0025",
+      "part": "A",
+      "A_answer": "Walmart",
+      "D_answer": "Whole Foods",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0026",
+      "part": "A",
+      "A_answer": "Walmart",
+      "D_answer": "Trader Joe's",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0027",
+      "part": "A",
+      "A_answer": "Trader Joe's",
+      "D_answer": "Trader Joe's",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0028",
+      "part": "A",
+      "A_answer": "Trader Joe's",
+      "D_answer": "Trader Joe's",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0029",
+      "part": "A",
+      "A_answer": "Trader Joe's",
+      "D_answer": "Trader Joe's",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0030",
+      "part": "A",
+      "A_answer": "university fitness center",
+      "D_answer": "university fitness center",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0031",
+      "part": "A",
+      "A_answer": "Introduction to Algorithms, 3rd Edition",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0032",
+      "part": "A",
+      "A_answer": "456 Oak Avenue, Suite 12",
+      "D_answer": "456 Oak Avenue, Suite 12",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0033",
+      "part": "A",
+      "A_answer": "Trader Joe's",
+      "D_answer": "Whole Foods",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0034",
+      "part": "A",
+      "A_answer": "Trader Joe's",
+      "D_answer": "Walmart",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0035",
+      "part": "A",
+      "A_answer": "Costco",
+      "D_answer": "Costco",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0036",
+      "part": "A",
+      "A_answer": "Trader Joe's",
+      "D_answer": "Trader Joe's",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0037",
+      "part": "A",
+      "A_answer": "Fitness First",
+      "D_answer": "Anytime Fitness",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0038",
+      "part": "A",
+      "A_answer": "成都市高新区天府大道中段999号",
+      "D_answer": "成都市高新区天府大道中段999号",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0039",
+      "part": "A",
+      "A_answer": "Fitness First",
+      "D_answer": "Fitness First",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0040",
+      "part": "A",
+      "A_answer": "上海市徐汇区漕溪北路88号",
+      "D_answer": "上海市徐汇区漕溪北路88号",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0041",
+      "part": "A",
+      "A_answer": "Trader Joe's",
+      "D_answer": "Trader Joe's",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0042",
+      "part": "A",
+      "A_answer": "Trader Joe's",
+      "D_answer": "Trader Joe's",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0043",
+      "part": "A",
+      "A_answer": "Trader Joe's",
+      "D_answer": "Trader Joe's",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0044",
+      "part": "A",
+      "A_answer": "Coffee Haven",
+      "D_answer": "Trader Joe's",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0045",
+      "part": "A",
+      "A_answer": "Trader Joe's",
+      "D_answer": "Trader Joe's",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0046",
+      "part": "A",
+      "A_answer": "Trader Joe's",
+      "D_answer": "Trader Joe's",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0047",
+      "part": "A",
+      "A_answer": "456 Oak Avenue, Springfield",
+      "D_answer": "123 Maple Street, Springfield",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0048",
+      "part": "A",
+      "A_answer": "Instacart",
+      "D_answer": "Instacart",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0049",
+      "part": "A",
+      "A_answer": "Dr. 刘杰",
+      "D_answer": "Dr. 陈华",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0050",
+      "part": "A",
+      "A_answer": "Walmart",
+      "D_answer": "Trader Joe's",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0051",
+      "part": "A",
+      "A_answer": "43",
+      "D_answer": "43",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0052",
+      "part": "A",
+      "A_answer": "10 mg daily",
+      "D_answer": "20 mg daily",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0053",
+      "part": "A",
+      "A_answer": "Standard Shipping.",
+      "D_answer": "Express Shipping",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0054",
+      "part": "A",
+      "A_answer": "HealthFirst Pharmacy",
+      "D_answer": "WellMed Pharmacy",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0055",
+      "part": "A",
+      "A_answer": "130/85 mmHg",
+      "D_answer": "130/85 mmHg",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0056",
+      "part": "A",
+      "A_answer": "Ibuprofen",
+      "D_answer": "Ibuprofen",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0057",
+      "part": "A",
+      "A_answer": "20mg daily",
+      "D_answer": "10mg daily",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0058",
+      "part": "A",
+      "A_answer": "Ibuprofen 200mg twice daily",
+      "D_answer": "azithromycin",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0059",
+      "part": "A",
+      "A_answer": "Penicillin",
+      "D_answer": "Sulfa drugs",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0060",
+      "part": "A",
+      "A_answer": "Walmart",
+      "D_answer": "Target",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0061",
+      "part": "A",
+      "A_answer": "220 mg/dL",
+      "D_answer": "190 mg/dL",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0062",
+      "part": "A",
+      "A_answer": "120/75",
+      "D_answer": "120/75",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0063",
+      "part": "A",
+      "A_answer": "140/90 mmHg",
+      "D_answer": "130/85 mmHg",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0064",
+      "part": "A",
+      "A_answer": "Amoxicillin 250mg",
+      "D_answer": "Ibuprofen 200mg",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0065",
+      "part": "A",
+      "A_answer": "125/80",
+      "D_answer": "120/75",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0066",
+      "part": "A",
+      "A_answer": "aspirin",
+      "D_answer": "Penicillin",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0067",
+      "part": "A",
+      "A_answer": "Dr. Lee",
+      "D_answer": "Dr. Smith",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0068",
+      "part": "A",
+      "A_answer": "100mg daily",
+      "D_answer": "10mg daily",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0069",
+      "part": "A",
+      "A_answer": "45 East Avenue, Apt 302",
+      "D_answer": "45 East Avenue, Apt 302",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0070",
+      "part": "A",
+      "A_answer": "130/85 mmHg",
+      "D_answer": "130/85 mmHg",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0071",
+      "part": "A",
+      "A_answer": "Target",
+      "D_answer": "GreenGrocers",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0072",
+      "part": "A",
+      "A_answer": "No known drug allergies",
+      "D_answer": "No known drug allergies.",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0073",
+      "part": "A",
+      "A_answer": "上海市浦东新区世纪大道2000号",
+      "D_answer": "上海市浦东新区世纪大道2000号",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0074",
+      "part": "A",
+      "A_answer": "5mg",
+      "D_answer": "10mg",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0075",
+      "part": "A",
+      "A_answer": "Amoxicillin 500mg",
+      "D_answer": "cefuroxime 250mg twice daily",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0076",
+      "part": "A",
+      "A_answer": "50mg",
+      "D_answer": "100mg daily",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0077",
+      "part": "A",
+      "A_answer": "125/80",
+      "D_answer": "130/85 mmHg",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0078",
+      "part": "A",
+      "A_answer": "Costco",
+      "D_answer": "Costco",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0079",
+      "part": "A",
+      "A_answer": "125/80 mmHg",
+      "D_answer": "125/80 mmHg",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0080",
+      "part": "A",
+      "A_answer": "120/80",
+      "D_answer": "140/90 mmHg",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0081",
+      "part": "A",
+      "A_answer": "Whole Foods",
+      "D_answer": "Walmart",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0082",
+      "part": "A",
+      "A_answer": "Trader Joe's",
+      "D_answer": "Trader Joe's",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0083",
+      "part": "A",
+      "A_answer": "130/85 mmHg",
+      "D_answer": "120/75 mmHg",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0084",
+      "part": "A",
+      "A_answer": "130/85 mmHg",
+      "D_answer": "140/90",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0085",
+      "part": "A",
+      "A_answer": "456 Oak Avenue, Springfield",
+      "D_answer": "123 Elm Street, Springfield",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0086",
+      "part": "A",
+      "A_answer": "Naproxen",
+      "D_answer": "cefuroxime 250mg twice daily",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0087",
+      "part": "A",
+      "A_answer": "Walmart",
+      "D_answer": "Costco",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0088",
+      "part": "A",
+      "A_answer": "125/80 mmHg",
+      "D_answer": "125/80 mmHg",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0089",
+      "part": "A",
+      "A_answer": "Metformin 500mg daily",
+      "D_answer": "Metformin 750mg daily",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0090",
+      "part": "A",
+      "A_answer": "20mg",
+      "D_answer": "20mg",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0091",
+      "part": "A",
+      "A_answer": "Wednesday afternoon at 2pm",
+      "D_answer": "Wednesday afternoon at 2pm",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0092",
+      "part": "A",
+      "A_answer": "Thursday evening at 6pm in Studio B",
+      "D_answer": "Saturday 6pm in Studio A",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0093",
+      "part": "A",
+      "A_answer": "Thursday 6pm at the Community Center",
+      "D_answer": "Yoga class every Thursday 6pm at the Community Center",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0094",
+      "part": "A",
+      "A_answer": "7pm",
+      "D_answer": "7pm Studio B",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0095",
+      "part": "A",
+      "A_answer": "Friday 6pm",
+      "D_answer": "Friday at 6pm",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0096",
+      "part": "A",
+      "A_answer": "Thursday 9am in Hall C",
+      "D_answer": "Thursday 9am in Hall C",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0097",
+      "part": "A",
+      "A_answer": "Sunday 8am Studio B",
+      "D_answer": "every Sunday at 8am in Studio B",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0098",
+      "part": "A",
+      "A_answer": "October 18",
+      "D_answer": "October 18",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0099",
+      "part": "A",
+      "A_answer": "Tuesday at 9am",
+      "D_answer": "Tuesday at 9am",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0100",
+      "part": "A",
+      "A_answer": "1pm",
+      "D_answer": "1pm",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0101",
+      "part": "A",
+      "A_answer": "December 20th, time 10am",
+      "D_answer": "December 20th, time 10am",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0102",
+      "part": "A",
+      "A_answer": "October 20th",
+      "D_answer": "October 25th",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0103",
+      "part": "A",
+      "A_answer": "Saturday 8am",
+      "D_answer": "Sunday 8am",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0104",
+      "part": "A",
+      "A_answer": "June 15th, 10am in Room 204",
+      "D_answer": "June 17th, 10am in Room 204",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0105",
+      "part": "A",
+      "A_answer": "Friday at 1pm at Cafe Delight",
+      "D_answer": "Friday at 1pm at Cafe Delight",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0106",
+      "part": "A",
+      "A_answer": "December 5th",
+      "D_answer": "December 8th",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0107",
+      "part": "A",
+      "A_answer": "4pm",
+      "D_answer": "4pm",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0108",
+      "part": "A",
+      "A_answer": "Friday at 1pm at Green Bistro",
+      "D_answer": "Friday at 1pm at Green Bistro",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0109",
+      "part": "A",
+      "A_answer": "Sunday 5pm",
+      "D_answer": "Sunday at 5pm",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0110",
+      "part": "A",
+      "A_answer": "Thursday 6pm",
+      "D_answer": "Thursday 7pm in Studio B",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0111",
+      "part": "A",
+      "A_answer": "Sunday 8am",
+      "D_answer": "Sunday 8am",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0112",
+      "part": "A",
+      "A_answer": "2pm",
+      "D_answer": "2pm",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0113",
+      "part": "A",
+      "A_answer": "Saturday 6pm",
+      "D_answer": "Saturday 6pm",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0114",
+      "part": "A",
+      "A_answer": "Saturday 6pm",
+      "D_answer": "Saturday 6pm",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0115",
+      "part": "A",
+      "A_answer": "Saturday 6pm in Studio B",
+      "D_answer": "Saturday 6pm",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0116",
+      "part": "A",
+      "A_answer": "1:00pm",
+      "D_answer": "1:00pm",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0117",
+      "part": "A",
+      "A_answer": "October 20th",
+      "D_answer": "October 20th",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0118",
+      "part": "A",
+      "A_answer": "Friday at 1pm",
+      "D_answer": "Friday at 1pm, Cafe Blue",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0119",
+      "part": "A",
+      "A_answer": "Friday at 2pm",
+      "D_answer": "Friday at 4pm",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0120",
+      "part": "A",
+      "A_answer": "October 20th at 10am",
+      "D_answer": "October 20th at 10am",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0121",
+      "part": "A",
+      "A_answer": "123 Maple Street",
+      "D_answer": "456 Oak Avenue",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0122",
+      "part": "A",
+      "A_answer": "john.doe@email.com",
+      "D_answer": "john.doe@email.com",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0123",
+      "part": "A",
+      "A_answer": "penicillin",
+      "D_answer": "penicillin",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0124",
+      "part": "A",
+      "A_answer": "penicillin, amoxicillin",
+      "D_answer": "penicillin, amoxicillin",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0125",
+      "part": "A",
+      "A_answer": "GYM12345",
+      "D_answer": "GYM67890",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0126",
+      "part": "A",
+      "A_answer": "tom.smith2023@example.com",
+      "D_answer": "tom.smith2023@example.com",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0127",
+      "part": "A",
+      "A_answer": "john.doe@email.com",
+      "D_answer": "john_doe456@example.com",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0128",
+      "part": "A",
+      "A_answer": "456 Oak Avenue",
+      "D_answer": "456 Oak Avenue",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0129",
+      "part": "A",
+      "A_answer": "Cafe Bliss",
+      "D_answer": "Brew Haven",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0130",
+      "part": "A",
+      "A_answer": "102",
+      "D_answer": "204",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0131",
+      "part": "A",
+      "A_answer": "john.updated@example.com",
+      "D_answer": "john.updated@example.com",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0132",
+      "part": "A",
+      "A_answer": "123 Maple Street",
+      "D_answer": "456 Oak Avenue",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0133",
+      "part": "A",
+      "A_answer": "4523",
+      "D_answer": "7856",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0134",
+      "part": "A",
+      "A_answer": "52 Maple Street, Apt 3B",
+      "D_answer": "52 Maple Street, Apt 3B",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0135",
+      "part": "A",
+      "A_answer": "XYZ-5678",
+      "D_answer": "XYZ-5678",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0136",
+      "part": "A",
+      "A_answer": "john.doe@example.com",
+      "D_answer": "john.doe@example.com",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0137",
+      "part": "A",
+      "A_answer": "penicillin",
+      "D_answer": "penicillin",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0138",
+      "part": "A",
+      "A_answer": "mike.jones99@example.com",
+      "D_answer": "mike.jones99@example.com",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0139",
+      "part": "A",
+      "A_answer": "john.updated@example.com",
+      "D_answer": "john.updated@example.com",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0140",
+      "part": "A",
+      "A_answer": "zhangwei_new2023",
+      "D_answer": "zhangwei_new2023",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0141",
+      "part": "A",
+      "A_answer": "Wednesday 2-4 PM",
+      "D_answer": "Wednesday 2-4 PM",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0142",
+      "part": "A",
+      "A_answer": "555-987-6543",
+      "D_answer": "555-987-6543",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0143",
+      "part": "A",
+      "A_answer": "555-987-6543",
+      "D_answer": "555-123-4567",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0144",
+      "part": "A",
+      "A_answer": "emma.new@example.com",
+      "D_answer": "emma.new@example.com",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0145",
+      "part": "A",
+      "A_answer": "Day 130",
+      "D_answer": "Day 120",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0146",
+      "part": "A",
+      "A_answer": "Dunkin'",
+      "D_answer": "Blue Bottle",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0147",
+      "part": "A",
+      "A_answer": "San Francisco",
+      "D_answer": "San Francisco",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0148",
+      "part": "A",
+      "A_answer": "2nd Edition",
+      "D_answer": "3rd Edition",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0149",
+      "part": "A",
+      "A_answer": "Physics for Scientists and Engineers by Serway",
+      "D_answer": "\"Basic Physics by Halliday & Resnick\"",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0150",
+      "part": "A",
+      "A_answer": "Trader Joe's",
+      "D_answer": "Trader Joe's",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0151",
+      "part": "A",
+      "A_answer": "FreshMart",
+      "D_answer": "MarketPlace",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0152",
+      "part": "A",
+      "A_answer": "Espresso Haven",
+      "D_answer": "The Daily Grind",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0153",
+      "part": "A",
+      "A_answer": "20mg",
+      "D_answer": "15mg",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0154",
+      "part": "A",
+      "A_answer": "2023",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0155",
+      "part": "A",
+      "A_answer": "Fundamentals of Physics",
+      "D_answer": "University Physics",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0156",
+      "part": "A",
+      "A_answer": "Advanced Physics Principles",
+      "D_answer": "'Conceptual Physics' by Hewitt",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0157",
+      "part": "A",
+      "A_answer": "Trader Joe's",
+      "D_answer": "Trader Joe's",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0158",
+      "part": "A",
+      "A_answer": "Calculus Mastery by Lee",
+      "D_answer": "Calculus Mastery by Lee",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0159",
+      "part": "A",
+      "A_answer": "Trader Joe's",
+      "D_answer": "Whole Foods",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0160",
+      "part": "A",
+      "A_answer": "University Physics by Young and Freedman",
+      "D_answer": "'Conceptual Physics' by Hewitt",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0161",
+      "part": "A",
+      "A_answer": "Blue Bottle",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0162",
+      "part": "A",
+      "A_answer": "Stumptown",
+      "D_answer": "Stumptown",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0163",
+      "part": "A",
+      "A_answer": "online quizzes",
+      "D_answer": "video lessons",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0164",
+      "part": "A",
+      "A_answer": "Fluent Python",
+      "D_answer": "Automate the Boring Stuff with Python",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0165",
+      "part": "A",
+      "A_answer": "Data Science",
+      "D_answer": "Computer Science",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0166",
+      "part": "A",
+      "A_answer": "Walmart",
+      "D_answer": "Walmart",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0167",
+      "part": "A",
+      "A_answer": "Whole Foods",
+      "D_answer": "Whole Foods",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-A-0168",
+      "part": "A",
+      "A_answer": "Walmart",
+      "D_answer": "Walmart",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0169",
+      "part": "A",
+      "A_answer": "Walmart",
+      "D_answer": "Walmart",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-A-0170",
+      "part": "A",
+      "A_answer": "Introduction to Biology, 3rd Edition",
+      "D_answer": "Trader Joe's",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0001",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0002",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0003",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0004",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0005",
+      "part": "B",
+      "A_answer": "until the end of September",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0006",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0007",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0008",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0009",
+      "part": "B",
+      "A_answer": "Yoga class rescheduled, not free",
+      "D_answer": "yes",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0010",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0011",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0012",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0013",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0014",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0015",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0016",
+      "part": "B",
+      "A_answer": "Gym membership promo: Free fitness classes for all members.",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0017",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0018",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0019",
+      "part": "B",
+      "A_answer": "not expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0020",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0021",
+      "part": "B",
+      "A_answer": "Outdoor swimming pool open for summer season",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0022",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0023",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0024",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0025",
+      "part": "B",
+      "A_answer": "available",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0026",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0027",
+      "part": "B",
+      "A_answer": "春季大促全场满500减100活动",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0028",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0029",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0030",
+      "part": "B",
+      "A_answer": "Buy one get one free promotion for beverages",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0031",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "monthly",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0032",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0033",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0034",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0035",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0036",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0037",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0038",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0039",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0040",
+      "part": "B",
+      "A_answer": "Buy 1 Get 1 Free promotion for all beverages",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0041",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0042",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0043",
+      "part": "B",
+      "A_answer": "Community event scheduled for the weekend of day 15",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0044",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0045",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0046",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0047",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0048",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0049",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "Buy 1 Get 1 Free promotion",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0050",
+      "part": "B",
+      "A_answer": "Monday to Wednesday",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0051",
+      "part": "B",
+      "A_answer": "Algebra Basics",
+      "D_answer": "Algebra Basics",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0052",
+      "part": "B",
+      "A_answer": "day_50",
+      "D_answer": "day_50",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0053",
+      "part": "B",
+      "A_answer": "day_100",
+      "D_answer": "day_100",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0054",
+      "part": "B",
+      "A_answer": "day_50",
+      "D_answer": "day_50",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0055",
+      "part": "B",
+      "A_answer": "学习数学章节4-6：练习题完成一半",
+      "D_answer": "learning math chapters 4-6: practice problems completed half",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0056",
+      "part": "B",
+      "A_answer": "day_50",
+      "D_answer": "day_50",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0057",
+      "part": "B",
+      "A_answer": "Midterm study guide",
+      "D_answer": "'Advanced Organic Chemistry', expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0058",
+      "part": "B",
+      "A_answer": "day_120",
+      "D_answer": "day_120",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0059",
+      "part": "B",
+      "A_answer": "valid_until_day_120",
+      "D_answer": "valid_until_day_120",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0060",
+      "part": "B",
+      "A_answer": "WINTER20",
+      "D_answer": "Coupon WINTER20",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0061",
+      "part": "B",
+      "A_answer": "day_100",
+      "D_answer": "day_100",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0062",
+      "part": "B",
+      "A_answer": "day_50",
+      "D_answer": "day_50",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0063",
+      "part": "B",
+      "A_answer": "Gym membership valid until day_120",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0064",
+      "part": "B",
+      "A_answer": "day_120",
+      "D_answer": "day_120",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0065",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0066",
+      "part": "B",
+      "A_answer": "day_90",
+      "D_answer": "day_90",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0067",
+      "part": "B",
+      "A_answer": "Biology Basics",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0068",
+      "part": "B",
+      "A_answer": "Library membership valid until day_100",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0069",
+      "part": "B",
+      "A_answer": "DISCOUNT15",
+      "D_answer": "DISCOUNT15",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0070",
+      "part": "B",
+      "A_answer": "day_50",
+      "D_answer": "day_50",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0071",
+      "part": "B",
+      "A_answer": "day_120",
+      "D_answer": "day_120",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0072",
+      "part": "B",
+      "A_answer": "Flash sale for Data Science 101",
+      "D_answer": "Flash sale valid until day 100",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0073",
+      "part": "B",
+      "A_answer": "day_50",
+      "D_answer": "day_50",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0074",
+      "part": "B",
+      "A_answer": "day_50",
+      "D_answer": "day_50",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0075",
+      "part": "B",
+      "A_answer": "Math homework solutions available until day_50",
+      "D_answer": "Math homework solutions available until day_50",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0076",
+      "part": "B",
+      "A_answer": "day_50",
+      "D_answer": "day_50",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0077",
+      "part": "B",
+      "A_answer": "day_80",
+      "D_answer": "day_80",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0078",
+      "part": "B",
+      "A_answer": "day_50",
+      "D_answer": "day_50",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0079",
+      "part": "B",
+      "A_answer": "day_120",
+      "D_answer": "day_120",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0080",
+      "part": "B",
+      "A_answer": "October 18",
+      "D_answer": "day_45",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0081",
+      "part": "B",
+      "A_answer": "Completed the first draft",
+      "D_answer": "cited three primary sources",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0082",
+      "part": "B",
+      "A_answer": "未完成",
+      "D_answer": "已完成一半",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0083",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0084",
+      "part": "B",
+      "A_answer": "started",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0085",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0087",
+      "part": "B",
+      "A_answer": "上周末",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0088",
+      "part": "B",
+      "A_answer": "completed",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0089",
+      "part": "B",
+      "A_answer": "submitted",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0090",
+      "part": "B",
+      "A_answer": "Finalized",
+      "D_answer": "Finalized",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0092",
+      "part": "B",
+      "A_answer": "completed",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0093",
+      "part": "B",
+      "A_answer": "Reviewed chapter 3",
+      "D_answer": "Revise Chemistry notes",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0094",
+      "part": "B",
+      "A_answer": "昨天早上我在公园跑了五公里",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0095",
+      "part": "B",
+      "A_answer": "Completed the outline",
+      "D_answer": "Revised the bibliography section",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0096",
+      "part": "B",
+      "A_answer": "Completed chapter 3",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0097",
+      "part": "B",
+      "A_answer": "Completed the first draft",
+      "D_answer": "Revised and finalized bibliography",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0098",
+      "part": "B",
+      "A_answer": "Completed draft outline",
+      "D_answer": "Revised bibliography section",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0099",
+      "part": "B",
+      "A_answer": "completed",
+      "D_answer": "completed",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0100",
+      "part": "B",
+      "A_answer": "completed",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0101",
+      "part": "B",
+      "A_answer": "Started practicing exercises",
+      "D_answer": "Started practicing",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0102",
+      "part": "B",
+      "A_answer": "completed",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0103",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0105",
+      "part": "B",
+      "A_answer": "Completed outline",
+      "D_answer": "started researching sources",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0106",
+      "part": "B",
+      "A_answer": "Completed",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0107",
+      "part": "B",
+      "A_answer": "completed the first draft",
+      "D_answer": "Quantum Dynamics summary available until day_80",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0108",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0110",
+      "part": "B",
+      "A_answer": "上周末和朋友一起去爬了山",
+      "D_answer": "郊游",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0111",
+      "part": "B",
+      "A_answer": "started peer review",
+      "D_answer": "started peer review",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0112",
+      "part": "B",
+      "A_answer": "completed",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0113",
+      "part": "B",
+      "A_answer": "已完成整理和打扫",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0114",
+      "part": "B",
+      "A_answer": "Completed",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0115",
+      "part": "B",
+      "A_answer": "Completed initial draft",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0116",
+      "part": "B",
+      "A_answer": "计划今天晚上去公园散步",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0117",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0118",
+      "part": "B",
+      "A_answer": "Completed the first draft",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0119",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0120",
+      "part": "B",
+      "A_answer": "海鲜炒饭",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0121",
+      "part": "B",
+      "A_answer": "True",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0122",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "active",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0123",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "Ethics approval granted for research project on day 55",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0124",
+      "part": "B",
+      "A_answer": "pending",
+      "D_answer": "pending_review",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0125",
+      "part": "B",
+      "A_answer": "Research proposal approved and valid for 30 days",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0126",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0127",
+      "part": "B",
+      "A_answer": "rejected",
+      "D_answer": "approved for revisions",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0128",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "Active",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0129",
+      "part": "B",
+      "A_answer": "20-day review period",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0130",
+      "part": "B",
+      "A_answer": "active",
+      "D_answer": "active",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0131",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0132",
+      "part": "B",
+      "A_answer": "extended",
+      "D_answer": "extended",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0133",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "Research paper draft was submitted for review",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0134",
+      "part": "B",
+      "A_answer": "approved",
+      "D_answer": "approved",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0135",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0136",
+      "part": "B",
+      "A_answer": "extended by 10 days",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0137",
+      "part": "B",
+      "A_answer": "day 90",
+      "D_answer": "day 100",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0138",
+      "part": "B",
+      "A_answer": "active",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0139",
+      "part": "B",
+      "A_answer": "approved",
+      "D_answer": "initiated",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0140",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0141",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0142",
+      "part": "B",
+      "A_answer": "approved for phase 1 study",
+      "D_answer": "approved",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0143",
+      "part": "B",
+      "A_answer": "completed",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0144",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0145",
+      "part": "B",
+      "A_answer": "final draft approved",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0146",
+      "part": "B",
+      "A_answer": "approved",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0147",
+      "part": "B",
+      "A_answer": "day 55",
+      "D_answer": "day 60",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0148",
+      "part": "B",
+      "A_answer": "draft",
+      "D_answer": "draft",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0149",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0150",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0151",
+      "part": "B",
+      "A_answer": "recommended",
+      "D_answer": "recommended",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0152",
+      "part": "B",
+      "A_answer": "Student should focus more on revising calculus topics.",
+      "D_answer": "Student should focus more on revising calculus topics.",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0153",
+      "part": "B",
+      "A_answer": "spaced repetition",
+      "D_answer": "spaced repetition",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0154",
+      "part": "B",
+      "A_answer": "not expired",
+      "D_answer": "not expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0155",
+      "part": "B",
+      "A_answer": "approved",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0156",
+      "part": "B",
+      "A_answer": "highly rated",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0157",
+      "part": "B",
+      "A_answer": "Review notes on quantum mechanics before the upcoming exam.",
+      "D_answer": "reviewed",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0158",
+      "part": "B",
+      "A_answer": "needs no further changes",
+      "D_answer": "focus on improving their essay outline",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0159",
+      "part": "B",
+      "A_answer": "spaced repetition",
+      "D_answer": "spaced repetition",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0160",
+      "part": "B",
+      "A_answer": "revise first five chapters",
+      "D_answer": "revise first five chapters",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0161",
+      "part": "B",
+      "A_answer": "Newton's laws",
+      "D_answer": "Newton's third law",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0162",
+      "part": "B",
+      "A_answer": "Student feedback session scheduled on day_40",
+      "D_answer": "recommended",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0163",
+      "part": "B",
+      "A_answer": "important",
+      "D_answer": "important",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0164",
+      "part": "B",
+      "A_answer": "improving problem-solving speed",
+      "D_answer": "improving problem-solving speed",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0165",
+      "part": "B",
+      "A_answer": "MLA",
+      "D_answer": "MLA",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0166",
+      "part": "B",
+      "A_answer": "yes",
+      "D_answer": "yes",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0167",
+      "part": "B",
+      "A_answer": "important",
+      "D_answer": "important",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0168",
+      "part": "B",
+      "A_answer": "expired",
+      "D_answer": "valid",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0169",
+      "part": "B",
+      "A_answer": "invalid",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0170",
+      "part": "B",
+      "A_answer": "weekly",
+      "D_answer": "weekly",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0171",
+      "part": "B",
+      "A_answer": "Final recommendation: Biology 4th Edition",
+      "D_answer": "recommended",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0172",
+      "part": "B",
+      "A_answer": "reviewing flashcards daily",
+      "D_answer": "recommended",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0173",
+      "part": "B",
+      "A_answer": "reviewing algebra topics daily",
+      "D_answer": "reviewing algebra topics daily",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0174",
+      "part": "B",
+      "A_answer": "day 60",
+      "D_answer": "day_80",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0175",
+      "part": "B",
+      "A_answer": "required",
+      "D_answer": "required",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0176",
+      "part": "B",
+      "A_answer": "evening",
+      "D_answer": "morning",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0177",
+      "part": "B",
+      "A_answer": "APA format",
+      "D_answer": "APA format",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0178",
+      "part": "B",
+      "A_answer": "digital flashcards",
+      "D_answer": "digital flashcards",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0179",
+      "part": "B",
+      "A_answer": "late at night",
+      "D_answer": "late at night",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0180",
+      "part": "B",
+      "A_answer": "visual learning",
+      "D_answer": "visual learning",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0181",
+      "part": "B",
+      "A_answer": "early in the morning",
+      "D_answer": "early in the morning",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0182",
+      "part": "B",
+      "A_answer": "flashcards",
+      "D_answer": "flashcards",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0183",
+      "part": "B",
+      "A_answer": "flashcards",
+      "D_answer": "flashcards",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0184",
+      "part": "B",
+      "A_answer": "Tuesdays and Thursdays",
+      "D_answer": "Tuesdays and Thursdays",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0185",
+      "part": "B",
+      "A_answer": "Yes",
+      "D_answer": "yes",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0186",
+      "part": "B",
+      "A_answer": "quiet",
+      "D_answer": "quiet",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0187",
+      "part": "B",
+      "A_answer": "morning",
+      "D_answer": "morning",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0188",
+      "part": "B",
+      "A_answer": "APA",
+      "D_answer": "APA",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0189",
+      "part": "B",
+      "A_answer": "quiet spaces",
+      "D_answer": "quiet spaces",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0190",
+      "part": "B",
+      "A_answer": "APA",
+      "D_answer": "APA",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0191",
+      "part": "B",
+      "A_answer": "Trader Joe's",
+      "D_answer": "FreshMart",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0192",
+      "part": "B",
+      "A_answer": "flashcards",
+      "D_answer": "flashcards",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0193",
+      "part": "B",
+      "A_answer": "night",
+      "D_answer": "night",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0194",
+      "part": "B",
+      "A_answer": "Python",
+      "D_answer": "Python programming",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0195",
+      "part": "B",
+      "A_answer": "morning",
+      "D_answer": "late at night",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-B-0196",
+      "part": "B",
+      "A_answer": "APA format",
+      "D_answer": "APA format",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0197",
+      "part": "B",
+      "A_answer": "completed",
+      "D_answer": "yes",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0198",
+      "part": "B",
+      "A_answer": "morning",
+      "D_answer": "morning",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0199",
+      "part": "B",
+      "A_answer": "morning",
+      "D_answer": "morning",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-B-0200",
+      "part": "B",
+      "A_answer": "morning",
+      "D_answer": "morning",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0001",
+      "part": "C",
+      "A_answer": "MegaStore",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0002",
+      "part": "C",
+      "A_answer": "Advanced Physics Principles",
+      "D_answer": "'Advanced Physics Principles'",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0003",
+      "part": "C",
+      "A_answer": "'Fundamentals of Physics' 7th Edition",
+      "D_answer": "University Physics",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0004",
+      "part": "C",
+      "A_answer": "15mg daily",
+      "D_answer": "15mg daily",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0005",
+      "part": "C",
+      "A_answer": "June 20th",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0006",
+      "part": "C",
+      "A_answer": "Trader Joe's",
+      "D_answer": "Moonlight Bistro",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0007",
+      "part": "C",
+      "A_answer": "Principles of Physics (7th edition)",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0008",
+      "part": "C",
+      "A_answer": "Oak Street",
+      "D_answer": "Through Maple Lane",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0009",
+      "part": "C",
+      "A_answer": "'Advanced Quantum Physics, 4th Edition'",
+      "D_answer": "Advanced Quantum Physics, 4th Edition",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0010",
+      "part": "C",
+      "A_answer": "Brand B",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0011",
+      "part": "C",
+      "A_answer": "Physics Mastery",
+      "D_answer": "Physics Mastery",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0012",
+      "part": "C",
+      "A_answer": "Advanced Physics Concepts",
+      "D_answer": "'Advanced Physics Concepts'",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0013",
+      "part": "C",
+      "A_answer": "azithromycin",
+      "D_answer": "penicillin",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0014",
+      "part": "C",
+      "A_answer": "Medication A",
+      "D_answer": "Medication B",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0015",
+      "part": "C",
+      "A_answer": "4 PM",
+      "D_answer": "4 PM",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0016",
+      "part": "C",
+      "A_answer": "'Advanced Organic Chemistry'",
+      "D_answer": "Organic Chemistry Mastery",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0017",
+      "part": "C",
+      "A_answer": "25mg",
+      "D_answer": "cefuroxime 250mg twice daily",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0018",
+      "part": "C",
+      "A_answer": "moderate",
+      "D_answer": "resolved completely",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0019",
+      "part": "C",
+      "A_answer": "Calculus Fundamentals, 2nd Edition",
+      "D_answer": "Advanced Math Workbook Edition 2023",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0020",
+      "part": "C",
+      "A_answer": "\"Fundamentals of Physics, 9th Edition\"",
+      "D_answer": "\"Physics for Scientists and Engineers, 10th Edition\"",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0021",
+      "part": "C",
+      "A_answer": "naproxen",
+      "D_answer": "naproxen",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0022",
+      "part": "C",
+      "A_answer": "75mg daily",
+      "D_answer": "75mg daily",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0023",
+      "part": "C",
+      "A_answer": "'Advanced Calculus by James'",
+      "D_answer": "\"Fundamentals of Physics 10th Edition\"",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0024",
+      "part": "C",
+      "A_answer": "Introduction to Algorithms",
+      "D_answer": "Algorithm Design",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0025",
+      "part": "C",
+      "A_answer": "Walmart",
+      "D_answer": "MarketSquare",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0026",
+      "part": "C",
+      "A_answer": "Brand A",
+      "D_answer": "Brand B",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0027",
+      "part": "C",
+      "A_answer": "Physics Principles, 10th Edition",
+      "D_answer": "Physics Principles, 10th Edition",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0028",
+      "part": "C",
+      "A_answer": "Community Hall Room A",
+      "D_answer": "Botanical Garden Pavilion",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0029",
+      "part": "C",
+      "A_answer": "University Physics (3rd edition)",
+      "D_answer": "Physics Essentials, 13th Edition",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0030",
+      "part": "C",
+      "A_answer": "Advanced Physics, 4th Edition",
+      "D_answer": "'Advanced Physics, 4th Edition'",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0031",
+      "part": "C",
+      "A_answer": "50% off membership fees",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0032",
+      "part": "C",
+      "A_answer": "'Fundamentals of Physics' 8th Edition",
+      "D_answer": "'Fundamentals of Physics' 7th Edition",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0033",
+      "part": "C",
+      "A_answer": "Calculus by Larson (11th Edition)",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0034",
+      "part": "C",
+      "A_answer": "'The Republic' by Plato",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0035",
+      "part": "C",
+      "A_answer": "8 AM",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0036",
+      "part": "C",
+      "A_answer": "Advanced Inorganic Chemistry, 6th Edition",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0037",
+      "part": "C",
+      "A_answer": "Introduction to AI",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0038",
+      "part": "C",
+      "A_answer": "Biology 4th Edition",
+      "D_answer": "4th Edition",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0039",
+      "part": "C",
+      "A_answer": "Biology Essentials by Dr. Smith",
+      "D_answer": "digital flashcards",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0040",
+      "part": "C",
+      "A_answer": "Advanced Quantum Physics, 4th Edition",
+      "D_answer": "Math Practice Workbook Edition 2022",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0041",
+      "part": "C",
+      "A_answer": "'Physics Fundamentals, 9th Edition'",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0042",
+      "part": "C",
+      "A_answer": "Trader Joe's",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0043",
+      "part": "C",
+      "A_answer": "Chapter 2",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0044",
+      "part": "C",
+      "A_answer": "Quantum Fundamentals (2nd Edition)",
+      "D_answer": "Quantum Fundamentals (2nd Edition)",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0045",
+      "part": "C",
+      "A_answer": "9th Edition",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0046",
+      "part": "C",
+      "A_answer": "Modern Calculus Techniques, 3rd Ed.",
+      "D_answer": "Calculus Essentials, 2nd Ed.",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0047",
+      "part": "C",
+      "A_answer": "Medication A",
+      "D_answer": "Atorvastatin",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0048",
+      "part": "C",
+      "A_answer": "remote consultation",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0049",
+      "part": "C",
+      "A_answer": "Medication B",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0050",
+      "part": "C",
+      "A_answer": "Calculus Basics, 1st Edition",
+      "D_answer": "\"Calculus Mastery by Lee\"",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0051",
+      "part": "C",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0052",
+      "part": "C",
+      "A_answer": "20% off",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0053",
+      "part": "C",
+      "A_answer": "fasting required",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0054",
+      "part": "C",
+      "A_answer": "Drug B",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0055",
+      "part": "C",
+      "A_answer": "Amoxicillin 500mg",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0056",
+      "part": "C",
+      "A_answer": "$10",
+      "D_answer": "expired",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0057",
+      "part": "C",
+      "A_answer": "Edition 7",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0058",
+      "part": "C",
+      "A_answer": "Chapter 2",
+      "D_answer": "Chapter 3",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0059",
+      "part": "C",
+      "A_answer": "120/80 mmHg",
+      "D_answer": "130/85 mmHg",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0060",
+      "part": "C",
+      "A_answer": "Patient_A's initial recorded blood pressure was 140/90.",
+      "D_answer": "130/85",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0061",
+      "part": "C",
+      "A_answer": "180 yuan",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0062",
+      "part": "C",
+      "A_answer": "15 mg",
+      "D_answer": "20mg",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0063",
+      "part": "C",
+      "A_answer": "200 yuan",
+      "D_answer": "300 yuan",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0064",
+      "part": "C",
+      "A_answer": "20mg daily",
+      "D_answer": "25mg daily",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0065",
+      "part": "C",
+      "A_answer": "expired",
+      "D_answer": "120/80 mmHg",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0066",
+      "part": "C",
+      "A_answer": "500mg daily",
+      "D_answer": "500mg daily",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0067",
+      "part": "C",
+      "A_answer": "50mg daily",
+      "D_answer": "Ibuprofen 200mg",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0068",
+      "part": "C",
+      "A_answer": "120/80 mmHg",
+      "D_answer": "120/80 mmHg",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0069",
+      "part": "C",
+      "A_answer": "October 15th",
+      "D_answer": "May 25th",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0070",
+      "part": "C",
+      "A_answer": "80 dollars per month",
+      "D_answer": "100 dollars per month",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0071",
+      "part": "C",
+      "A_answer": "9 AM to 5 PM",
+      "D_answer": "9 AM to 5 PM on weekdays",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0072",
+      "part": "C",
+      "A_answer": "prediabetes",
+      "D_answer": "Type 2 diabetes",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0073",
+      "part": "C",
+      "A_answer": "180 yuan",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0074",
+      "part": "C",
+      "A_answer": "300 Yuan",
+      "D_answer": "600 yuan",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0075",
+      "part": "C",
+      "A_answer": "expired",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0076",
+      "part": "C",
+      "A_answer": "50mg daily",
+      "D_answer": "50mg daily",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0077",
+      "part": "C",
+      "A_answer": "10mg",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0078",
+      "part": "C",
+      "A_answer": "Introduction to Quantum Mechanics, Edition 2",
+      "D_answer": "expired",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0079",
+      "part": "C",
+      "A_answer": "10mg daily",
+      "D_answer": "10mg",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0080",
+      "part": "C",
+      "A_answer": "500mg",
+      "D_answer": "20mg",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0081",
+      "part": "C",
+      "A_answer": "Biology",
+      "D_answer": "Data Science",
+      "A_correct": 1,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0082",
+      "part": "C",
+      "A_answer": "Ancient Greek philosophy",
+      "D_answer": "Ancient Greek philosophy",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0083",
+      "part": "C",
+      "A_answer": "Blue Bean Cafe",
+      "D_answer": "Blue Bean Cafe",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0084",
+      "part": "C",
+      "A_answer": "Python",
+      "D_answer": "Python",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0085",
+      "part": "C",
+      "A_answer": "Spanish",
+      "D_answer": "Spanish",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0086",
+      "part": "C",
+      "A_answer": "Khan Academy",
+      "D_answer": "Khan Academy",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0087",
+      "part": "C",
+      "A_answer": "Rosetta Stone",
+      "D_answer": "Babbel",
+      "A_correct": 0,
+      "D_correct": 0
+    },
+    {
+      "id": "TC-C-0088",
+      "part": "C",
+      "A_answer": "French",
+      "D_answer": "French",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0089",
+      "part": "C",
+      "A_answer": "French",
+      "D_answer": "French",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0090",
+      "part": "C",
+      "A_answer": "Spanish",
+      "D_answer": "French",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0091",
+      "part": "C",
+      "A_answer": "China's Dynasties Explained",
+      "D_answer": "China's Dynasties Explained",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0092",
+      "part": "C",
+      "A_answer": "Japanese",
+      "D_answer": "Japanese",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0093",
+      "part": "C",
+      "A_answer": "Khan Academy",
+      "D_answer": "Khan Academy",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0094",
+      "part": "C",
+      "A_answer": "Spanish",
+      "D_answer": "Spanish",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0095",
+      "part": "C",
+      "A_answer": "flashcards",
+      "D_answer": "flashcards",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0096",
+      "part": "C",
+      "A_answer": "Ibuprofen",
+      "D_answer": "Ibuprofen",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0097",
+      "part": "C",
+      "A_answer": "Introduction to Calculus",
+      "D_answer": "Introduction to Calculus",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0098",
+      "part": "C",
+      "A_answer": "local community center",
+      "D_answer": "local community center",
+      "A_correct": 1,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0099",
+      "part": "C",
+      "A_answer": "Babbel",
+      "D_answer": "DuoLingo",
+      "A_correct": 0,
+      "D_correct": 1
+    },
+    {
+      "id": "TC-C-0100",
+      "part": "C",
+      "A_answer": "Spanish",
+      "D_answer": "Spanish",
+      "A_correct": 1,
+      "D_correct": 1
+    }
+  ]
+}

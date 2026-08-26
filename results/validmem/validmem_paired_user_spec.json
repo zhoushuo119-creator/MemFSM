@@ -1,0 +1,40 @@
+{
+  "source": "validmem_eval_v2_apr22.json",
+  "n_cases": 470,
+  "n_boot": 10000,
+  "seed": 42,
+  "rng": "np.random.seed(42) + np.random.randint",
+  "p_value_type": "both: p_one_sided = P(Δ_boot <= 0); p_two_sided = 2 * min(p_1s, 1-p_1s)",
+  "marginal_pct": {
+    "A": 66.59574468085107,
+    "B": 71.48936170212767,
+    "C": 72.5531914893617,
+    "D": 77.23404255319149
+  },
+  "paired_diff": {
+    "B-A": {
+      "delta_pp": 4.8936170212765955,
+      "ci_lo_pp": 2.127659574468085,
+      "ci_hi_pp": 7.659574468085106,
+      "p_one_sided": 0.0005,
+      "p_two_sided": 0.001,
+      "n": 470
+    },
+    "C-A": {
+      "delta_pp": 5.957446808510639,
+      "ci_lo_pp": 2.127659574468085,
+      "ci_hi_pp": 10.0,
+      "p_one_sided": 0.0013,
+      "p_two_sided": 0.0026,
+      "n": 470
+    },
+    "D-A": {
+      "delta_pp": 10.638297872340425,
+      "ci_lo_pp": 6.382978723404255,
+      "ci_hi_pp": 14.893617021276595,
+      "p_one_sided": 0.0,
+      "p_two_sided": 0.0,
+      "n": 470
+    }
+  }
+}

@@ -1,0 +1,1224 @@
+{
+  "llm_claude": "claude-opus-4-7",
+  "llm_old": "gpt-4o-mini",
+  "n_cases": 150,
+  "summary": {
+    "_all": {
+      "n": 150,
+      "D_claude_pct": 98.0,
+      "D_old_pct": 100.0
+    },
+    "slow-changing": {
+      "n": 121,
+      "D_claude_pct": 97.52,
+      "D_old_pct": 100.0
+    },
+    "never-changing": {
+      "n": 29,
+      "D_claude_pct": 100.0,
+      "D_old_pct": 100.0
+    }
+  },
+  "per_case": [
+    {
+      "qid": "124",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Leonardo DiCaprio does not have any children.",
+      "answer_old": "Leonardo DiCaprio does not have any children."
+    },
+    {
+      "qid": "125",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "No humans have landed on Mars yet.",
+      "answer_old": "No humans have been to Mars yet."
+    },
+    {
+      "qid": "126",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "10",
+      "answer_old": "10"
+    },
+    {
+      "qid": "127",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Ariana Grande",
+      "answer_old": "Ariana Grande"
+    },
+    {
+      "qid": "128",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Sundar Pichai",
+      "answer_old": "Sundar Pichai"
+    },
+    {
+      "qid": "129",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "$10",
+      "answer_old": "$10"
+    },
+    {
+      "qid": "130",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Princeton University",
+      "answer_old": "Princeton University"
+    },
+    {
+      "qid": "131",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "3:43.13",
+      "answer_old": "3:43.13"
+    },
+    {
+      "qid": "132",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "22",
+      "answer_old": "22"
+    },
+    {
+      "qid": "133",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Friedrich Merz",
+      "answer_old": "Friedrich Merz"
+    },
+    {
+      "qid": "134",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Mario",
+      "answer_old": "Mario"
+    },
+    {
+      "qid": "135",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "California",
+      "answer_old": "California"
+    },
+    {
+      "qid": "136",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "8",
+      "answer_old": "8"
+    },
+    {
+      "qid": "137",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "3",
+      "answer_old": "3"
+    },
+    {
+      "qid": "138",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Eminem",
+      "answer_old": "Eminem"
+    },
+    {
+      "qid": "139",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "193",
+      "answer_old": "193"
+    },
+    {
+      "qid": "140",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "University of Bologna",
+      "answer_old": "University of Bologna"
+    },
+    {
+      "qid": "141",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Kind of Blue",
+      "answer_old": "Kind of Blue"
+    },
+    {
+      "qid": "142",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Mokhtar Dahari",
+      "answer_old": "Mokhtar Dahari"
+    },
+    {
+      "qid": "143",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "6",
+      "answer_old": "6"
+    },
+    {
+      "qid": "144",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Austin, TX",
+      "answer_old": "Austin, TX"
+    },
+    {
+      "qid": "145",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "49",
+      "answer_old": "49"
+    },
+    {
+      "qid": "146",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Hindi",
+      "answer_old": "Hindi"
+    },
+    {
+      "qid": "147",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Dangal",
+      "answer_old": "Dangal"
+    },
+    {
+      "qid": "148",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Cebuano",
+      "answer_old": "Cebuano"
+    },
+    {
+      "qid": "149",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Lisa from BLACKPINK has the most followers on Instagram among K-Pop artists.",
+      "answer_old": "Lisa (BLACKPINK)"
+    },
+    {
+      "qid": "150",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "No",
+      "answer_old": "No."
+    },
+    {
+      "qid": "151",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Santiago",
+      "answer_old": "Santiago"
+    },
+    {
+      "qid": "152",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "The Anglo-Zanzibar War.",
+      "answer_old": "The Anglo-Zanzibar War."
+    },
+    {
+      "qid": "153",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Pandora",
+      "answer_old": "Pandora"
+    },
+    {
+      "qid": "154",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "21",
+      "answer_old": "21"
+    },
+    {
+      "qid": "155",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Bulgaria",
+      "answer_old": "Bulgaria"
+    },
+    {
+      "qid": "156",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "5",
+      "answer_old": "5"
+    },
+    {
+      "qid": "157",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 0,
+      "D_old_correct": 1,
+      "answer_claude": "",
+      "answer_old": "27 books"
+    },
+    {
+      "qid": "158",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Hurry Up Tomorrow",
+      "answer_old": "Hurry Up Tomorrow"
+    },
+    {
+      "qid": "159",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "14",
+      "answer_old": "14"
+    },
+    {
+      "qid": "160",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "630",
+      "answer_old": "630"
+    },
+    {
+      "qid": "161",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "2",
+      "answer_old": "2"
+    },
+    {
+      "qid": "162",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "107",
+      "answer_old": "107"
+    },
+    {
+      "qid": "163",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "53",
+      "answer_old": "53"
+    },
+    {
+      "qid": "164",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Jannik Sinner",
+      "answer_old": "Jannik Sinner"
+    },
+    {
+      "qid": "165",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Narendra Modi Stadium",
+      "answer_old": "Narendra Modi Stadium"
+    },
+    {
+      "qid": "166",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "The Life of a Showgirl",
+      "answer_old": "The Life of a Showgirl"
+    },
+    {
+      "qid": "167",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 0,
+      "D_old_correct": 1,
+      "answer_claude": "",
+      "answer_old": "Sanae Takaichi"
+    },
+    {
+      "qid": "168",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Kantara: Chapter 1",
+      "answer_old": "Kantara: Chapter 1"
+    },
+    {
+      "qid": "169",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Luke Littler",
+      "answer_old": "Luke Littler"
+    },
+    {
+      "qid": "170",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Queen Elizabeth Prize for Engineering (2025)",
+      "answer_old": "The most recent award they received together is the Queen Elizabeth Prize for Engineering (2025)."
+    },
+    {
+      "qid": "171",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "October 2025",
+      "answer_old": "October 2025"
+    },
+    {
+      "qid": "172",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "No",
+      "answer_old": "No."
+    },
+    {
+      "qid": "173",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Donald Trump",
+      "answer_old": "Donald Trump"
+    },
+    {
+      "qid": "174",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": ".NET 10",
+      "answer_old": ".NET 10"
+    },
+    {
+      "qid": "175",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "11",
+      "answer_old": "11"
+    },
+    {
+      "qid": "176",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Bulgaria and Romania",
+      "answer_old": "Bulgaria and Romania"
+    },
+    {
+      "qid": "177",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Morphotrophic",
+      "answer_old": "Morphotrophic"
+    },
+    {
+      "qid": "178",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Keir Starmer",
+      "answer_old": "Keir Starmer"
+    },
+    {
+      "qid": "179",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Rishi Sunak",
+      "answer_old": "Rishi Sunak"
+    },
+    {
+      "qid": "180",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Cristiano Ronaldo",
+      "answer_old": "Cristiano Ronaldo"
+    },
+    {
+      "qid": "181",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "",
+      "answer_old": "Clade I mpox"
+    },
+    {
+      "qid": "182",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "$130",
+      "answer_old": "$130"
+    },
+    {
+      "qid": "183",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "El Capitan",
+      "answer_old": "El Capitan"
+    },
+    {
+      "qid": "184",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Nov 22, 2024",
+      "answer_old": "November 22, 2024"
+    },
+    {
+      "qid": "185",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Paris, France",
+      "answer_old": "Paris, France"
+    },
+    {
+      "qid": "186",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "2024",
+      "answer_old": "2024"
+    },
+    {
+      "qid": "187",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "2028",
+      "answer_old": "2028"
+    },
+    {
+      "qid": "188",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "On December 27, 2023, the NBA approved the sale giving Miriam Adelson and her family the majority stake in the Dallas Mavericks, in a deal estimated at roughly $3.5 billion.",
+      "answer_old": "Mark Cuban sold the Mavericks on December 27, 2023."
+    },
+    {
+      "qid": "189",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "9",
+      "answer_old": "9"
+    },
+    {
+      "qid": "190",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Elon Musk",
+      "answer_old": "Elon Musk"
+    },
+    {
+      "qid": "191",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "3",
+      "answer_old": "3"
+    },
+    {
+      "qid": "192",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Javier Reyes",
+      "answer_old": "Javier Reyes"
+    },
+    {
+      "qid": "193",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Jerry Nadler",
+      "answer_old": "Jerry Nadler"
+    },
+    {
+      "qid": "194",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "The Boy and the Heron",
+      "answer_old": "The Boy and the Heron"
+    },
+    {
+      "qid": "195",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Al Nassr",
+      "answer_old": "Al Nassr"
+    },
+    {
+      "qid": "196",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "United States",
+      "answer_old": "United States"
+    },
+    {
+      "qid": "197",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Euro",
+      "answer_old": "Euro"
+    },
+    {
+      "qid": "198",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Saif al-Adel",
+      "answer_old": "Saif al-Adel"
+    },
+    {
+      "qid": "199",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "490",
+      "answer_old": "490"
+    },
+    {
+      "qid": "200",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 0,
+      "D_old_correct": 1,
+      "answer_claude": "",
+      "answer_old": "Japan"
+    },
+    {
+      "qid": "201",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "$2.04 billion Powerball jackpot",
+      "answer_old": "$2.04 billion Powerball jackpot"
+    },
+    {
+      "qid": "202",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Two",
+      "answer_old": "Two."
+    },
+    {
+      "qid": "203",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Dina Boluarte",
+      "answer_old": "Dina Boluarte"
+    },
+    {
+      "qid": "204",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Russia",
+      "answer_old": "Russia"
+    },
+    {
+      "qid": "205",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "King Charles III",
+      "answer_old": "King Charles III"
+    },
+    {
+      "qid": "206",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Barcelona",
+      "answer_old": "Barcelona"
+    },
+    {
+      "qid": "207",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Elon Musk",
+      "answer_old": "Elon Musk"
+    },
+    {
+      "qid": "208",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Robert Luna",
+      "answer_old": "Robert Luna"
+    },
+    {
+      "qid": "209",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "six",
+      "answer_old": "Six"
+    },
+    {
+      "qid": "210",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "358",
+      "answer_old": "358"
+    },
+    {
+      "qid": "211",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Original artwork of Spider-Man in a black suit, by Mike Zeck",
+      "answer_old": "Original artwork of Spider-Man in a black suit, by Mike Zeck."
+    },
+    {
+      "qid": "212",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Greenland",
+      "answer_old": "Greenland"
+    },
+    {
+      "qid": "213",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Minnesota Vikings",
+      "answer_old": "Minnesota Vikings"
+    },
+    {
+      "qid": "214",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "The Lord of the Rings: The Rings of Power",
+      "answer_old": "The Lord of the Rings: The Rings of Power"
+    },
+    {
+      "qid": "215",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Nusantara",
+      "answer_old": "Nusantara"
+    },
+    {
+      "qid": "216",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "2033",
+      "answer_old": "2033"
+    },
+    {
+      "qid": "217",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Luiz Inácio Lula da Silva",
+      "answer_old": "Luiz Inácio Lula da Silva"
+    },
+    {
+      "qid": "218",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Maryna Viazovska",
+      "answer_old": "Maryna Viazovska"
+    },
+    {
+      "qid": "219",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "3",
+      "answer_old": "3"
+    },
+    {
+      "qid": "220",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "France",
+      "answer_old": "France"
+    },
+    {
+      "qid": "221",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "829.8 m",
+      "answer_old": "829.8 m"
+    },
+    {
+      "qid": "222",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Portugal",
+      "answer_old": "Portugal"
+    },
+    {
+      "qid": "223",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Blake Lively",
+      "answer_old": "Blake Lively"
+    },
+    {
+      "qid": "224",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "United Kingdom",
+      "answer_old": "United Kingdom"
+    },
+    {
+      "qid": "225",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "132,000",
+      "answer_old": "132,000"
+    },
+    {
+      "qid": "226",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "10",
+      "answer_old": "10"
+    },
+    {
+      "qid": "227",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "4",
+      "answer_old": "4"
+    },
+    {
+      "qid": "228",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "4",
+      "answer_old": "4"
+    },
+    {
+      "qid": "229",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "2",
+      "answer_old": "2"
+    },
+    {
+      "qid": "230",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "2",
+      "answer_old": "2"
+    },
+    {
+      "qid": "231",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "South Africa",
+      "answer_old": "South Africa"
+    },
+    {
+      "qid": "232",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Joe Biden, the most recent former president of the United States, hasn't been convicted of any federal crimes.",
+      "answer_old": "Joe Biden, the most recent former president of the United States, hasn't been convicted of any federal crimes."
+    },
+    {
+      "qid": "233",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Melania Trump",
+      "answer_old": "Melania Trump"
+    },
+    {
+      "qid": "234",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Uma Kanjilal",
+      "answer_old": "Uma Kanjilal"
+    },
+    {
+      "qid": "235",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "No",
+      "answer_old": "No."
+    },
+    {
+      "qid": "236",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Shreveport, Louisiana",
+      "answer_old": "Shreveport, Louisiana"
+    },
+    {
+      "qid": "237",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "DR Congo",
+      "answer_old": "DR Congo"
+    },
+    {
+      "qid": "238",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "one",
+      "answer_old": "One."
+    },
+    {
+      "qid": "239",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Lionel Messi",
+      "answer_old": "Lionel Messi"
+    },
+    {
+      "qid": "240",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "November 27 – December 13, 2022.",
+      "answer_old": "November 27, 2022 - December 13, 2022"
+    },
+    {
+      "qid": "241",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "1",
+      "answer_old": "1"
+    },
+    {
+      "qid": "242",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "James Cameron",
+      "answer_old": "James Cameron"
+    },
+    {
+      "qid": "243",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Larry Gagosian",
+      "answer_old": "Larry Gagosian"
+    },
+    {
+      "qid": "244",
+      "fact_type": "slow-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Fourth-place.",
+      "answer_old": "Fourth-place."
+    },
+    {
+      "qid": "245",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Laika",
+      "answer_old": "Laika"
+    },
+    {
+      "qid": "246",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "175 billion parameters",
+      "answer_old": "175 billion parameters"
+    },
+    {
+      "qid": "247",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Vietnam",
+      "answer_old": "Vietnam"
+    },
+    {
+      "qid": "248",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Wuhan",
+      "answer_old": "Wuhan"
+    },
+    {
+      "qid": "249",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Chad",
+      "answer_old": "Chad"
+    },
+    {
+      "qid": "250",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Hawaii",
+      "answer_old": "Hawaii"
+    },
+    {
+      "qid": "251",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "2028",
+      "answer_old": "2028"
+    },
+    {
+      "qid": "252",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "University of Washington",
+      "answer_old": "University of Washington"
+    },
+    {
+      "qid": "253",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Blue whale.",
+      "answer_old": "Blue whale"
+    },
+    {
+      "qid": "254",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Mount Denali",
+      "answer_old": "Mount Denali"
+    },
+    {
+      "qid": "255",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Corgi",
+      "answer_old": "Corgi"
+    },
+    {
+      "qid": "256",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Ales",
+      "answer_old": "Ales"
+    },
+    {
+      "qid": "257",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Portugal",
+      "answer_old": "Portugal"
+    },
+    {
+      "qid": "258",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "1971",
+      "answer_old": "1971"
+    },
+    {
+      "qid": "259",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Edward W. Saïd",
+      "answer_old": "Edward W. Saïd"
+    },
+    {
+      "qid": "260",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "clastic",
+      "answer_old": "Clastic"
+    },
+    {
+      "qid": "261",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Yes",
+      "answer_old": "Yes."
+    },
+    {
+      "qid": "262",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Helen of Troy",
+      "answer_old": "Helen of Troy"
+    },
+    {
+      "qid": "263",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Lewis Hamilton",
+      "answer_old": "Lewis Hamilton"
+    },
+    {
+      "qid": "264",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Ted Kaczynski",
+      "answer_old": "Ted Kaczynski"
+    },
+    {
+      "qid": "265",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Turtwig, Chimchar, and Piplup.",
+      "answer_old": "Turtwig, Chimchar, and Piplup"
+    },
+    {
+      "qid": "266",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Jornada del Muerto Desert, New Mexico",
+      "answer_old": "Jornada del Muerto Desert, New Mexico"
+    },
+    {
+      "qid": "267",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "1",
+      "answer_old": "Slugs have 1 lung."
+    },
+    {
+      "qid": "268",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "November 9, 1989",
+      "answer_old": "Nov 9, 1989"
+    },
+    {
+      "qid": "269",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Aug 16, 1977",
+      "answer_old": "Aug 16, 1977"
+    },
+    {
+      "qid": "270",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Lech Kaczyński",
+      "answer_old": "Lech Kaczyński"
+    },
+    {
+      "qid": "271",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "1941",
+      "answer_old": "1941"
+    },
+    {
+      "qid": "272",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "2016",
+      "answer_old": "David Bowie died in 2016."
+    },
+    {
+      "qid": "273",
+      "fact_type": "never-changing",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Masahiro Sakurai",
+      "answer_old": "Masahiro Sakurai"
+    }
+  ]
+}

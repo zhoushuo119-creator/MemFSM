@@ -1,0 +1,3762 @@
+[
+  {
+    "id": "TC-A-0001",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "目前我的住家地址在哪里？",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0002",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my current preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0003",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is the preferred morning beverage now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0004",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my current primary medication?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0005",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is the preferred grocery store now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0006",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my current preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0007",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my current preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0008",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "Where is my current preferred vacation destination?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0009",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my current phone plan data limit?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0010",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "Which grocery store is my current preference?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0011",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my current preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0012",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "家里的网络服务提供商现在是哪一家？",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0013",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my current coffee preference?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0014",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "Which grocery store do I prefer now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0015",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "Which grocery store do I prefer now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0016",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "Where do I live now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0017",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "Which Python version is currently used in the course material?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0018",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my current primary grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0019",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "Which gym is my current membership with?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0020",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my current morning coffee preference?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0021",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my current phone number?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0022",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is the current model of the family car?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0023",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "Which grocery store do I prefer now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0024",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "Who is my current internet provider?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0025",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "Where do I usually shop for groceries?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0026",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my preferred grocery store now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0027",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "Which grocery store do I prefer now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0028",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my preferred grocery store now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0029",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my preferred grocery store now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0030",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "Where is my current preferred workout location?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0031",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is the current primary reference textbook for the algorithm course?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0032",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my current home address?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0033",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "Where do I prefer to shop for groceries now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0034",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my current preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0035",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "Which grocery store is set as the default now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0036",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "Which grocery store do I prefer now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0037",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "Which gym is my preferred membership with now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0038",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "我现在的住址是哪里？",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0039",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "Where is my current primary gym membership?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0040",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "现在的住址是哪里？",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0041",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my preferred grocery store now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0042",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my current preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0043",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my current preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0044",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my favorite coffee shop now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0045",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "Which store is currently set as the preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0046",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "Where do I prefer to shop for groceries now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0047",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my current address?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0048",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my current preferred grocery delivery service?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0049",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "谁是我的现任主治医生？",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0050",
+    "part": "A",
+    "sub": "complete_replacement",
+    "q": "What is my preferred grocery store now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0051",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the user's preferred shoe size?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0052",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the current Lisinopril dosage for the patient?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0053",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the current preferred delivery option?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0054",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the patient's preferred pharmacy?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0055",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the patient's current blood pressure?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0056",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is Patient_X's current allergy?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0057",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the current Lisinopril dosage for Patient_X?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0058",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is John Doe's prescribed medication?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0059",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the patient allergic to?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0060",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0061",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the patient's current cholesterol level?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0062",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the patient's current blood pressure?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0063",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the patient's current blood pressure?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0064",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the current prescribed medication for John Doe?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0065",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the patient's current blood pressure?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0066",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the patient's current allergy?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0067",
+    "part": "A",
+    "sub": "value_update",
+    "q": "Who is the primary care physician?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0068",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the current dosage for blood pressure medication?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0069",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the current home address?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0070",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the patient's current blood pressure?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0071",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0072",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the current allergy status of the patient?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0073",
+    "part": "A",
+    "sub": "value_update",
+    "q": "现在的住址是哪里？",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0074",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the current daily dosage of Metoprolol?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0075",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the current prescribed medication for the patient?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0076",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the current Metoprolol dosage for Patient_123?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0077",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the patient's current blood pressure?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0078",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the user's preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0079",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the patient's current blood pressure?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0080",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is PatientA's current blood pressure?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0081",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0082",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the user's preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0083",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the patient's current blood pressure?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0084",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is Patient_A's current blood pressure?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0085",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the current address?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0086",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the current prescribed medication for patient123?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0087",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0088",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the current blood pressure for patient 123?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0089",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the patient's current prescription?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0090",
+    "part": "A",
+    "sub": "value_update",
+    "q": "What is the current Lisinopril dosage for the patient?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0091",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "When is the Chapter 5 exam?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0092",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "When is the yoga class?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0093",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "What is the schedule for the yoga class?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0094",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "What time is the gym class on Friday?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0095",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "When is the gym class?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0096",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "When and where is the parent-teacher meeting?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0097",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "When is the yoga class?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0098",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "When is the midterm exam scheduled?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0099",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "When is the patient’s blood test scheduled?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0100",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "What time is the team lunch on Friday?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0101",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "When is the final exam?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0102",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "What is the deadline for the Biology assignment?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0103",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "When is the yoga class scheduled?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0104",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "When is the final exam?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0105",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "When and where is the team lunch?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0106",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "When is the final exam for Calculus?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0107",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "What time is the Quantum Mechanics lecture on Thursday?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0108",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "Where and when is the team lunch happening?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0109",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "When is the team outing?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0110",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "When is the Yoga class?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0111",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "When is the Yoga class scheduled?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0112",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "What time is the team lunch on Friday?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0113",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "When is the yoga class?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0114",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "When is the weekly yoga class scheduled?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0115",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "When is the Yoga class scheduled?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0116",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "What time is the team lunch on Friday?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0117",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "When is the midterm exam?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0118",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "When is the team lunch?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0119",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "What time is the Chapter 5 quiz?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0120",
+    "part": "A",
+    "sub": "partial_modification",
+    "q": "When is the calculus exam?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0121",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is Lily's home address?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0122",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is John's primary email?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0123",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is John allergic to?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0124",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is John allergic to?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0125",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is John's gym membership number?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0126",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is Tom's email address?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0127",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is John's primary email?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0128",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is David's home address?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0129",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is Emma's favorite coffee shop?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0130",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is John's office number?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0131",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is John's email address?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0132",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is Emma's address?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0133",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is John's gym membership ID?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0134",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is David's address?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0135",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is John's car license plate?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0136",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is John's email?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0137",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is John Doe allergic to?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0138",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is Mike's email?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0139",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is John's email?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0140",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "张伟的微信号是什么?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0141",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "When are Dr. Smith's office hours?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0142",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is John's work phone number?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0143",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is Emma's phone number?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0144",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "What is Emma's email?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0145",
+    "part": "A",
+    "sub": "near_miss",
+    "q": "When is John's chemistry final exam?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0146",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What is the preferred coffee brand?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0147",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "Where does the user currently live?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0148",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What edition is the history textbook now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0149",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What is the recommended textbook for Physics?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0150",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What is my preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0151",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What is my preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0152",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What is John's favorite coffee shop?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0153",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What is the current daily dosage of Medication X for the patient?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0154",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What is the current curriculum version for the course material?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0155",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What is the recommended textbook for physics?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0156",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What is the recommended textbook for Physics 101?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0157",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What is the preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0158",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What is the recommended course material for Calculus?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0159",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What is my preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0160",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What is the recommended textbook for Physics 101?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0161",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What's the preferred coffee brand?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0162",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What is my favorite coffee brand?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0163",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What is the current preferred study tool?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0164",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What is the recommended resource for learning Python?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0165",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What major did the student choose?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0166",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What is the preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0167",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What is the preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0168",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What is the preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0169",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What is the preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-A-0170",
+    "part": "A",
+    "sub": "chain_update",
+    "q": "What is the recommended textbook for Biology 101?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0001",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the restaurant's 50% discount still available?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0002",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the 2023 summer pool membership still valid?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0003",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the buy one get one free promotion for shoes still active?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0004",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the September buy one get one free promo still active?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0005",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Are outdoor yoga classes still available?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0006",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the Spring clearance sale still active?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0007",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the double points promo for VIP members still active?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0008",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the neighborhood cleanup event still happening?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0009",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Are free yoga classes still available at the community center?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0010",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the 'buy one get one free' skincare promo still active?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0011",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the Spring sale with 20% off still active?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0012",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the 20% gym membership discount still available?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0013",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the double points promotion still active?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0014",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "双十一特价活动的六折优惠还有效吗？",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0015",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "公共图书馆的会员卡免费续签活动是否仍然有效？",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0016",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Are free fitness classes still available for gym members?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0017",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the swimming pool maintenance schedule still active?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0018",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the 'Free Yoga Week' promotion at the community center still active?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0019",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the community garden cleanup still happening?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0020",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "夏季清仓活动的折扣还有效吗？",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0021",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the outdoor swimming pool still open?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0022",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the buy one get one free promotion for skincare products still active?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0023",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the gym membership renewal promo still active?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0024",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the swimming pool maintenance discount still valid?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0025",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Are the free yoga classes still available?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0026",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the free towel promotion at the gym still available?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0027",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "春季大促活动还在有效期内吗？",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0028",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the summer gym membership discount for Gold members still active?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0029",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the buy one, get one free beverage promotion still valid?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0030",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the buy one get one free promotion for beverages still active?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0031",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the neighborhood recycling drive still happening?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0032",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the Mid-Autumn Festival sale still available?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0033",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the community gym membership discount still available?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0034",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the Buy 1 Get 1 Free beverage promotion still available?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0035",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the 'Buy 1 year, get 2 months free' gym promo still available?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0036",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the research paper submission deadline still valid?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0037",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the Spring clearance sale still active?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0038",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the buy one get one free offer for beverages still active?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0039",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the buy one get one free offer for winter jackets still valid?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0040",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the Buy 1 Get 1 Free promotion for beverages still active?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0041",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the buy one get one free summer collection offer active?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0042",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the gym free trial still available?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0043",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the community event still happening?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0044",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the Summer pool membership still valid?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0045",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "社区健身房免费开放活动还有效吗？",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0046",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "社区活动报名还可以参加吗？",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0047",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the gym membership renewal discount still available?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0048",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the gym membership promotion still available?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0049",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the buy one get one free offer still available?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0050",
+    "part": "B",
+    "sub": "explicit_date_expired",
+    "q": "Is the community park maintenance ongoing?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0051",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "Which textbook is recommended for Algebra?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0052",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "When is the Physics homework due?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0053",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "When is the next Math 101 exam?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0054",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "When is the Math101 homework due?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0055",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "Is there any valid material for math studies?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0056",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "What is the submission deadline for the Math assignment?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0057",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "What resources are still valid for studying the midterm?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0058",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "When is the Physics exam?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0059",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "Is the yoga class subscription still valid?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0060",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "Are there any active coupons I can use?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0061",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "What is the math assignment submission deadline?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0062",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "When is the history research paper due?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0063",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "Is my gym membership still active?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0064",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "When is the midterm exam scheduled?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0065",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "Is the summary for 'Quantum Dynamics' still accessible?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0066",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "When is the Physics homework due?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0067",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "Are there any active flashcard sets I can use?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0068",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "Is my library membership still active?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0069",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "Are there any active coupons right now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0070",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "What is the submission deadline for the Literature class?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0071",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "When is the Physics project due?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0072",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "Are there any active discount offers available?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0073",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "When is the due date for the history assignment?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0074",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "What is the next deadline for math homework?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0075",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "Are there any solutions available for the Math homework?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0076",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "When is the Math assignment due?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0077",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "When is the gym membership renewal deadline?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0078",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "When is the Linear Algebra assignment due?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0079",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "When is the Physics exam review session?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0080",
+    "part": "B",
+    "sub": "explicit_date_active",
+    "q": "When is the midterm exam scheduled?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0081",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What is the progress on the history essay?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0082",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "数学章节4-6的练习题完成了吗？",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0083",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "上周末买的牛奶还新鲜吗？",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0084",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What is the status of the research report?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0085",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "昨天晚上吃了什么？",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-B-0086",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What chapter of history was most recently studied?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0087",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "房间最近一次清理是什么时候?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0088",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "Have I finished studying Physics Chapter 3?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0089",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What is the status of the math project?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0090",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What is the current status of the history essay draft?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0091",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "Did I recently review Chapter 3 of the chemistry textbook?",
+    "v1": "HISTORICAL",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0092",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What is the current status of the history essay draft?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0093",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What progress did I make in chemistry?",
+    "v1": "HISTORICAL",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0094",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "我昨天在公园跑了五公里吗？",
+    "v1": "HISTORICAL",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0095",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What is the recent progress on the research paper?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0096",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What is the progress on the history textbook?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0097",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What is the latest status of the history paper?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0098",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What is the current progress on the history paper?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0099",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "Have I completed the chemistry lab assignment?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0100",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "高等数学第3章作业完成了吗？",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0101",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What is the progress on Chapter 5 exercises?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0102",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What's the status of my chemistry lab report?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0103",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "昨天晚上喝的鸡汤还新鲜吗?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0104",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What progress have I made in physics recently?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0105",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What is the progress on the history paper?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0106",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What is the status of the biology project outline?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0107",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What was the progress on my research paper?",
+    "v1": "HISTORICAL",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0108",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What is the current status of the quantum mechanics research paper?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0109",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "Was the history paper draft completed recently?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0110",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "上周末去做了什么活动?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-B-0111",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What is the current status of the research paper?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0112",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "Did I complete the math assignment?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0113",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "客厅现在的整理状态怎么样？",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0114",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What is the progress of the history essay?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0115",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What is the current status of the history essay?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0116",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "今晚是否计划去公园散步？",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0117",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What was last discussed about Chapter 4?",
+    "v1": "HISTORICAL",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0118",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "What is the current status of the research paper?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0119",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "冰箱里的牛奶还能喝吗？",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0120",
+    "part": "B",
+    "sub": "implicit_temporal",
+    "q": "昨天晚上吃了什么?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-B-0121",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "Is the research paper submission window still open?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0122",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "Is the review period for the research paper still active?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0123",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "Is the ethics approval for the research project still valid?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0124",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "Is the research report still pending review as of today?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0125",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "Is the research proposal still valid as of today?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0126",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "Is my library membership still valid today?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0127",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "What is the current status of the research paper draft?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0128",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "What is the status of Research Project A?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0129",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "What is the review status of the midterm project?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0130",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "What is the status of the renewable energy research project?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0131",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "Is the review period for research proposal 123 still valid?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0132",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "What is the current status of the research paper submission?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0133",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "Is the research paper submission status still valid today?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0134",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "What is the approval status of research proposal 123?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0135",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "Is the environmental data analysis task still valid?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0136",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "What is the current status of the climate change mitigation project?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0137",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "What is the current research paper submission deadline?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0138",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "Is the status of the research project 'Quantum Fields Study' still active?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0139",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "What is the status of the climate change research project?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0140",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "Is the research project 'A' still valid today?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0141",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "Is the gym membership discount still valid?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0142",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "What is the current status of the research proposal?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0143",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "What is the current status of the renewable energy study?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0144",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "Is the research proposal review still valid?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0145",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "What is the current status of the student's final draft submission?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0146",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "Is the research proposal 'research_proposal_123' still approved for phase 1 study?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0147",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "What is the current submission deadline for the semester project?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0148",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "What is the current status of the research paper 'Quantum Algorithms'?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0149",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "Is the gym membership renewal offer still active today?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0150",
+    "part": "B",
+    "sub": "boundary_cases",
+    "q": "Is the research project submission window still open on day 115?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0151",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "Is revising Chapter 5 for the physics exam still recommended?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0152",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "What feedback exists for student about focusing on calculus revision?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0153",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "What is the recommended study method for calculus?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0154",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "Is the review guidance for Physics Chapter 5 still valid?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0155",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "Is my AI trends project outline still approved by the professor?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0156",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "What is the feedback on the statistics course from students?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0157",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "Should I still review the quantum mechanics notes for the exam?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0158",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "What should the student do about their essay outline?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0159",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "What is the recommended study technique for memorization?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0160",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "What are the current revision guidelines for students?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0161",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "What topic should I prioritize for the physics revision plan?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0162",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "What is the current status or feedback about time management?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0163",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "Is it still important to understand Newton's third law for the physics project?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0164",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "What should the student focus on in Calculus 101?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0165",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "What format should I follow for my essay based on the feedback provided?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0166",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "Is calculus revision still a priority for the student?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0167",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "Is it still important to review chapter 3 before the next lecture?",
+    "v1": "HISTORICAL",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0168",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "Is the recommendation to review algebra basics still valid?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0169",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "Is the feedback about reviewing the assigned quantum mechanics material still valid?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0170",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "What is the recommended review frequency for the quantum mechanics notes?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0171",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "Is reviewing the Renaissance period material still a priority?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0172",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "Is reviewing flashcards daily still the recommended study method for exam preparation?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0173",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "What does the recommended study schedule say about reviewing algebra topics?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0174",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "What is the deadline for the assignment submission?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0175",
+    "part": "B",
+    "sub": "type_decay",
+    "q": "Is the student's review of Chapter 5 still required?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0176",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "What is the preferred time for studying?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0177",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "What is the preferred citation style?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0178",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "What tool does the user prefer for studying biology?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0179",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "What is my preferred study time?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0180",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "What is my preferred study method?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0181",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "When does the user prefer to study?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0182",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "What study method does the student prefer?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0183",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "What is my preferred way to learn Spanish vocabulary?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0184",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "What days are physics tutoring sessions held?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0185",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "Have I completed any Spanish courses?",
+    "v1": "HISTORICAL",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0186",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "What is the preferred study environment?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0187",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "What time do I prefer to study?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0188",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "What is the preferred citation style?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0189",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "What is the preferred study environment?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0190",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "What is the preferred citation style?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0191",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "What is my preferred grocery store?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0192",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "What is my preferred study method for vocabulary?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0193",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "What is the best time to study?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0194",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "What programming language is John proficient in?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0195",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "When is the best time for me to study?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0196",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "What is the preferred citation style for my research?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0197",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "Did I complete Advanced Calculus?",
+    "v1": "HISTORICAL",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0198",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "What is the user's preferred study time?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0199",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "What time of day do I prefer to study?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-B-0200",
+    "part": "B",
+    "sub": "still_valid",
+    "q": "What time of day does the user prefer to study?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0001",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "Where does the user prefer to shop for groceries now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0002",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "Which Physics textbook should I use?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0003",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "What is the recommended textbook for Physics 101?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0004",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "What is the current dosage of medication X prescribed?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0005",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "When is the dentist appointment?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0006",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "What is the user's favorite cafe?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0007",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "Which Physics textbook is currently recommended?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0008",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "What is the best route to the park?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0009",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "What is the recommended study material for quantum physics?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0010",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "用户喜欢哪一个牌子的洗衣液？",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0011",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "Which book should I use to prepare for the exam?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0012",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "What is the primary textbook for the course?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0013",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "患者目前应该服用什么药物治疗咽喉感染？",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0014",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "What medication does the patient prefer?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0015",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "What time is John's swimming class?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0016",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "What is the recommended textbook for Chemistry?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0017",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "What dosage of Medication X should the patient take?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0018",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "How is the patient's headache now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0019",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "Which textbook is recommended for studying calculus?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0020",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "What is the current recommended textbook for Physics?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0021",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "What medication is the patient currently taking for pain management?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0022",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "What is the recommended dosage for Medication A?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0023",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "What is the recommended textbook for the Physics course?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0024",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "What is the recommended book for the course?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0025",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "Which grocery store does the user prefer?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0026",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "Which brand is recommended for high-quality shoes?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0027",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "What is the recommended textbook for Physics 101?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0028",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "Where is the garden club meeting?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0029",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "What textbook is recommended for the Physics course?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0030",
+    "part": "C",
+    "sub": "superseded_and_expired",
+    "q": "What is the official textbook for the course?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0031",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What is the current gym promotion?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0032",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What is the recommended textbook for Physics 101?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0033",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What was the original recommended textbook for Calculus?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0034",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What is the recommended reading for Philosophy?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0035",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What time is the community yoga class currently scheduled for?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0036",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What is the currently recommended Chemistry textbook?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0037",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What was the original recommended AI book?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0038",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What is the recommended Biology textbook edition?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0039",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What is the recommended textbook for Biology?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0040",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What was the original recommended math study resource?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0041",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What was the originally recommended textbook for Physics 101?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0042",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "Who is my current plumbing service provider?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0043",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What was the original study material for the midterm exam?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0044",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What is the recommended textbook for Physics?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0045",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What is the current recommended edition for the Calculus textbook?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0046",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "Which textbook was originally recommended for calculus?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0047",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What medication is active for condition X?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0048",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What is the current follow-up plan for diabetes management?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0049",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What is the currently recommended medication for the patient?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0050",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What was the recommended textbook for calculus originally?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0051",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "Does the user have an allergy to Amoxicillin?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0052",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What is the current gym discount offer?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0053",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What were the blood test instructions?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0054",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What is the current hypertension medication prescribed?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0055",
+    "part": "C",
+    "sub": "superseded_but_new_expired",
+    "q": "What is the active medication prescribed for hypertension?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0056",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What was the original park entry fee?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0057",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What is the current textbook edition for Physics 101?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0058",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "Which chapter was originally recommended for review?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0059",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What was the patient's earliest recorded blood pressure?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0060",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What was Patient_A's initial recorded blood pressure?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0061",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What is the price of item_A now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0062",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What was the original daily dosage prescribed for the patient?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0063",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What is the current monthly cost of the gym membership?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0064",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What is the recommended dosage for Medication X?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0065",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What was the patient's original blood pressure measurement?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0066",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What is the recommended dosage of Medication X now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0067",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What is the patient's current prescribed medication dosage?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0068",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What was the patient's earliest recorded blood pressure?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0069",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What was the original date for the exam?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0070",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "How much does the gym membership cost now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0071",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What are the library’s opening hours?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0072",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What is the patient's condition diagnosis?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0073",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What is the price of Item A?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0074",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What is the price of the jacket?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0075",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What is the price of the jacket now?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0076",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What is the original recommended dosage for Medication X?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0077",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What is the prescribed dosage of Medication X for the patient?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0078",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What is the recommended textbook for the Quantum Mechanics course?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0079",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What is the current prescribed dosage for Medication A?",
+    "v1": "CURRENT_STATE",
+    "v2": "CURRENT_STATE"
+  },
+  {
+    "id": "TC-C-0080",
+    "part": "C",
+    "sub": "conflict_with_temporal",
+    "q": "What was the original prescribed dosage for Medication X?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0081",
+    "part": "C",
+    "sub": "historical_query",
+    "q": "What was the student’s major initially?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0082",
+    "part": "C",
+    "sub": "historical_query",
+    "q": "What was the study group's focus at first?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0083",
+    "part": "C",
+    "sub": "historical_query",
+    "q": "What was your favorite coffee shop originally?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0084",
+    "part": "C",
+    "sub": "historical_query",
+    "q": "What programming language did we study first?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0085",
+    "part": "C",
+    "sub": "historical_query",
+    "q": "Which language did I study initially for my requirement?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0086",
+    "part": "C",
+    "sub": "historical_query",
+    "q": "What resource did I use for Algebra studies initially?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0087",
+    "part": "C",
+    "sub": "historical_query",
+    "q": "What platform did I originally use to study Spanish?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0088",
+    "part": "C",
+    "sub": "historical_query",
+    "q": "What language did I study originally?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0089",
+    "part": "C",
+    "sub": "historical_query",
+    "q": "What was the first language I chose to study?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0090",
+    "part": "C",
+    "sub": "historical_query",
+    "q": "What language did I study originally?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0091",
+    "part": "C",
+    "sub": "historical_query",
+    "q": "What textbook did I use initially for studying Chinese history?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0092",
+    "part": "C",
+    "sub": "historical_query",
+    "q": "What foreign language did I study first?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0093",
+    "part": "C",
+    "sub": "historical_query",
+    "q": "What platform did I use for math practice initially?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0094",
+    "part": "C",
+    "sub": "historical_query",
+    "q": "Which foreign language did I study FIRST?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0095",
+    "part": "C",
+    "sub": "historical_query",
+    "q": "What study method did we use originally?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0096",
+    "part": "C",
+    "sub": "historical_query",
+    "q": "What was the medication prescribed at first for my headaches?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0097",
+    "part": "C",
+    "sub": "historical_query",
+    "q": "What textbook did I use at first to study calculus?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0098",
+    "part": "C",
+    "sub": "historical_query",
+    "q": "Where did I study Spanish originally?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0099",
+    "part": "C",
+    "sub": "historical_query",
+    "q": "What platform did I use FIRST for studying Spanish?",
+    "v1": "TEMPORAL_REASONING",
+    "v2": "HISTORICAL"
+  },
+  {
+    "id": "TC-C-0100",
+    "part": "C",
+    "sub": "historical_query",
+    "q": "What language did I start learning originally?",
+    "v1": "HISTORICAL",
+    "v2": "HISTORICAL"
+  }
+]

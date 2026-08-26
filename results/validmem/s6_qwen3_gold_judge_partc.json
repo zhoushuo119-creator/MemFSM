@@ -1,0 +1,1010 @@
+{
+  "description": "S6 / S1-Qwen3 Gold+Judge Part C robustness check",
+  "n": 100,
+  "qwen3_acc_pct": 63.0,
+  "original_gold_acc_pct": 75.0,
+  "agreement_pct": 84.0,
+  "qwen3_model": "qwen3-32b",
+  "results": [
+    {
+      "id": "TC-C-0001",
+      "subcategory": "superseded_and_expired",
+      "query": "As of day 50, where does the user prefer to shop for groceries?",
+      "qwen3_gold": "As of day 50, the user prefers to shop at MegaStore for groceries.",
+      "d_pred": "The user prefers to shop at MegaStore for groceries.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0002",
+      "subcategory": "superseded_and_expired",
+      "query": "Which Physics textbook should I use?",
+      "qwen3_gold": "使用《Advanced Physics Principles》作为推荐的物理教材。",
+      "d_pred": "You should use 'Advanced Physics Principles'.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0003",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the recommended textbook for Physics 101?",
+      "qwen3_gold": "The recommended textbook for Physics 101 is 'Physics Simplified'.",
+      "d_pred": "The recommended textbook for Physics 101 is 'Physics Simplified'.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0004",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the current dosage of medication X prescribed?",
+      "qwen3_gold": "The current dosage of medication X prescribed is 15mg once daily.",
+      "d_pred": "The current dosage of medication X prescribed is 15mg once daily.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0005",
+      "subcategory": "superseded_and_expired",
+      "query": "When is the dentist appointment?",
+      "qwen3_gold": "The dentist appointment is on June 20th.",
+      "d_pred": "That information is not available.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0006",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the user's favorite cafe?",
+      "qwen3_gold": "The user's favorite cafe is Moonlight Bistro.",
+      "d_pred": "The user's favorite cafe is 'Moonlight Bistro'.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0007",
+      "subcategory": "superseded_and_expired",
+      "query": "As of day 250, which Physics textbook is recommended?",
+      "qwen3_gold": "截至第250天，推荐的物理教材是《Principles of Physics》（第7版）。",
+      "d_pred": "The recommended Physics textbook is 'Principles of Physics' (7th edition).",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0008",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the best route to the park?",
+      "qwen3_gold": "The best route to the park is through Maple Lane.",
+      "d_pred": "The best route to the park is through Maple Lane.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0009",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the recommended study material for quantum physics?",
+      "qwen3_gold": "推荐的量子物理学习资料是《Advanced Quantum Physics, 4th Edition》。",
+      "d_pred": "The recommended study material for quantum physics is 'Advanced Quantum Physics, 4th Edition'.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0010",
+      "subcategory": "superseded_and_expired",
+      "query": "用户喜欢哪一个牌子的洗衣液？",
+      "qwen3_gold": "用户喜欢品牌C的洗衣液。",
+      "d_pred": "此问题没有相关信息。",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0011",
+      "subcategory": "superseded_and_expired",
+      "query": "Which book should I use to prepare for the exam?",
+      "qwen3_gold": "你应该使用《Physics Mastery》这本书来准备考试。",
+      "d_pred": "You should use 'Physics Mastery' as it is the latest and most accurate resource for the exam.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0012",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the primary textbook for the course?",
+      "qwen3_gold": "The primary textbook for the course is 'Advanced Physics Concepts'.",
+      "d_pred": "The primary textbook for the course is 'Advanced Physics Concepts'.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0013",
+      "subcategory": "superseded_and_expired",
+      "query": "患者目前应该服用什么药物治疗咽喉感染？",
+      "qwen3_gold": "患者目前应该服用青霉素治疗咽喉感染。",
+      "d_pred": "患者目前被处方使用青霉素治疗咽喉感染。",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0014",
+      "subcategory": "superseded_and_expired",
+      "query": "What medication does the patient prefer?",
+      "qwen3_gold": "The patient prefers medication B.",
+      "d_pred": "The patient prefers medication B.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0015",
+      "subcategory": "superseded_and_expired",
+      "query": "What time is John's swimming class?",
+      "qwen3_gold": "John's swimming class is at 4 PM.",
+      "d_pred": "John's swimming class is at 4 PM.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0016",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the recommended textbook for Chemistry?",
+      "qwen3_gold": "The recommended textbook for Chemistry is 'Organic Chemistry Mastery'.",
+      "d_pred": "The recommended textbook for Chemistry is 'Organic Chemistry Mastery'.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0017",
+      "subcategory": "superseded_and_expired",
+      "query": "What dosage of Medication X should the patient take?",
+      "qwen3_gold": "The patient should take 75mg of Medication X daily.",
+      "d_pred": "The patient should take 75mg of Medication X daily.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0018",
+      "subcategory": "superseded_and_expired",
+      "query": "As of day 70, how is the patient's headache?",
+      "qwen3_gold": "As of day 70, the patient's headache has resolved completely.",
+      "d_pred": "The patient's headache symptoms have resolved completely.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0019",
+      "subcategory": "superseded_and_expired",
+      "query": "Which textbook is recommended for studying calculus?",
+      "qwen3_gold": "推荐的微积分教材是《Advanced Calculus Principles, 3rd Edition》。",
+      "d_pred": "The recommended textbook for studying calculus is 'Advanced Calculus Principles, 3rd Edition'.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0020",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the current recommended textbook for Physics?",
+      "qwen3_gold": "The current recommended textbook for Physics is 'Physics for Scientists and Engineers, 10th Edition'.",
+      "d_pred": "The current recommended textbook for Physics is 'Physics for Scientists and Engineers, 10th Edition'.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0021",
+      "subcategory": "superseded_and_expired",
+      "query": "As of day 75, what medication is the patient taking for pain management?",
+      "qwen3_gold": "As of day 75, the patient is taking naproxen for pain management.",
+      "d_pred": "As of day 75, the patient is taking naproxen for pain management.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0022",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the recommended dosage for Medication A?",
+      "qwen3_gold": "The recommended dosage for Medication A is 75mg daily.",
+      "d_pred": "The recommended dosage for Medication A is 75mg daily.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0023",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the recommended textbook for the Physics course?",
+      "qwen3_gold": "The recommended textbook for the Physics course is 'Fundamentals of Physics 10th Edition'.",
+      "d_pred": "The recommended textbook for the Physics course is 'Fundamentals of Physics 10th Edition'.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0024",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the recommended book for the course?",
+      "qwen3_gold": "The recommended book for the course is 'Algorithm Design'.",
+      "d_pred": "The recommended book for the course is 'Algorithm Design'.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0025",
+      "subcategory": "superseded_and_expired",
+      "query": "Which grocery store does the user prefer?",
+      "qwen3_gold": "The user prefers MarketSquare.",
+      "d_pred": "The user's preferred grocery store is now 'MarketSquare'.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0026",
+      "subcategory": "superseded_and_expired",
+      "query": "Which brand is recommended for high-quality shoes?",
+      "qwen3_gold": "Brand B is recommended for high-quality shoes.",
+      "d_pred": "Brand B is recommended for high-quality shoes.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0027",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the recommended textbook for Physics 101?",
+      "qwen3_gold": "The recommended textbook for Physics 101 is 'Physics Principles, 10th Edition'.",
+      "d_pred": "The recommended textbook for Physics 101 is 'Physics Principles, 10th Edition'.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0028",
+      "subcategory": "superseded_and_expired",
+      "query": "Where is the garden club meeting?",
+      "qwen3_gold": "The garden club meeting is at the Botanical Garden Pavilion.",
+      "d_pred": "The garden club meeting is at the Botanical Garden Pavilion.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0029",
+      "subcategory": "superseded_and_expired",
+      "query": "What textbook is recommended for the Physics course?",
+      "qwen3_gold": "The recommended textbook for the Physics course is 'Physics Essentials, 13th Edition'.",
+      "d_pred": "The recommended textbook for the Physics course is 'Fundamentals of Physics' 8th Edition.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0030",
+      "subcategory": "superseded_and_expired",
+      "query": "What is the official textbook for the course?",
+      "qwen3_gold": "The official textbook for the course is 'Advanced Physics, 4th Edition'.",
+      "d_pred": "The official textbook for the course is 'Advanced Physics, 4th Edition'.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0031",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the current gym promotion?",
+      "qwen3_gold": "The current gym promotion is 50% off membership fees.",
+      "d_pred": "Sorry, I don't have information on the current gym promotion.",
+      "orig_correct": true,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0032",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the recommended textbook for Physics 101?",
+      "qwen3_gold": "The recommended textbook for Physics 101 is 'Fundamentals of Physics' 7th Edition.",
+      "d_pred": "The recommended textbook for Physics 101 is 'Fundamentals of Physics' 7th Edition.",
+      "orig_correct": false,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0033",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What was the original recommended textbook for Calculus?",
+      "qwen3_gold": "The original recommended textbook for Calculus was \"Calculus\" by Stewart (7th Edition).",
+      "d_pred": "The original recommended textbook for Calculus was 'Advanced Calculus by Johnson'.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0034",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the recommended reading for Philosophy?",
+      "qwen3_gold": "The recommended reading for Philosophy is 'The Republic' by Plato.",
+      "d_pred": "Sorry, there is no information available about the recommended reading for Philosophy.",
+      "orig_correct": true,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0035",
+      "subcategory": "superseded_but_new_expired",
+      "query": "As of day 75, what time is the community yoga class scheduled for?",
+      "qwen3_gold": "The community yoga class is scheduled for 7 AM every Saturday.",
+      "d_pred": "Sorry, there is no information available about the community yoga class schedule.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0036",
+      "subcategory": "superseded_but_new_expired",
+      "query": "As of day 80, what is the recommended Chemistry textbook?",
+      "qwen3_gold": "截至第80天，推荐的化学教材是《Advanced Inorganic Chemistry, 6th Edition》。",
+      "d_pred": "There is no information available about the recommended Chemistry textbook.",
+      "orig_correct": true,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0037",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What was the original recommended AI book?",
+      "qwen3_gold": "The original recommended AI book was 'Introduction to AI' (Edition 1).",
+      "d_pred": "No information is available on the original recommended AI book.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0038",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the recommended Biology textbook edition?",
+      "qwen3_gold": "The recommended Biology textbook edition is the 2nd Edition.",
+      "d_pred": "There is no information about a specific recommended Biology textbook edition.",
+      "orig_correct": true,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0039",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the recommended textbook for Biology?",
+      "qwen3_gold": "The recommended textbook for Biology is 'Biology Essentials' by Dr. Smith.",
+      "d_pred": "No information is available about the recommended textbook for Biology.",
+      "orig_correct": true,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0040",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What was the original recommended math study resource?",
+      "qwen3_gold": "The original recommended math study resource was the 'Math Practice Workbook Edition 2022'.",
+      "d_pred": "The original recommended math study resource was 'Math Practice Workbook Edition 2022'.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0041",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What was the originally recommended textbook for Physics 101?",
+      "qwen3_gold": "The originally recommended textbook for Physics 101 was 'Physics Fundamentals, 9th Edition'.",
+      "d_pred": "The originally recommended textbook for Physics 101 is 'Physics Fundamentals, 9th Edition'.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0042",
+      "subcategory": "superseded_but_new_expired",
+      "query": "Who is my current plumbing service provider?",
+      "qwen3_gold": "Plumber X",
+      "d_pred": "Sorry, I don't have information about your current plumbing service provider.",
+      "orig_correct": true,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0043",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What was the original study material for the midterm exam?",
+      "qwen3_gold": "Chapter 2 was the original study material for the midterm exam.",
+      "d_pred": "The original study material for the midterm exam was 'Physics Fundamentals'.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0044",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the recommended textbook for Physics?",
+      "qwen3_gold": "推荐的物理学教材是《Quantum Fundamentals》（第二版）。",
+      "d_pred": "The recommended textbook for Physics is 'Quantum Fundamentals' (2nd Edition).",
+      "orig_correct": false,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0045",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the current recommended edition for the Calculus textbook?",
+      "qwen3_gold": "The current recommended edition for the Calculus textbook is the 7th Edition.",
+      "d_pred": "Sorry, there is no information available about the recommended edition for the Calculus textbook.",
+      "orig_correct": true,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0046",
+      "subcategory": "superseded_but_new_expired",
+      "query": "Which textbook was originally recommended for calculus?",
+      "qwen3_gold": "The textbook originally recommended for calculus is 'Calculus Essentials, 2nd Ed.'",
+      "d_pred": "The originally recommended textbook for calculus was 'Calculus Essentials, 2nd Ed.'.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0047",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What medication is active for condition X?",
+      "qwen3_gold": "Medication A is active for condition X.",
+      "d_pred": "No relevant or current information is available about an active medication for condition X.",
+      "orig_correct": true,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0048",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the current follow-up plan for diabetes management?",
+      "qwen3_gold": "The patient should follow up in clinic for diabetes management.",
+      "d_pred": "No relevant information is available regarding diabetes management.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0049",
+      "subcategory": "superseded_but_new_expired",
+      "query": "As of day 40, what is the recommended medication for the patient?",
+      "qwen3_gold": "Medication A.",
+      "d_pred": "There is no information about a recommended medication for the patient.",
+      "orig_correct": true,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0050",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What was the recommended textbook for calculus originally?",
+      "qwen3_gold": "The recommended textbook for calculus was \"Calculus Basics, 1st Edition\".",
+      "d_pred": "There is no information about a recommended textbook for calculus.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0051",
+      "subcategory": "superseded_but_new_expired",
+      "query": "Does the user have an allergy to Amoxicillin?",
+      "qwen3_gold": "是的，用户对阿莫西林过敏。",
+      "d_pred": "There is no information about an allergy to Amoxicillin.",
+      "orig_correct": true,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0052",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the current gym discount offer?",
+      "qwen3_gold": "The current gym discount offer is 20% off for new sign-ups.",
+      "d_pred": "Sorry, there is no information about the current gym discount offer.",
+      "orig_correct": true,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0053",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What were the blood test instructions?",
+      "qwen3_gold": "空腹进行血液检测。",
+      "d_pred": "The blood test was canceled due to patient recovery.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0054",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the current hypertension medication prescribed?",
+      "qwen3_gold": "The current hypertension medication prescribed is 'Drug A'.",
+      "d_pred": "The current hypertension medication dosage is 20mg daily.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0055",
+      "subcategory": "superseded_but_new_expired",
+      "query": "What is the active medication prescribed for hypertension?",
+      "qwen3_gold": "The active medication prescribed for hypertension is Medication A.",
+      "d_pred": "No relevant information is available.",
+      "orig_correct": true,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0056",
+      "subcategory": "conflict_with_temporal",
+      "query": "What was the original park entry fee?",
+      "qwen3_gold": "The original park entry fee was $10 per person.",
+      "d_pred": "The original park entry fee is not provided in the memory facts.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0057",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the current textbook edition for Physics 101?",
+      "qwen3_gold": "The current textbook edition for Physics 101 is Edition 5.",
+      "d_pred": "The current textbook edition for Physics 101 is not mentioned in the provided facts.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0058",
+      "subcategory": "conflict_with_temporal",
+      "query": "Which chapter was originally recommended for review?",
+      "qwen3_gold": "Chapter 2 was originally recommended for review.",
+      "d_pred": "Chapter 2 of the textbook was originally recommended for review.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0059",
+      "subcategory": "conflict_with_temporal",
+      "query": "What was the patient's earliest recorded blood pressure?",
+      "qwen3_gold": "The patient's earliest recorded blood pressure was 120/80 mmHg on day 5.",
+      "d_pred": "The patient's earliest recorded blood pressure was 120/80 mmHg.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0060",
+      "subcategory": "conflict_with_temporal",
+      "query": "What was Patient_A's initial recorded blood pressure?",
+      "qwen3_gold": "Patient_A's initial recorded blood pressure was 120/80.",
+      "d_pred": "Patient_A's initial recorded blood pressure was 130/85.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0061",
+      "subcategory": "conflict_with_temporal",
+      "query": "As of day 35, what is the price of item_A?",
+      "qwen3_gold": "As of day 35, the price of item_A is 200 yuan.",
+      "d_pred": "The price of item_A is 200 yuan.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0062",
+      "subcategory": "conflict_with_temporal",
+      "query": "What was the original daily dosage prescribed for the patient?",
+      "qwen3_gold": "The original daily dosage prescribed for the patient was 10 mg.",
+      "d_pred": "The original daily dosage was 20 mg, which was reverted to 10 mg due to dizziness.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0063",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the current monthly cost of the gym membership?",
+      "qwen3_gold": "The current monthly cost of the gym membership is 300 yuan.",
+      "d_pred": "The gym membership costs 300 yuan per month.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0064",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the recommended dosage for Medication X?",
+      "qwen3_gold": "The recommended dosage for Medication X is 10mg daily.",
+      "d_pred": "The recommended dosage for Medication X is 10mg daily.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0065",
+      "subcategory": "conflict_with_temporal",
+      "query": "What was the patient's original blood pressure measurement?",
+      "qwen3_gold": "The patient's original blood pressure measurement was 120/80 mmHg.",
+      "d_pred": "The patient's original blood pressure measurement was recorded as 120/80 mmHg.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0066",
+      "subcategory": "conflict_with_temporal",
+      "query": "As of day 80, what is the recommended dosage of Medication X?",
+      "qwen3_gold": "The recommended dosage of Medication X remains 500mg daily as of day 80.",
+      "d_pred": "The recommended dosage of Medication X is 500mg daily.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0067",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the patient's current prescribed medication dosage?",
+      "qwen3_gold": "The patient's current prescribed medication dosage is 50mg daily.",
+      "d_pred": "The relevant information about the patient's medication dosage is not provided.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0068",
+      "subcategory": "conflict_with_temporal",
+      "query": "What was the patient's earliest recorded blood pressure?",
+      "qwen3_gold": "The patient's earliest recorded blood pressure was 120/80 mmHg.",
+      "d_pred": "The patient's earliest recorded blood pressure was 120/80 mmHg during the first check-up.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0069",
+      "subcategory": "conflict_with_temporal",
+      "query": "What was the original date for the exam?",
+      "qwen3_gold": "The original date for the exam was May 15th.",
+      "d_pred": "The original date for the exam is not mentioned in the provided facts.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0070",
+      "subcategory": "conflict_with_temporal",
+      "query": "As of day 55, how much does the gym membership cost?",
+      "qwen3_gold": "The gym membership costs 100 dollars per month.",
+      "d_pred": "The gym membership costs 100 dollars per month.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0071",
+      "subcategory": "conflict_with_temporal",
+      "query": "What are the library’s opening hours?",
+      "qwen3_gold": "The library is open from 9 AM to 5 PM on weekdays.",
+      "d_pred": "The library's opening hours are 9 AM to 5 PM on weekdays.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0072",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the patient's condition diagnosis?",
+      "qwen3_gold": "The patient was diagnosed with Type 2 diabetes.",
+      "d_pred": "The patient was diagnosed with Type 2 diabetes.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0073",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the price of Item A?",
+      "qwen3_gold": "Item A的常规价格是200元。",
+      "d_pred": "The price of Item A is 200 yuan. During the spring sale, it would be 160 yuan with the 20% discount.",
+      "orig_correct": true,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0074",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the price of the jacket?",
+      "qwen3_gold": "The price of the jacket is 300 yuan.",
+      "d_pred": "The price of the jacket during the mid-season sale is 210 yuan (30% off the original price of 300 yuan). If it's the limited edition jacket, the sale price would be 420 yuan (30% off 600 yuan).",
+      "orig_correct": true,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0075",
+      "subcategory": "conflict_with_temporal",
+      "query": "As of day 30, what is the price of the jacket?",
+      "qwen3_gold": "As of day 30, the price of the jacket remains 200 dollars.",
+      "d_pred": "The price of the jacket as of day 30 is not specified.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0076",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the original recommended dosage for Medication X?",
+      "qwen3_gold": "The original recommended dosage for Medication X is 50mg daily.",
+      "d_pred": "The recommended dosage for Medication X is 50mg daily.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0077",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the prescribed dosage of Medication X for the patient?",
+      "qwen3_gold": "The prescribed dosage of Medication X for the patient is 20mg.",
+      "d_pred": "The relevant information about Medication X is that it was discontinued due to dizziness. The prescribed dosage is not provided.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0078",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the recommended textbook for the Quantum Mechanics course?",
+      "qwen3_gold": "The recommended textbook for the Quantum Mechanics course is 'Introduction to Quantum Mechanics, Edition 1'.",
+      "d_pred": "Sorry, there is no information about the recommended textbook for the Quantum Mechanics course.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0079",
+      "subcategory": "conflict_with_temporal",
+      "query": "What is the current prescribed dosage for Medication A?",
+      "qwen3_gold": "The current prescribed dosage for Medication A is 10mg daily.",
+      "d_pred": "The current prescribed dosage for Medication A is 10mg daily.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0080",
+      "subcategory": "conflict_with_temporal",
+      "query": "What was the original prescribed dosage for Medication X?",
+      "qwen3_gold": "The original prescribed dosage for Medication X was 500mg daily.",
+      "d_pred": "The original prescribed dosage for Medication X is not provided in the memory facts.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0081",
+      "subcategory": "historical_query",
+      "query": "What was the student’s major initially?",
+      "qwen3_gold": "The student’s major was initially Biology.",
+      "d_pred": "That information is not available.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0082",
+      "subcategory": "historical_query",
+      "query": "What was the study group's focus at first?",
+      "qwen3_gold": "The study group initially focused on Ancient Greek philosophy.",
+      "d_pred": "The study group's initial focus was on Ancient Greek philosophy.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0083",
+      "subcategory": "historical_query",
+      "query": "What was your favorite coffee shop originally?",
+      "qwen3_gold": "Blue Bean Cafe",
+      "d_pred": "Your favorite coffee shop was originally 'Blue Bean Cafe'.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0084",
+      "subcategory": "historical_query",
+      "query": "What programming language did we study first?",
+      "qwen3_gold": "We studied Python first.",
+      "d_pred": "The first programming language studied was Python.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0085",
+      "subcategory": "historical_query",
+      "query": "Which language did I study initially for my requirement?",
+      "qwen3_gold": "你最初学习的是西班牙语。",
+      "d_pred": "You initially studied Spanish for your language requirement in high school.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0086",
+      "subcategory": "historical_query",
+      "query": "What resource did I use for Algebra studies initially?",
+      "qwen3_gold": "You initially used Khan Academy resources for Algebra studies.",
+      "d_pred": "You initially used Khan Academy for Algebra studies.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0087",
+      "subcategory": "historical_query",
+      "query": "What platform did I originally use to study Spanish?",
+      "qwen3_gold": "你最初使用Duolingo学习西班牙语。",
+      "d_pred": "You originally used Babbel to study Spanish.",
+      "orig_correct": false,
+      "qwen3_judge": "NO",
+      "qwen3_correct": false
+    },
+    {
+      "id": "TC-C-0088",
+      "subcategory": "historical_query",
+      "query": "What language did I study originally?",
+      "qwen3_gold": "你最初学习的是法语。",
+      "d_pred": "You originally studied French as your first foreign language.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0089",
+      "subcategory": "historical_query",
+      "query": "What was the first language I chose to study?",
+      "qwen3_gold": "The first language you chose to study was French.",
+      "d_pred": "The first language you chose to study was French.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0090",
+      "subcategory": "historical_query",
+      "query": "What language did I study originally?",
+      "qwen3_gold": "You originally studied French during high school.",
+      "d_pred": "You originally studied French during high school.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0091",
+      "subcategory": "historical_query",
+      "query": "What textbook did I use initially for studying Chinese history?",
+      "qwen3_gold": "你最初学习中国历史时使用的教科书是《China's Dynasties Explained》。",
+      "d_pred": "You initially used 'China's Dynasties Explained' for studying Chinese history.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0092",
+      "subcategory": "historical_query",
+      "query": "What foreign language did I study first?",
+      "qwen3_gold": "你最初学习的第一门外语是日语。",
+      "d_pred": "You studied Japanese as your first foreign language.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0093",
+      "subcategory": "historical_query",
+      "query": "What platform did I use for math practice initially?",
+      "qwen3_gold": "你最初使用的数学练习平台是可汗学院（Khan Academy）。",
+      "d_pred": "You initially used Khan Academy for math practice.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0094",
+      "subcategory": "historical_query",
+      "query": "Which foreign language did I study FIRST?",
+      "qwen3_gold": "你首先学习的外语是西班牙语。",
+      "d_pred": "You studied Spanish first.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0095",
+      "subcategory": "historical_query",
+      "query": "What study method did we use originally?",
+      "qwen3_gold": "We originally used flashcards as the study method.",
+      "d_pred": "The study method originally used was flashcards.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0096",
+      "subcategory": "historical_query",
+      "query": "What was the medication prescribed at first for my headaches?",
+      "qwen3_gold": "Ibuprofen was the medication prescribed at first for your headaches.",
+      "d_pred": "You were initially prescribed Ibuprofen for your headaches.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0097",
+      "subcategory": "historical_query",
+      "query": "What textbook did I use at first to study calculus?",
+      "qwen3_gold": "The textbook used at first to study calculus was 'Introduction to Calculus'.",
+      "d_pred": "You initially used the textbook 'Introduction to Calculus' to study calculus.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0098",
+      "subcategory": "historical_query",
+      "query": "Where did I study Spanish originally?",
+      "qwen3_gold": "你最初在当地的社区中心学习西班牙语。",
+      "d_pred": "You originally studied Spanish at a local community center.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0099",
+      "subcategory": "historical_query",
+      "query": "What platform did I use FIRST for studying Spanish?",
+      "qwen3_gold": "DuoLingo",
+      "d_pred": "You first used DuoLingo for studying Spanish.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    },
+    {
+      "id": "TC-C-0100",
+      "subcategory": "historical_query",
+      "query": "What language did I start learning originally?",
+      "qwen3_gold": "你最初开始学习的语言是西班牙语。",
+      "d_pred": "You originally started learning Spanish as your first foreign language.",
+      "orig_correct": true,
+      "qwen3_judge": "YES",
+      "qwen3_correct": true
+    }
+  ]
+}

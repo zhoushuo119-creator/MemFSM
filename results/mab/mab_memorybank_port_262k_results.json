@@ -1,0 +1,18 @@
+{
+  "scale": "262k",
+  "model": "gpt-4o-mini",
+  "results": {
+    "factconsolidation_mh_262k": {
+      "correct": 3,
+      "total": 100
+    },
+    "overall": {
+      "correct": 33,
+      "total": 200
+    },
+    "factconsolidation_sh_262k": {
+      "correct": 30,
+      "total": 100
+    }
+  }
+}

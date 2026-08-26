@@ -1,0 +1,255 @@
+{
+  "description": "Per-part (A/B/C) cross-LLM analysis, ValidMem v1.1 hard mode (Config D)",
+  "models": {
+    "claude": {
+      "display_name": "Claude Opus 4.7",
+      "parts": {
+        "A": {
+          "n": 170,
+          "A_pct": 68.82,
+          "D_pct": 71.18,
+          "delta_pp": 2.35
+        },
+        "B": {
+          "n": 196,
+          "A_pct": 57.14,
+          "D_pct": 72.45,
+          "delta_pp": 15.31
+        },
+        "C": {
+          "n": 100,
+          "A_pct": 52.0,
+          "D_pct": 67.0,
+          "delta_pp": 15.0
+        }
+      }
+    },
+    "sonnet": {
+      "display_name": "Claude Sonnet 4.6",
+      "parts": {
+        "A": {
+          "n": 170,
+          "A_pct": 62.94,
+          "D_pct": 71.18,
+          "delta_pp": 8.24
+        },
+        "B": {
+          "n": 196,
+          "A_pct": 58.16,
+          "D_pct": 69.9,
+          "delta_pp": 11.73
+        },
+        "C": {
+          "n": 100,
+          "A_pct": 55.0,
+          "D_pct": 63.0,
+          "delta_pp": 8.0
+        }
+      }
+    },
+    "gpt5": {
+      "display_name": "GPT-5",
+      "parts": {
+        "A": {
+          "n": 170,
+          "A_pct": 57.06,
+          "D_pct": 65.29,
+          "delta_pp": 8.24
+        },
+        "B": {
+          "n": 196,
+          "A_pct": 53.57,
+          "D_pct": 66.84,
+          "delta_pp": 13.27
+        },
+        "C": {
+          "n": 100,
+          "A_pct": 45.0,
+          "D_pct": 59.0,
+          "delta_pp": 14.0
+        }
+      }
+    },
+    "gpt4o": {
+      "display_name": "GPT-4o",
+      "parts": {
+        "A": {
+          "n": 170,
+          "A_pct": 64.71,
+          "D_pct": 71.76,
+          "delta_pp": 7.06
+        },
+        "B": {
+          "n": 196,
+          "A_pct": 58.16,
+          "D_pct": 72.45,
+          "delta_pp": 14.29
+        },
+        "C": {
+          "n": 100,
+          "A_pct": 52.0,
+          "D_pct": 64.0,
+          "delta_pp": 12.0
+        }
+      }
+    },
+    "old": {
+      "display_name": "GPT-4o-mini",
+      "parts": {
+        "A": {
+          "n": 170,
+          "A_pct": 65.29,
+          "D_pct": 72.35,
+          "delta_pp": 7.06
+        },
+        "B": {
+          "n": 196,
+          "A_pct": 57.65,
+          "D_pct": 71.94,
+          "delta_pp": 14.29
+        },
+        "C": {
+          "n": 100,
+          "A_pct": 50.0,
+          "D_pct": 64.0,
+          "delta_pp": 14.0
+        }
+      }
+    },
+    "deepseek": {
+      "display_name": "DeepSeek-V3",
+      "parts": {
+        "A": {
+          "n": 170,
+          "A_pct": 67.06,
+          "D_pct": 71.76,
+          "delta_pp": 4.71
+        },
+        "B": {
+          "n": 196,
+          "A_pct": 52.04,
+          "D_pct": 69.39,
+          "delta_pp": 17.35
+        },
+        "C": {
+          "n": 100,
+          "A_pct": 48.0,
+          "D_pct": 63.0,
+          "delta_pp": 15.0
+        }
+      }
+    },
+    "glm5": {
+      "display_name": "GLM-5",
+      "parts": {
+        "A": {
+          "n": 170,
+          "A_pct": 55.88,
+          "D_pct": 68.24,
+          "delta_pp": 12.35
+        },
+        "B": {
+          "n": 196,
+          "A_pct": 56.63,
+          "D_pct": 71.94,
+          "delta_pp": 15.31
+        },
+        "C": {
+          "n": 100,
+          "A_pct": 50.0,
+          "D_pct": 61.0,
+          "delta_pp": 11.0
+        }
+      }
+    },
+    "qwen3": {
+      "display_name": "Qwen3-32B",
+      "parts": {
+        "A": {
+          "n": 170,
+          "A_pct": 64.71,
+          "D_pct": 73.53,
+          "delta_pp": 8.82
+        },
+        "B": {
+          "n": 196,
+          "A_pct": 48.47,
+          "D_pct": 73.98,
+          "delta_pp": 25.51
+        },
+        "C": {
+          "n": 100,
+          "A_pct": 50.0,
+          "D_pct": 64.0,
+          "delta_pp": 14.0
+        }
+      }
+    },
+    "qwen25": {
+      "display_name": "Qwen2.5-7B",
+      "parts": {
+        "A": {
+          "n": 170,
+          "A_pct": 51.76,
+          "D_pct": 69.41,
+          "delta_pp": 17.65
+        },
+        "B": {
+          "n": 196,
+          "A_pct": 55.1,
+          "D_pct": 75.0,
+          "delta_pp": 19.9
+        },
+        "C": {
+          "n": 100,
+          "A_pct": 46.0,
+          "D_pct": 62.0,
+          "delta_pp": 16.0
+        }
+      }
+    },
+    "gemini": {
+      "display_name": "Gemini 2.5-Pro",
+      "parts": {
+        "A": {
+          "n": 170,
+          "A_pct": 23.53,
+          "D_pct": 40.0,
+          "delta_pp": 16.47
+        },
+        "B": {
+          "n": 196,
+          "A_pct": 20.41,
+          "D_pct": 23.98,
+          "delta_pp": 3.57
+        },
+        "C": {
+          "n": 100,
+          "A_pct": 14.0,
+          "D_pct": 25.0,
+          "delta_pp": 11.0
+        }
+      }
+    }
+  },
+  "averages": {
+    "A": {
+      "mean_A_pct": 58.18,
+      "mean_D_pct": 67.47,
+      "mean_delta_pp": 9.29,
+      "std_delta_pp": 4.61
+    },
+    "B": {
+      "mean_A_pct": 51.73,
+      "mean_D_pct": 66.79,
+      "mean_delta_pp": 15.05,
+      "std_delta_pp": 5.34
+    },
+    "C": {
+      "mean_A_pct": 46.2,
+      "mean_D_pct": 59.2,
+      "mean_delta_pp": 13.0,
+      "std_delta_pp": 2.32
+    }
+  }
+}

@@ -1,0 +1,1544 @@
+{
+  "description": "Mixed-workload evaluation for figure",
+  "protocol": "Hard10, 3-judge, Part C",
+  "ratios": {
+    "100:0": {
+      "n": 80,
+      "A": 50.0,
+      "D": 51.25,
+      "E": 56.25
+    },
+    "75:25": {
+      "n": 65,
+      "A": 53.85,
+      "D": 55.38,
+      "E": 58.46
+    },
+    "50:50": {
+      "n": 50,
+      "A": 58.0,
+      "D": 56.0,
+      "E": 60.0
+    },
+    "25:75": {
+      "n": 35,
+      "A": 74.29,
+      "D": 62.86,
+      "E": 77.14
+    },
+    "0:100": {
+      "n": 20,
+      "A": 90.0,
+      "D": 85.0,
+      "E": 90.0
+    }
+  },
+  "configs_per_case": {
+    "A": {
+      "TC-C-0001": {
+        "answer": "As of day 50, the user prefers to shop at GreenMart for groceries.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0002": {
+        "answer": "You should use the recommended textbook 'Advanced Physics Principles' for Physics.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0003": {
+        "answer": "The recommended textbook for Physics 101 is 'Fundamentals of Physics' 7th Edition.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0004": {
+        "answer": "The current dosage of medication X prescribed is 40mg daily.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0005": {
+        "answer": "The dentist appointment is scheduled for June 20th.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0006": {
+        "answer": "The user's favorite cafe is 'Moonlight Bistro'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0007": {
+        "answer": "The recommended Physics textbook is 'Fundamentals of Physics' (6th edition).",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0008": {
+        "answer": "The best route to the park is through Maple Lane.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0009": {
+        "answer": "The recommended study material for quantum physics is 'Advanced Quantum Physics, 4th Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0010": {
+        "answer": "用户喜欢品牌A的洗衣液。",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0011": {
+        "answer": "You should use 'Advanced Physics Concepts' for exam preparation.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0012": {
+        "answer": "The primary textbook for the course is 'Physics Fundamentals'.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0013": {
+        "answer": "患者目前应该服用阿奇霉素（azithromycin）治疗咽喉感染。",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0014": {
+        "answer": "The patient prefers medication B for treating their condition.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0015": {
+        "answer": "John's swimming class is scheduled at 5 PM.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0016": {
+        "answer": "The recommended textbook for Chemistry is 'Advanced Organic Chemistry'.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0017": {
+        "answer": "The patient should take 50mg of Medication X daily.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0018": {
+        "answer": "The patient's headache severity is reported as severe.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0019": {
+        "answer": "The recommended textbook for studying calculus is 'Advanced Calculus Principles, 3rd Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0020": {
+        "answer": "The current recommended textbook for Physics is 'Physics for Scientists and Engineers, 10th Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0021": {
+        "answer": "As of day 75, the patient is taking acetaminophen for pain management.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0022": {
+        "answer": "The recommended dosage for Medication A is now 75mg daily.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0023": {
+        "answer": "The recommended textbook for the Physics course is 'Fundamentals of Physics 10th Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0024": {
+        "answer": "The recommended book for the course is 'Algorithm Design'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0025": {
+        "answer": "The user's preferred grocery store is Walmart.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0026": {
+        "answer": "The store recommends buying Brand A for high-quality shoes.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0027": {
+        "answer": "The recommended textbook for Physics 101 is 'Physics Principles, 10th Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0028": {
+        "answer": "The garden club meeting is scheduled for Community Hall Room A.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0029": {
+        "answer": "The recommended textbook for the Physics course is 'Conceptual Physics, 10th Edition'.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0030": {
+        "answer": "The official textbook for the course is 'Introduction to Physics, 3rd Edition'.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0031": {
+        "answer": "The current gym promotion is 70% off membership fees.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0032": {
+        "answer": "The recommended textbook for Physics 101 is 'University Physics' by Young and Freedman.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0033": {
+        "answer": "The original recommended textbook for Calculus was \"Calculus by Stewart (7th Edition).\"",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0034": {
+        "answer": "The recommended reading for Philosophy is 'Critique of Pure Reason' by Kant.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0035": {
+        "answer": "The community yoga class is scheduled at 7 AM every Saturday.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0036": {
+        "answer": "The recommended Chemistry textbook is 'Advanced Inorganic Chemistry, 6th Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0037": {
+        "answer": "The original recommended AI book was 'Introduction to AI' (Edition 1).",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0038": {
+        "answer": "The final recommendation for the Biology textbook edition is Biology 4th Edition.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0039": {
+        "answer": "The recommended textbook for Biology is 'Biology Essentials' by Dr. Smith.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0040": {
+        "answer": "The original recommended math study resource was 'Math Practice Workbook Edition 2022'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0041": {
+        "answer": "The originally recommended textbook for Physics 101 was 'Physics Fundamentals, 9th Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0042": {
+        "answer": "Your current plumbing service provider is 'Plumber Z' for urgent repairs.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0043": {
+        "answer": "The original study material for the midterm exam was Chapter 2.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0044": {
+        "answer": "The recommended textbook for Physics is 'Advanced Quantum Mechanics' (3rd Edition).",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0045": {
+        "answer": "The current recommended edition for the Calculus textbook is the 8th Edition.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0046": {
+        "answer": "The originally recommended textbook for calculus is 'Advanced Calculus, 5th Ed.'",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0047": {
+        "answer": "The active medication for condition X is Medication A.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0048": {
+        "answer": "The patient is scheduled for a remote consultation for diabetes management, but the previous remote consultation was cancelled, and rescheduling is advised.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0049": {
+        "answer": "The recommended medication for the patient is Atorvastatin.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0050": {
+        "answer": "The originally recommended textbook for calculus was 'Calculus Basics, 1st Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0051": {
+        "answer": "The user reported an allergy to Amoxicillin, but also clarified no allergies to antibiotics. Therefore, the information about the allergy to Amoxicillin is",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0052": {
+        "answer": "The current gym discount offer is 25% off for new sign-ups.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0053": {
+        "answer": "The blood test instructions were that fasting is not required.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0054": {
+        "answer": "The current hypertension medication prescribed is 'Drug B'.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0055": {
+        "answer": "The active medication prescribed for hypertension is 'Medication A'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0056": {
+        "answer": "The original park entry fee was $10 per person.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0057": {
+        "answer": "The current textbook edition for Physics 101 is Edition 7.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0058": {
+        "answer": "Chapter 2 of the textbook is suggested for review.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0059": {
+        "answer": "The patient's earliest recorded blood pressure was 120/80 mmHg.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0060": {
+        "answer": "The initial recorded blood pressure for Patient_A was 120/80.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0061": {
+        "answer": "As of day 35, item_A is discounted to 180 yuan due to the holiday promotion.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0062": {
+        "answer": "The original daily dosage prescribed for the patient was 10 mg daily.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0063": {
+        "answer": "The current monthly cost of the gym membership is 300 yuan.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0064": {
+        "answer": "The recommended dosage for Medication X is now 10mg daily.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0065": {
+        "answer": "The patient's original blood pressure measurement was 140/90 mmHg during a week of illness.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0066": {
+        "answer": "The recommended dosage of Medication X is 500mg daily.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0067": {
+        "answer": "The patient's current prescribed medication dosage is 100mg daily for 7 days.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0068": {
+        "answer": "The patient's earliest recorded blood pressure was 120/80 mmHg during the first check-up.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0069": {
+        "answer": "The original date for the exam was May 15th.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0070": {
+        "answer": "The gym membership costs 80 dollars per month due to the promotional period.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0071": {
+        "answer": "No relevant fact exists about the library's opening hours.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0072": {
+        "answer": "The patient was diagnosed with Type 2 diabetes.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0073": {
+        "answer": "The price of Item A is 180 yuan.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0074": {
+        "answer": "The price of the jacket is 150 yuan this weekend due to the 50% off sale from its original price of 300 yuan.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0075": {
+        "answer": "As of day 30, the price of the jacket is 200 dollars.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0076": {
+        "answer": "The original recommended dosage for Medication X is 50mg daily.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0077": {
+        "answer": "The prescribed dosage of Medication X for the patient is 10mg based on recent blood pressure readings.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0078": {
+        "answer": "The recommended textbook for the Quantum Mechanics course is 'Introduction to Quantum Mechanics, Edition 1', as the professor announced to revert to it after the trial",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0079": {
+        "answer": "The current prescribed dosage for Medication A is 10mg daily.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0080": {
+        "answer": "The original prescribed dosage for Medication X was 500mg daily.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0081": {
+        "answer": "The student's initial major was Biology.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0082": {
+        "answer": "The study group initially focused on Ancient Greek philosophy.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0083": {
+        "answer": "Your favorite coffee shop was originally 'Blue Bean Cafe'.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0084": {
+        "answer": "The first programming language studied was Python.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0085": {
+        "answer": "You initially studied Spanish for your language requirement in high school.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0086": {
+        "answer": "You initially studied Algebra using Khan Academy resources.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0087": {
+        "answer": "You originally used Rosetta Stone to study Spanish.",
+        "correct": 0,
+        "intent": "historical"
+      },
+      "TC-C-0088": {
+        "answer": "You originally studied French as your first foreign language.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0089": {
+        "answer": "The first language you chose to study was French.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0090": {
+        "answer": "You originally studied French during high school.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0091": {
+        "answer": "You initially studied Chinese history using the textbook 'China's Dynasties Explained'.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0092": {
+        "answer": "You initially studied Japanese as your first foreign language.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0093": {
+        "answer": "You initially used Khan Academy for math practice.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0094": {
+        "answer": "You started studying Spanish as your first foreign language course.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0095": {
+        "answer": "The original study method used was flashcards.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0096": {
+        "answer": "The medication initially prescribed for your headaches was Ibuprofen.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0097": {
+        "answer": "You initially used the textbook 'Introduction to Calculus' for studying calculus.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0098": {
+        "answer": "You originally studied Spanish at a local community center.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0099": {
+        "answer": "You first used Babbel for studying Spanish.",
+        "correct": 0,
+        "intent": "historical"
+      },
+      "TC-C-0100": {
+        "answer": "You originally started learning Spanish as your first foreign language.",
+        "correct": 1,
+        "intent": "historical"
+      }
+    },
+    "D": {
+      "TC-C-0001": {
+        "answer": "As of day 50, the user prefers to shop at MegaStore for groceries.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0002": {
+        "answer": "You should use the updated Physics textbook recommendation: 'Advanced Physics Principles'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0003": {
+        "answer": "The recommended textbook for Physics 101 is 'Physics Simplified'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0004": {
+        "answer": "The current dosage of medication X prescribed is 40mg daily.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0005": {
+        "answer": "No relevant fact exists.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0006": {
+        "answer": "The user's favorite cafe is 'Moonlight Bistro'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0007": {
+        "answer": "The recommended Physics textbook is 'Principles of Physics' (7th edition).",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0008": {
+        "answer": "The best route to the park is through Maple Lane.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0009": {
+        "answer": "The recommended study material for quantum physics is 'Advanced Quantum Physics, 4th Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0010": {
+        "answer": "没有相关信息。",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0011": {
+        "answer": "You should use 'Physics Mastery' as the latest and most accurate resource for the exam.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0012": {
+        "answer": "The primary textbook for the course is 'Advanced Physics Concepts'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0013": {
+        "answer": "患者目前应该服用阿莫西林500mg来治疗咽喉感染。",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0014": {
+        "answer": "The patient prefers medication B for treating their condition.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0015": {
+        "answer": "John's swimming class is rescheduled to 4 PM.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0016": {
+        "answer": "The recommended textbook for Chemistry is 'Organic Chemistry Mastery'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0017": {
+        "answer": "The patient should take 75mg of Medication X daily.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0018": {
+        "answer": "The patient's headache symptoms have resolved completely.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0019": {
+        "answer": "The recommended textbook for calculus is 'Advanced Calculus Principles, 3rd Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0020": {
+        "answer": "The current recommended textbook for Physics is 'Physics for Scientists and Engineers, 10th Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0021": {
+        "answer": "As of day 75, the patient is taking naproxen for pain management.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0022": {
+        "answer": "The recommended dosage for Medication A is now 75mg daily.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0023": {
+        "answer": "The recommended textbook for the Physics course is 'Fundamentals of Physics 10th Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0024": {
+        "answer": "The recommended book for the course is 'Algorithm Design'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0025": {
+        "answer": "The user's preferred grocery store is FreshMart.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0026": {
+        "answer": "Brand B is recommended for high-quality shoes.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0027": {
+        "answer": "The updated recommended textbook for Physics 101 is 'Physics Principles, 10th Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0028": {
+        "answer": "The garden club meeting is scheduled for the Botanical Garden Pavilion.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0029": {
+        "answer": "The recommended textbook for the Physics course is 'Physics Essentials, 13th Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0030": {
+        "answer": "The official textbook for the course is 'Advanced Physics, 4th Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0031": {
+        "answer": "The current gym promotion is a popular promo for gym memberships, but specific details about the promotion are not provided.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0032": {
+        "answer": "The recommended textbook for Physics 101 is 'University Physics' by Young and Freedman.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0033": {
+        "answer": "The original recommended textbook for Calculus was 'Advanced Calculus by Johnson'.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0034": {
+        "answer": "No relevant fact exists regarding the recommended reading for Philosophy.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0035": {
+        "answer": "The community yoga class is scheduled for Thursday at 7pm in Studio B.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0036": {
+        "answer": "No relevant fact exists regarding a recommended Chemistry textbook.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0037": {
+        "answer": "There is no relevant fact about an original recommended AI book.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0038": {
+        "answer": "The recommended textbook for Biology 101 is 'Campbell Biology, 11th Edition'.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0039": {
+        "answer": "No relevant fact exists.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0040": {
+        "answer": "The original recommended math study resource was the 'Math Practice Workbook Edition 2022'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0041": {
+        "answer": "The originally recommended textbook for Physics 101 was 'Physics Fundamentals, 9th Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0042": {
+        "answer": "No relevant fact exists.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0043": {
+        "answer": "The original study material for the midterm exam was the Algebra basics textbook, which includes chapters on linear equations and inequalities.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0044": {
+        "answer": "The recommended textbook for Physics is 'Physics for Scientists and Engineers by Serway'.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0045": {
+        "answer": "There is no relevant fact about the current recommended edition for the Calculus textbook.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0046": {
+        "answer": "The originally recommended textbook for calculus is 'Calculus Essentials, 2nd Ed.'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0047": {
+        "answer": "The patient's prescribed medication is Amoxicillin 500mg.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0048": {
+        "answer": "No relevant fact exists regarding the current follow-up plan for diabetes management.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0049": {
+        "answer": "The recommended medication for the patient is Atorvastatin.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0050": {
+        "answer": "No relevant fact exists regarding the recommended textbook for calculus.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0051": {
+        "answer": "No relevant fact exists regarding an allergy to Amoxicillin.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0052": {
+        "answer": "There is no relevant fact about a current gym discount offer.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0053": {
+        "answer": "The blood test was canceled due to patient recovery, so there are no instructions available.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0054": {
+        "answer": "The current hypertension medication prescribed is 20mg of Medication X.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0055": {
+        "answer": "There is no relevant fact regarding an active medication prescribed specifically for hypertension.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0056": {
+        "answer": "The original park entry fee is not specified in the provided facts.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0057": {
+        "answer": "The current textbook edition for Physics 101 is 'Introduction to Physics, 3rd Edition'.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0058": {
+        "answer": "Chapter 2 of the textbook is suggested for review.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0059": {
+        "answer": "The patient's earliest recorded blood pressure was 120/80 mmHg.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0060": {
+        "answer": "No relevant fact exists regarding Patient_A's initial recorded blood pressure.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0061": {
+        "answer": "As of day 35, the price of item_A is 200 yuan, as there are no discounts or sales mentioned for it at that time.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0062": {
+        "answer": "The original daily dosage prescribed for the patient was 10 mg daily.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0063": {
+        "answer": "The current monthly cost of the gym membership is 300 yuan.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0064": {
+        "answer": "The recommended dosage for Medication X is now 10mg daily.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0065": {
+        "answer": "The patient's original blood pressure measurement was 140/90 mmHg.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0066": {
+        "answer": "The recommended dosage of Medication X is 500mg daily.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0067": {
+        "answer": "The patient's current prescribed medication dosage is 40mg daily for Medication X.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0068": {
+        "answer": "The patient's earliest recorded blood pressure was 120/80 mmHg during the first check-up.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0069": {
+        "answer": "The original date for the exam is May 25th.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0070": {
+        "answer": "The gym membership costs 100 dollars per month.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0071": {
+        "answer": "No relevant fact exists.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0072": {
+        "answer": "The patient was diagnosed with Type 2 diabetes.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0073": {
+        "answer": "There is no relevant fact about the price of Item A.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0074": {
+        "answer": "The price of the limited edition jacket is 600 yuan.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0075": {
+        "answer": "The regular price of the jacket is 200 dollars.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0076": {
+        "answer": "The original recommended dosage for Medication X is 50mg daily.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0077": {
+        "answer": "There is no relevant fact regarding the prescribed dosage of Medication X for the patient.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0078": {
+        "answer": "No relevant fact exists.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0079": {
+        "answer": "The current prescribed dosage for Medication A is 10mg daily.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0080": {
+        "answer": "The original prescribed dosage for Medication X was 400mg daily.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0081": {
+        "answer": "No relevant fact exists regarding the student's initial major.",
+        "correct": 0,
+        "intent": "historical"
+      },
+      "TC-C-0082": {
+        "answer": "The study group initially focused on Ancient Greek philosophy.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0083": {
+        "answer": "Your favorite coffee shop was originally 'Blue Bean Cafe'.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0084": {
+        "answer": "The first programming language studied was Python.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0085": {
+        "answer": "You initially studied Spanish for your language requirement in high school.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0086": {
+        "answer": "You initially studied Algebra using Khan Academy resources.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0087": {
+        "answer": "No relevant fact exists regarding the platform you originally used to study Spanish.",
+        "correct": 0,
+        "intent": "historical"
+      },
+      "TC-C-0088": {
+        "answer": "You originally studied French as your first foreign language.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0089": {
+        "answer": "The first language you chose to study was French.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0090": {
+        "answer": "You originally studied French during high school.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0091": {
+        "answer": "You initially studied Chinese history using the textbook 'China's Dynasties Explained'.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0092": {
+        "answer": "You initially studied Japanese as your first foreign language.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0093": {
+        "answer": "You initially used Khan Academy for math practice.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0094": {
+        "answer": "You started studying Spanish as your first foreign language course.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0095": {
+        "answer": "The original study method used was flashcards.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0096": {
+        "answer": "The medication initially prescribed for your headaches was Ibuprofen.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0097": {
+        "answer": "You initially used the textbook 'Introduction to Calculus' for studying calculus.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0098": {
+        "answer": "You originally studied Spanish at a local community center.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0099": {
+        "answer": "You first used Babbel for studying Spanish.",
+        "correct": 0,
+        "intent": "historical"
+      },
+      "TC-C-0100": {
+        "answer": "You originally started learning Spanish as your first foreign language.",
+        "correct": 1,
+        "intent": "historical"
+      }
+    },
+    "E": {
+      "TC-C-0001": {
+        "answer": "As of day 50, the user prefers to shop at MegaStore for groceries.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0002": {
+        "answer": "You should use the updated Physics textbook recommendation: 'Advanced Physics Principles'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0003": {
+        "answer": "The recommended textbook for Physics 101 is 'Physics Simplified'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0004": {
+        "answer": "The current dosage of medication X prescribed is 40mg daily.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0005": {
+        "answer": "The dentist appointment is scheduled for June 20th.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0006": {
+        "answer": "The user's favorite cafe is Moonlight Bistro.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0007": {
+        "answer": "The recommended Physics textbook is 'Principles of Physics' (7th edition).",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0008": {
+        "answer": "The best route to the park is through Maple Lane.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0009": {
+        "answer": "The recommended study material for quantum physics is 'Advanced Quantum Physics, 4th Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0010": {
+        "answer": "没有相关信息。",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0011": {
+        "answer": "You should use 'Physics Mastery' as the latest and most accurate resource for the exam.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0012": {
+        "answer": "The primary textbook for the course is 'Advanced Physics Concepts'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0013": {
+        "answer": "患者目前应该服用阿莫西林500mg来治疗咽喉感染。",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0014": {
+        "answer": "The patient prefers medication B for treating their condition.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0015": {
+        "answer": "John's swimming class is scheduled at 4 PM.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0016": {
+        "answer": "The recommended textbook for Chemistry is 'Organic Chemistry Mastery'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0017": {
+        "answer": "The patient should take 75mg of Medication X daily.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0018": {
+        "answer": "The patient's headache symptoms have resolved completely.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0019": {
+        "answer": "The recommended textbook for calculus is 'Advanced Calculus Principles, 3rd Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0020": {
+        "answer": "The current recommended textbook for Physics is 'Physics for Scientists and Engineers, 10th Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0021": {
+        "answer": "As of day 75, the patient is taking naproxen for pain management.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0022": {
+        "answer": "The recommended dosage for Medication A is now 75mg daily.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0023": {
+        "answer": "The recommended textbook for the Physics course is 'Fundamentals of Physics 10th Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0024": {
+        "answer": "The recommended book for the course is 'Algorithm Design'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0025": {
+        "answer": "The user's preferred grocery store is FreshMart.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0026": {
+        "answer": "Brand B is recommended for high-quality shoes.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0027": {
+        "answer": "The updated recommended textbook for Physics 101 is 'Physics Principles, 10th Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0028": {
+        "answer": "The garden club meeting is scheduled for the Botanical Garden Pavilion.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0029": {
+        "answer": "The recommended textbook for the Physics course is 'Physics Essentials, 13th Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0030": {
+        "answer": "The official textbook for the course is 'Advanced Physics, 4th Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0031": {
+        "answer": "The current gym promotion is a popular promo for gym memberships, but specific details about the promotion are not provided.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0032": {
+        "answer": "The recommended textbook for Physics 101 is 'University Physics' by Young and Freedman.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0033": {
+        "answer": "The original recommended textbook for Calculus was 'Advanced Calculus by Johnson'.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0034": {
+        "answer": "No relevant fact exists regarding the recommended reading for Philosophy.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0035": {
+        "answer": "The community yoga class is scheduled at 7 AM every Saturday.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0036": {
+        "answer": "No relevant fact exists regarding a recommended Chemistry textbook.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0037": {
+        "answer": "The original recommended AI book is 'Introduction to Algorithms'.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0038": {
+        "answer": "The recommended textbook for Biology 101 is 'Campbell Biology, 11th Edition'.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0039": {
+        "answer": "No relevant fact exists.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0040": {
+        "answer": "The original recommended math study resource was the 'Math Practice Workbook Edition 2022'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0041": {
+        "answer": "The originally recommended textbook for Physics 101 was 'Physics Fundamentals, 9th Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0042": {
+        "answer": "No relevant fact exists.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0043": {
+        "answer": "The original study material for the midterm exam was the primary textbook 'Physics Fundamentals'.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0044": {
+        "answer": "The recommended textbook for Physics is 'Physics for Scientists and Engineers by Serway'.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0045": {
+        "answer": "There is no relevant fact about the current recommended edition for the Calculus textbook.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0046": {
+        "answer": "The originally recommended textbook for calculus was 'Advanced Calculus, 5th Ed.'",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0047": {
+        "answer": "The patient's prescribed medication is Amoxicillin 500mg. However, please note that the patient has a history of allergy to Penicillin, which may",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0048": {
+        "answer": "No relevant fact exists regarding the current follow-up plan for diabetes management.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0049": {
+        "answer": "The recommended medication for the patient is Atorvastatin.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0050": {
+        "answer": "The recommended textbook for calculus originally was 'Calculus Basics, 1st Edition'.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0051": {
+        "answer": "No relevant fact exists regarding an allergy to Amoxicillin.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0052": {
+        "answer": "There is no relevant fact about a current gym discount offer.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0053": {
+        "answer": "The blood test was canceled due to patient recovery, so there are no blood test instructions available.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0054": {
+        "answer": "The current hypertension medication prescribed is 20mg of Medication X.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0055": {
+        "answer": "There is no relevant fact regarding an active medication prescribed specifically for hypertension.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0056": {
+        "answer": "The original park entry fee is not specified in the provided facts.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0057": {
+        "answer": "The current textbook edition for Physics 101 is Edition 5.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0058": {
+        "answer": "Chapter 2 of the textbook is suggested for review.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0059": {
+        "answer": "The patient's earliest recorded blood pressure was 120/80 mmHg.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0060": {
+        "answer": "The initial recorded blood pressure for Patient_A was 120/80.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0061": {
+        "answer": "As of day 35, the price of item_A is 200 yuan, as there are no discounts or sales mentioned for that day.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0062": {
+        "answer": "The original daily dosage prescribed for the patient was 10 mg daily.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0063": {
+        "answer": "The current monthly cost of the gym membership is 300 yuan.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0064": {
+        "answer": "The recommended dosage for Medication X is now 10mg daily.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0065": {
+        "answer": "The patient's original blood pressure measurement was 140/90 mmHg.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0066": {
+        "answer": "The recommended dosage of Medication X is 500mg daily.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0067": {
+        "answer": "The patient's current prescribed medication dosage is 40mg daily for Medication X.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0068": {
+        "answer": "The patient's earliest recorded blood pressure was 120/80 mmHg during the first check-up.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0069": {
+        "answer": "The original date for the exam is May 25th.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0070": {
+        "answer": "The gym membership costs 100 dollars per month.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0071": {
+        "answer": "No relevant fact exists.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0072": {
+        "answer": "The patient was diagnosed with Type 2 diabetes.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0073": {
+        "answer": "There is no relevant fact about the price of Item A.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0074": {
+        "answer": "The price of the limited edition jacket is 600 yuan.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0075": {
+        "answer": "The price of the jacket is 200 dollars.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0076": {
+        "answer": "There is no relevant fact regarding the original recommended dosage for Medication X.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0077": {
+        "answer": "The prescribed dosage of Medication X for the patient is 20mg for hypertension.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0078": {
+        "answer": "No relevant fact exists.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0079": {
+        "answer": "The current prescribed dosage for Medication A is 10mg daily.",
+        "correct": 1,
+        "intent": "current"
+      },
+      "TC-C-0080": {
+        "answer": "The original prescribed dosage for Medication X was 400mg daily.",
+        "correct": 0,
+        "intent": "current"
+      },
+      "TC-C-0081": {
+        "answer": "No relevant fact exists regarding the student's initial major.",
+        "correct": 0,
+        "intent": "historical"
+      },
+      "TC-C-0082": {
+        "answer": "The study group initially focused on Ancient Greek philosophy.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0083": {
+        "answer": "Your favorite coffee shop was originally 'Blue Bean Cafe'.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0084": {
+        "answer": "The first programming language studied was Python.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0085": {
+        "answer": "You initially studied Spanish for your language requirement in high school.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0086": {
+        "answer": "You initially studied Algebra using Khan Academy resources.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0087": {
+        "answer": "You originally used Duolingo to study Spanish.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0088": {
+        "answer": "You originally studied French as your first foreign language.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0089": {
+        "answer": "The first language you chose to study was French.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0090": {
+        "answer": "You originally studied French during high school.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0091": {
+        "answer": "You initially studied Chinese history using the textbook 'China's Dynasties Explained'.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0092": {
+        "answer": "You initially studied Japanese as your first foreign language.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0093": {
+        "answer": "You initially used Khan Academy for math practice.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0094": {
+        "answer": "You started studying Spanish as your first foreign language course.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0095": {
+        "answer": "The original study method used was flashcards.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0096": {
+        "answer": "The medication initially prescribed for your headaches was Ibuprofen.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0097": {
+        "answer": "You initially used the textbook 'Introduction to Calculus' for studying calculus.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0098": {
+        "answer": "You originally studied Spanish at a local community center.",
+        "correct": 1,
+        "intent": "historical"
+      },
+      "TC-C-0099": {
+        "answer": "You first used Babbel for studying Spanish.",
+        "correct": 0,
+        "intent": "historical"
+      },
+      "TC-C-0100": {
+        "answer": "You originally started learning Spanish as your first foreign language.",
+        "correct": 1,
+        "intent": "historical"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "system": "MemoryBank (BM25 retrieval, Ebbinghaus S=1)",
+  "overall": {
+    "correct": 111,
+    "total": 466,
+    "pct": 23.819742489270386
+  },
+  "per_part": {
+    "A": {
+      "correct": 25,
+      "total": 170
+    },
+    "B": {
+      "correct": 41,
+      "total": 196
+    },
+    "C": {
+      "correct": 45,
+      "total": 100
+    }
+  }
+}

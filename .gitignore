@@ -1,0 +1,30 @@
+# Credentials — never commit
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Runtime caches and scratch output
+cache/*
+!cache/.gitkeep
+*.log
+chroma_*/
+data/chroma_validmem/
+
+# Third-party datasets the user downloads (see README)
+data/LongMemEval/
+data/longmemeval/
+data/locomo10.json
+data/memory-agent-bench-main/
+data/mab_cr_conflict_resolution.json
+data/freshqa.csv
+
+# OS cruft
+.DS_Store
+Thumbs.db

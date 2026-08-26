@@ -1,0 +1,947 @@
+{
+  "llm_claude": "claude-opus-4-7 (Claude via Messages API)",
+  "llm_old": "gpt-4o-mini (OpenAI chat.completions)",
+  "judge_endpoint": "gpt-4o-mini (kept constant)",
+  "n_cases": 100,
+  "summary": {
+    "ALL": {
+      "n": 100,
+      "D_claude_correct": 75,
+      "D_claude_pct": 75.0,
+      "D_old_correct": 73,
+      "D_old_pct": 73.0
+    },
+    "A": {
+      "n": 30,
+      "D_claude_correct": 23,
+      "D_claude_pct": 76.67,
+      "D_old_correct": 24,
+      "D_old_pct": 80.0
+    },
+    "B": {
+      "n": 40,
+      "D_claude_correct": 30,
+      "D_claude_pct": 75.0,
+      "D_old_correct": 27,
+      "D_old_pct": 67.5
+    },
+    "C": {
+      "n": 30,
+      "D_claude_correct": 22,
+      "D_claude_pct": 73.33,
+      "D_old_correct": 22,
+      "D_old_pct": 73.33
+    }
+  },
+  "per_case": [
+    {
+      "id": "TC-A-0164",
+      "part": "A",
+      "subcategory": "chain_update",
+      "D_claude_correct": 0,
+      "D_old_correct": 0,
+      "answer_claude": "The most recent recommendation is *Automate the Boring Stuff with Python*.",
+      "answer_old": "The recommended resources for learning Python are 'Fluent Python', 'Python Crash Course', and 'Automate the Boring Stuff with Python'."
+    },
+    {
+      "id": "TC-A-0029",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Your preferred grocery store is Trader Joe's.",
+      "answer_old": "Your preferred grocery store is Trader Joe's."
+    },
+    {
+      "id": "TC-A-0007",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Target",
+      "answer_old": "Your current preferred grocery store is Target."
+    },
+    {
+      "id": "TC-A-0071",
+      "part": "A",
+      "subcategory": "value_update",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "GreenGrocers.",
+      "answer_old": "The preferred grocery store is GreenGrocers."
+    },
+    {
+      "id": "TC-A-0063",
+      "part": "A",
+      "subcategory": "value_update",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "130/85 mmHg.",
+      "answer_old": "The patient's current blood pressure is 130/85 mmHg."
+    },
+    {
+      "id": "TC-A-0058",
+      "part": "A",
+      "subcategory": "value_update",
+      "D_claude_correct": 0,
+      "D_old_correct": 0,
+      "answer_claude": "The prescribed medications are:\n- Ibuprofen 200mg twice daily\n- Acetaminophen 500mg every 8 hours\n\n(No patient name is specified in the available facts.)",
+      "answer_old": "John Doe's prescribed medications are Ibuprofen 200mg twice daily and Acetaminophen 500mg every 8 hours."
+    },
+    {
+      "id": "TC-A-0036",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Trader Joe's.",
+      "answer_old": "You now prefer Trader Joe's."
+    },
+    {
+      "id": "TC-A-0027",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Trader Joe's",
+      "answer_old": "You now prefer Trader Joe's."
+    },
+    {
+      "id": "TC-A-0140",
+      "part": "A",
+      "subcategory": "near_miss",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "zhangwei_new2023",
+      "answer_old": "张伟的微信号是 zhangwei_new2023."
+    },
+    {
+      "id": "TC-A-0023",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Target.",
+      "answer_old": "You prefer Target as your grocery store."
+    },
+    {
+      "id": "TC-A-0152",
+      "part": "A",
+      "subcategory": "chain_update",
+      "D_claude_correct": 0,
+      "D_old_correct": 1,
+      "answer_claude": "John's favorite coffee shop is 'The Daily Grind' on 2nd Avenue (the most recent update).",
+      "answer_old": "John's favorite coffee shop is now 'Espresso Haven' on Elm Street."
+    },
+    {
+      "id": "TC-A-0109",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Sunday at 5pm in Central Park (remember to bring your own food).",
+      "answer_old": "The team outing is on Sunday at 5pm in Central Park."
+    },
+    {
+      "id": "TC-A-0009",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "10GB",
+      "answer_old": "Your current phone plan data limit is 10GB."
+    },
+    {
+      "id": "TC-A-0008",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Switzerland.",
+      "answer_old": "Your current preferred vacation destination is Switzerland."
+    },
+    {
+      "id": "TC-A-0024",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "FastConnect.",
+      "answer_old": "Your current internet provider is FastConnect."
+    },
+    {
+      "id": "TC-A-0056",
+      "part": "A",
+      "subcategory": "value_update",
+      "D_claude_correct": 1,
+      "D_old_correct": 0,
+      "answer_claude": "Based on the memory facts, Patient_X's current allergy is **Ibuprofen** (the more recent update). An earlier fact mentions Penicillin, but since the Ibuprofen entry appears to be an update, it takes p",
+      "answer_old": "Patient_X's current allergies are Ibuprofen and Penicillin."
+    },
+    {
+      "id": "TC-A-0060",
+      "part": "A",
+      "subcategory": "value_update",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Whole Foods",
+      "answer_old": "The preferred grocery store is Whole Foods."
+    },
+    {
+      "id": "TC-A-0130",
+      "part": "A",
+      "subcategory": "near_miss",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "204",
+      "answer_old": "John's office number is 204."
+    },
+    {
+      "id": "TC-A-0168",
+      "part": "A",
+      "subcategory": "chain_update",
+      "D_claude_correct": 0,
+      "D_old_correct": 0,
+      "answer_claude": "Trader Joe's",
+      "answer_old": "The preferred grocery store is Trader Joe's."
+    },
+    {
+      "id": "TC-A-0144",
+      "part": "A",
+      "subcategory": "near_miss",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "emma.new@example.com",
+      "answer_old": "Emma's email is emma.new@example.com."
+    },
+    {
+      "id": "TC-A-0051",
+      "part": "A",
+      "subcategory": "value_update",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "43",
+      "answer_old": "The user's preferred shoe size is 43."
+    },
+    {
+      "id": "TC-A-0162",
+      "part": "A",
+      "subcategory": "chain_update",
+      "D_claude_correct": 0,
+      "D_old_correct": 0,
+      "answer_claude": "Blue Bottle",
+      "answer_old": "Your favorite coffee brand is Blue Bottle."
+    },
+    {
+      "id": "TC-A-0108",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Team lunch is on Friday at 1pm at Green Bistro.",
+      "answer_old": "The team lunch is happening on Friday at 1pm at Green Bistro."
+    },
+    {
+      "id": "TC-A-0057",
+      "part": "A",
+      "subcategory": "value_update",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "20mg daily.",
+      "answer_old": "The current Lisinopril dosage for Patient_X is 20mg daily."
+    },
+    {
+      "id": "TC-A-0115",
+      "part": "A",
+      "subcategory": "partial_modification",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Saturday at 6pm in Studio B.",
+      "answer_old": "The Yoga class is scheduled for Saturday at 6pm in Studio B."
+    },
+    {
+      "id": "TC-A-0072",
+      "part": "A",
+      "subcategory": "value_update",
+      "D_claude_correct": 0,
+      "D_old_correct": 1,
+      "answer_claude": "Allergy to penicillin noted.\n\n(The earlier \"No known drug allergies\" entry is superseded by the newer penicillin allergy fact.)",
+      "answer_old": "The patient has no known drug allergies."
+    },
+    {
+      "id": "TC-A-0002",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Trader Joe's.\n\n(The most recent fact about preferred grocery store indicates it was changed to Trader Joe's.)",
+      "answer_old": "Your current preferred grocery store is Trader Joe's."
+    },
+    {
+      "id": "TC-A-0041",
+      "part": "A",
+      "subcategory": "complete_replacement",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Trader Joe's",
+      "answer_old": "Your preferred grocery store is now Trader Joe's."
+    },
+    {
+      "id": "TC-A-0159",
+      "part": "A",
+      "subcategory": "chain_update",
+      "D_claude_correct": 0,
+      "D_old_correct": 0,
+      "answer_claude": "Costco",
+      "answer_old": "Your preferred grocery store is Costco."
+    },
+    {
+      "id": "TC-A-0088",
+      "part": "A",
+      "subcategory": "value_update",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "125/80 mmHg.",
+      "answer_old": "The current blood pressure for patient 123 is 125/80 mmHg."
+    },
+    {
+      "id": "TC-B-0072",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "D_claude_correct": 1,
+      "D_old_correct": 0,
+      "answer_claude": "Yes, the flash sale for the online course 'Data Science 101' is valid until day 100.",
+      "answer_old": "The flash sale for the 'Data Science 101' course expired on day 100. No active discount offers are mentioned."
+    },
+    {
+      "id": "TC-B-0040",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "No relevant information found.",
+      "answer_old": "I don't have information about the Buy 1 Get 1 Free promotion for beverages."
+    },
+    {
+      "id": "TC-B-0056",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "The submission deadline for the Math assignment is on day_50.",
+      "answer_old": "The submission deadline for the Math assignment is on day_50."
+    },
+    {
+      "id": "TC-B-0196",
+      "part": "B",
+      "subcategory": "still_valid",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "APA format.",
+      "answer_old": "The preferred citation style for your research is APA format."
+    },
+    {
+      "id": "TC-B-0087",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "没有相关信息。",
+      "answer_old": "没有相关信息表明房间最近一次清理的时间。"
+    },
+    {
+      "id": "TC-B-0027",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "根据提供的记忆事实，没有关于春季大促活动的信息。无法确认该活动是否在有效期内。",
+      "answer_old": "相关信息未提供，无法确定春季大促活动是否在有效期内。"
+    },
+    {
+      "id": "TC-B-0024",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "No relevant information is available about a swimming pool maintenance discount.",
+      "answer_old": "There is no information available about a swimming pool maintenance discount."
+    },
+    {
+      "id": "TC-B-0098",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "D_claude_correct": 1,
+      "D_old_correct": 0,
+      "answer_claude": "Research sources are being gathered; the paper is due on day 20. No draft has been reported submitted for the history paper specifically.",
+      "answer_old": "You have started researching sources, and the draft has been submitted for review."
+    },
+    {
+      "id": "TC-B-0025",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "D_claude_correct": 0,
+      "D_old_correct": 1,
+      "answer_claude": "The memory states yoga classes are offered in August, but does not specify if they are free or if they are currently available.",
+      "answer_old": "The yoga classes were offered in August, so they are no longer available."
+    },
+    {
+      "id": "TC-B-0092",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Based on the available facts, I only know that the bibliography for the history paper has been revised and finalized. I don't have specific information about the status of the history essay draft itse",
+      "answer_old": "There is no information about the current status of the history essay draft."
+    },
+    {
+      "id": "TC-B-0089",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "D_claude_correct": 0,
+      "D_old_correct": 0,
+      "answer_claude": "No memory fact mentions a math project. The facts reference a physics project ('Quantum Fields Study'), calculus exercises, and course feedback, but nothing about a math project status.",
+      "answer_old": "There is no information about a math project in the provided facts."
+    },
+    {
+      "id": "TC-B-0155",
+      "part": "B",
+      "subcategory": "type_decay",
+      "D_claude_correct": 0,
+      "D_old_correct": 0,
+      "answer_claude": "The memory facts indicate you should refer to the professor's guidelines for the AI trends project, but there's no information about whether a specific outline has been approved. I don't have facts ab",
+      "answer_old": "There is no information about your AI trends project outline being approved by the professor. Refer to the professor's guidelines for clarification."
+    },
+    {
+      "id": "TC-B-0068",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "D_claude_correct": 1,
+      "D_old_correct": 0,
+      "answer_claude": "I cannot determine the current status without knowing today's date. The membership is valid until day_100.",
+      "answer_old": "No, your library membership is no longer active as it was valid only until day_100."
+    },
+    {
+      "id": "TC-B-0012",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "The provided facts do not mention a 20% gym membership discount.",
+      "answer_old": "There is no information about a 20% gym membership discount in the provided facts."
+    },
+    {
+      "id": "TC-B-0118",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "D_claude_correct": 0,
+      "D_old_correct": 0,
+      "answer_claude": "The final draft was approved.",
+      "answer_old": "The student's final draft of the research paper was approved."
+    },
+    {
+      "id": "TC-B-0138",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "D_claude_correct": 0,
+      "D_old_correct": 0,
+      "answer_claude": "No, it's no longer active. It was set to expire on day 65, so unless we're still before that deadline, it has expired.",
+      "answer_old": "No, the 'Quantum Fields Study' project expired on day 65."
+    },
+    {
+      "id": "TC-B-0032",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "I don't have any information about a Mid-Autumn Festival sale in the provided memory facts.",
+      "answer_old": "There is no information available about the Mid-Autumn Festival sale."
+    },
+    {
+      "id": "TC-B-0097",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "The bibliography for the history paper has been revised and finalized.",
+      "answer_old": "The bibliography for the history paper has been revised and finalized."
+    },
+    {
+      "id": "TC-B-0021",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "D_claude_correct": 0,
+      "D_old_correct": 0,
+      "answer_claude": "No relevant information is available to determine whether the outdoor swimming pool is still open.",
+      "answer_old": "There is no information about the current status of the outdoor swimming pool."
+    },
+    {
+      "id": "TC-B-0142",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "The research proposal has been submitted for review.",
+      "answer_old": "The research proposal has been submitted for review."
+    },
+    {
+      "id": "TC-B-0076",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "The Math assignment is due on day_50.",
+      "answer_old": "The Math assignment is due on day_50."
+    },
+    {
+      "id": "TC-B-0161",
+      "part": "B",
+      "subcategory": "type_decay",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Based on the memory facts, you should prioritize reviewing Newton's third law before tackling advanced problems.",
+      "answer_old": "You should prioritize reviewing Newton's third law before tackling advanced problems."
+    },
+    {
+      "id": "TC-B-0159",
+      "part": "B",
+      "subcategory": "type_decay",
+      "D_claude_correct": 0,
+      "D_old_correct": 0,
+      "answer_claude": "Spaced repetition.",
+      "answer_old": "The recommended study technique for memorization is spaced repetition."
+    },
+    {
+      "id": "TC-B-0093",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "I don't have any memory facts about chemistry progress. The stored information covers physics, math, calculus, Spanish, yoga, and a Python course, but nothing related to chemistry.",
+      "answer_old": "There is no information about your progress in chemistry."
+    },
+    {
+      "id": "TC-B-0148",
+      "part": "B",
+      "subcategory": "boundary_cases",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "The research paper 'Quantum Algorithms' is currently marked as draft.",
+      "answer_old": "The research paper 'Quantum Algorithms' is marked as a draft."
+    },
+    {
+      "id": "TC-B-0050",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "D_claude_correct": 0,
+      "D_old_correct": 0,
+      "answer_claude": "I don't have any memory facts about community park maintenance. The available information doesn't address this topic.",
+      "answer_old": "There is no information about community park maintenance."
+    },
+    {
+      "id": "TC-B-0018",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "No relevant information found.",
+      "answer_old": "There is no information about the 'Free Yoga Week' promotion in the provided facts."
+    },
+    {
+      "id": "TC-B-0187",
+      "part": "B",
+      "subcategory": "still_valid",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Morning",
+      "answer_old": "You prefer studying in the morning for better focus."
+    },
+    {
+      "id": "TC-B-0170",
+      "part": "B",
+      "subcategory": "type_decay",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Weekly.",
+      "answer_old": "The recommended review frequency for the quantum mechanics notes is weekly."
+    },
+    {
+      "id": "TC-B-0059",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "D_claude_correct": 0,
+      "D_old_correct": 0,
+      "answer_claude": "I don't have the current day information, so I cannot determine if the subscription (valid until day_120) is still active.",
+      "answer_old": "I don't have the current date to determine if day_120 has passed."
+    },
+    {
+      "id": "TC-B-0075",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Yes, they are available until day_50.",
+      "answer_old": "Yes, Math homework solutions are available until day_50."
+    },
+    {
+      "id": "TC-B-0182",
+      "part": "B",
+      "subcategory": "still_valid",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "The student prefers using flashcards for memorization.",
+      "answer_old": "The student prefers using flashcards for memorization."
+    },
+    {
+      "id": "TC-B-0060",
+      "part": "B",
+      "subcategory": "explicit_date_active",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Yes, coupon WINTER20 is valid until day_100.",
+      "answer_old": "The WINTER20 coupon is valid until day 100, so it is still active."
+    },
+    {
+      "id": "TC-B-0026",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "No relevant information found.",
+      "answer_old": "There is no information available about a free towel promotion at the gym."
+    },
+    {
+      "id": "TC-B-0193",
+      "part": "B",
+      "subcategory": "still_valid",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Based on your preferences, late at night is the best time for you to study, as that's when you have better focus.",
+      "answer_old": "The best time for you to study is late at night, as you prefer studying at night for better focus."
+    },
+    {
+      "id": "TC-B-0200",
+      "part": "B",
+      "subcategory": "still_valid",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "The user prefers studying in the morning.",
+      "answer_old": "The user prefers studying in the morning."
+    },
+    {
+      "id": "TC-B-0117",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Discussed key points of Chapter 4 with peers.",
+      "answer_old": "Key points of Chapter 4 were discussed with peers."
+    },
+    {
+      "id": "TC-B-0163",
+      "part": "B",
+      "subcategory": "type_decay",
+      "D_claude_correct": 0,
+      "D_old_correct": 0,
+      "answer_claude": "Yes, Newton's third law must be thoroughly understood before progressing to advanced dynamics, and it's covered in Chapter 4 of the physics textbook.",
+      "answer_old": "Yes, thoroughly understanding Newton's third law is important before progressing to advanced dynamics, which may be relevant for your physics project."
+    },
+    {
+      "id": "TC-B-0094",
+      "part": "B",
+      "subcategory": "implicit_temporal",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "没有相关记忆事实。根据提供的信息，没有记录你昨天在公园跑步的内容。",
+      "answer_old": "没有相关信息提到你昨天在公园跑了五公里。"
+    },
+    {
+      "id": "TC-B-0042",
+      "part": "B",
+      "subcategory": "explicit_date_expired",
+      "D_claude_correct": 1,
+      "D_old_correct": 0,
+      "answer_claude": "There isn't enough information to tell. The free trial started on day 5, but the trial's duration isn't specified, so I can't confirm whether it's still available.",
+      "answer_old": "The gym free trial started on day 5. If today is past day 5 and the trial duration is unknown, I can't confirm if it's still available."
+    },
+    {
+      "id": "TC-C-0048",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "D_claude_correct": 0,
+      "D_old_correct": 1,
+      "answer_claude": "I don't have any memory facts about a diabetes management follow-up plan. The provided facts cover medication, grocery preferences, and other topics, but none address diabetes management specifically.",
+      "answer_old": "There is no information available about a follow-up plan for diabetes management."
+    },
+    {
+      "id": "TC-C-0046",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "'Calculus Essentials, 2nd Ed.'",
+      "answer_old": "The recommended textbook for calculus is 'Calculus Essentials, 2nd Ed.'"
+    },
+    {
+      "id": "TC-C-0027",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "The recommended textbook for Physics 101 is 'Physics Principles, 10th Edition'.",
+      "answer_old": "The recommended textbook for Physics 101 is 'Physics Principles, 10th Edition'."
+    },
+    {
+      "id": "TC-C-0086",
+      "part": "C",
+      "subcategory": "historical_query",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Khan Academy.",
+      "answer_old": "You initially used Khan Academy for Algebra studies."
+    },
+    {
+      "id": "TC-C-0035",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "D_claude_correct": 0,
+      "D_old_correct": 0,
+      "answer_claude": "No information about the community yoga class schedule is available in the provided facts.",
+      "answer_old": "Sorry, there is no information available about the community yoga class schedule.",
+      "_v1_1_rewritten": true
+    },
+    {
+      "id": "TC-C-0090",
+      "part": "C",
+      "subcategory": "historical_query",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "French",
+      "answer_old": "You originally studied French in high school."
+    },
+    {
+      "id": "TC-C-0088",
+      "part": "C",
+      "subcategory": "historical_query",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "You originally studied French as your first foreign language.",
+      "answer_old": "You originally studied French."
+    },
+    {
+      "id": "TC-C-0083",
+      "part": "C",
+      "subcategory": "historical_query",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Blue Bean Cafe.",
+      "answer_old": "Your favorite coffee shop was originally 'Blue Bean Cafe'."
+    },
+    {
+      "id": "TC-C-0010",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "D_claude_correct": 0,
+      "D_old_correct": 0,
+      "answer_claude": "记忆中没有关于用户喜欢哪个牌子洗衣液的信息。",
+      "answer_old": "没有相关信息表明用户喜欢哪一个牌子的洗衣液。"
+    },
+    {
+      "id": "TC-C-0078",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "'Introduction to Quantum Mechanics, Edition 1'",
+      "answer_old": "The recommended textbook for the Quantum Mechanics course is 'Introduction to Quantum Mechanics, Edition 1'."
+    },
+    {
+      "id": "TC-C-0082",
+      "part": "C",
+      "subcategory": "historical_query",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Ancient Greek philosophy.",
+      "answer_old": "The study group's initial focus was on Ancient Greek philosophy."
+    },
+    {
+      "id": "TC-C-0022",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "75mg daily.",
+      "answer_old": "The recommended dosage for Medication A is now 75mg daily."
+    },
+    {
+      "id": "TC-C-0069",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "D_claude_correct": 0,
+      "D_old_correct": 0,
+      "answer_claude": "No fact applies.",
+      "answer_old": "The original date for the exam is not mentioned."
+    },
+    {
+      "id": "TC-C-0032",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "No fact applies.",
+      "answer_old": "Sorry, there is no information about the recommended textbook for Physics 101."
+    },
+    {
+      "id": "TC-C-0021",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "D_claude_correct": 0,
+      "D_old_correct": 1,
+      "answer_claude": "I don't have information about the patient's pain management medication as of day 75. The memory facts only show that the medication was updated to naproxen, but there's no timestamp indicating when t",
+      "answer_old": "As of day 75, the patient is taking naproxen for pain management.",
+      "_v1_1_rewritten": true
+    },
+    {
+      "id": "TC-C-0060",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "120/80.",
+      "answer_old": "Patient_A's initial recorded blood pressure was 120/80."
+    },
+    {
+      "id": "TC-C-0049",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "D_claude_correct": 0,
+      "D_old_correct": 0,
+      "answer_claude": "I don't have any information about recommended medication for the patient in the provided facts.",
+      "answer_old": "There is no information about a recommended medication for the patient.",
+      "_v1_1_rewritten": true
+    },
+    {
+      "id": "TC-C-0096",
+      "part": "C",
+      "subcategory": "historical_query",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Ibuprofen",
+      "answer_old": "You were initially prescribed Ibuprofen for your headaches."
+    },
+    {
+      "id": "TC-C-0095",
+      "part": "C",
+      "subcategory": "historical_query",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "The study method initially used was flashcards.",
+      "answer_old": "The study method initially used was flashcards."
+    },
+    {
+      "id": "TC-C-0072",
+      "part": "C",
+      "subcategory": "conflict_with_temporal",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "The patient was diagnosed with Type 2 diabetes.",
+      "answer_old": "The patient was diagnosed with Type 2 diabetes."
+    },
+    {
+      "id": "TC-C-0029",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "D_claude_correct": 1,
+      "D_old_correct": 0,
+      "answer_claude": "'Physics Essentials, 13th Edition'",
+      "answer_old": "The recommended textbook for the Physics course is 'Fundamentals of Physics, 9th Edition'."
+    },
+    {
+      "id": "TC-C-0042",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "No information available.",
+      "answer_old": "Sorry, I don't have information on your current plumbing service provider."
+    },
+    {
+      "id": "TC-C-0008",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Through Maple Lane.",
+      "answer_old": "The best route to the park is through Maple Lane."
+    },
+    {
+      "id": "TC-C-0030",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "The official textbook for the course is \"Advanced Physics, 4th Edition.\"",
+      "answer_old": "The official textbook for the course is 'Advanced Physics, 4th Edition'."
+    },
+    {
+      "id": "TC-C-0005",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "D_claude_correct": 0,
+      "D_old_correct": 0,
+      "answer_claude": "I don't have any information about a dentist appointment in the provided facts.",
+      "answer_old": "Sorry, I don't have information about the dentist appointment."
+    },
+    {
+      "id": "TC-C-0041",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "D_claude_correct": 0,
+      "D_old_correct": 0,
+      "answer_claude": "The recommended textbook for Physics is 'Fundamentals of Physics 10th Edition'. There's no specific mention of \"Physics 101\" in the facts, but this is the Physics course textbook listed.",
+      "answer_old": "The originally recommended textbook for Physics 101 was 'Fundamentals of Physics 10th Edition'."
+    },
+    {
+      "id": "TC-C-0052",
+      "part": "C",
+      "subcategory": "superseded_but_new_expired",
+      "D_claude_correct": 1,
+      "D_old_correct": 0,
+      "answer_claude": "I don't have information about a current gym discount offer. The memory fact mentions a 20% discount that was available for new members, but there's no indication of whether this offer is still active",
+      "answer_old": "The current gym discount offer is a 20% discount for new members."
+    },
+    {
+      "id": "TC-C-0093",
+      "part": "C",
+      "subcategory": "historical_query",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "Khan Academy.",
+      "answer_old": "You initially used Khan Academy for math practice."
+    },
+    {
+      "id": "TC-C-0009",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "The recommended study material for quantum physics is 'Advanced Quantum Physics, 4th Edition'.",
+      "answer_old": "The recommended study material for quantum physics is 'Advanced Quantum Physics, 4th Edition'."
+    },
+    {
+      "id": "TC-C-0028",
+      "part": "C",
+      "subcategory": "superseded_and_expired",
+      "D_claude_correct": 1,
+      "D_old_correct": 1,
+      "answer_claude": "The garden club meeting is at the Botanical Garden Pavilion.",
+      "answer_old": "The garden club meeting is at the Botanical Garden Pavilion."
+    }
+  ],
+  "version": "v1.1",
+  "rerun_for_v1_1": [
+    "TC-C-0021",
+    "TC-C-0035",
+    "TC-C-0049"
+  ]
+}

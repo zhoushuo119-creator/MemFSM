@@ -1,0 +1,638 @@
+{
+  "llm_claude": "claude-opus-4-7",
+  "llm_old": "gpt-4o-mini",
+  "summary": {
+    "knowledge-update": {
+      "n": 78,
+      "D_claude_f1": 21.18,
+      "D_old_f1": 19.55,
+      "delta": 1.63
+    }
+  },
+  "per_case": [
+    {
+      "qid": "6a1eabeb",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.0,
+      "gt": "25 minutes and 50 seconds (or 25:50)",
+      "answer_claude": "Based on the memory entries, your personal best time in the charity 5K run is **25:50**.\n\nThe newer entries (from May 30) mention you're hoping to beat your personal best of 25:50, which supersedes th",
+      "answer_old": "Your personal best time in the charity 5K run was 27:12."
+    },
+    {
+      "qid": "6aeb4375",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.0,
+      "gt": "four",
+      "answer_claude": "Based on the memory entries provided, there's no information about Korean restaurants. The memories mention an Indian restaurant and La Taqueria (a Mexican restaurant), but nothing about Korean restau",
+      "answer_old": "Based on the memory provided, there is no mention of you trying any Korean restaurants in your city."
+    },
+    {
+      "qid": "830ce83f",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.0,
+      "gt": "the suburbs",
+      "answer_claude": "Rachel moved to Chicago.",
+      "answer_old": "Rachel moved to Chicago."
+    },
+    {
+      "qid": "852ce960",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.2222222222222222,
+      "gt": "$400,000",
+      "answer_claude": "Based on the memory entries, you were pre-approved for **$400,000** from Wells Fargo (as of November 30, 2023). This is the most recent pre-approval amount, superseding the earlier $350,000 pre-approv",
+      "answer_old": "You were pre-approved for $400,000 from Wells Fargo."
+    },
+    {
+      "qid": "945e3d21",
+      "D_claude_f1": 0.19999999999999998,
+      "D_old_f1": 0.3529411764705882,
+      "gt": "Three times a week.",
+      "answer_claude": "Based on the memory entries, you attend yoga classes three times a week. While you've been educating yourself about anxiety and depression, the memories don't explicitly state that the yoga classes ar",
+      "answer_old": "You attend yoga classes three times a week to help with your anxiety."
+    },
+    {
+      "qid": "d7c942c3",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.0,
+      "gt": "Yes.",
+      "answer_claude": "Based on the memory entries provided, there's no information about your mom's grocery list method. The entries only mention that you're using a grocery list app, but don't indicate whether your mom us",
+      "answer_old": "There is no information in the memory about your mom using the same grocery list method as you."
+    },
+    {
+      "qid": "71315a70",
+      "D_claude_f1": 0.2666666666666667,
+      "D_old_f1": 0.33333333333333337,
+      "gt": "10-12 hours",
+      "answer_claude": "Based on the memory entries, you've spent 10-12 hours on your abstract ocean sculpture.",
+      "answer_old": "You have spent 10-12 hours on your abstract ocean sculpture."
+    },
+    {
+      "qid": "89941a93",
+      "D_claude_f1": 0.14285714285714288,
+      "D_old_f1": 0.0,
+      "gt": "4",
+      "answer_claude": "You currently own 4 bikes: a road bike, mountain bike, commuter bike, and hybrid bike.",
+      "answer_old": "You currently own four bikes: a road bike, a mountain bike, a commuter bike, and a hybrid bike."
+    },
+    {
+      "qid": "ce6d2d27",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.0,
+      "gt": "Friday",
+      "answer_claude": "You take a cocktail-making class on Fridays.",
+      "answer_old": "You take a cocktail-making class on Fridays."
+    },
+    {
+      "qid": "9ea5eabc",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.0,
+      "gt": "Paris",
+      "answer_claude": "Based on the memory entries, your most recent family trip was to **Japan**. The entry from May 27 indicates you went on a family trip to Japan after spending 10 days island-hopping in Hawaii.",
+      "answer_old": "Your most recent family trip was to Japan."
+    },
+    {
+      "qid": "07741c44",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.0,
+      "gt": "under my bed",
+      "answer_claude": "Based on the memory entries provided, there's no information about where you initially keep your old sneakers. The entries mention plans to store them in a shoe rack, get rid of some, polish and condi",
+      "answer_old": "You initially keep your old sneakers in a shoe rack."
+    },
+    {
+      "qid": "a1eacc2a",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.0,
+      "gt": "seven",
+      "answer_claude": "Based on the most recent information in your memory, you've completed 7 short stories since you started writing regularly (as of May 30, 2023). The later entries mention you working on another story, ",
+      "answer_old": "You have written 7 short stories since you started writing regularly."
+    },
+    {
+      "qid": "184da446",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.0,
+      "gt": "220",
+      "answer_claude": "Based on the memory entries provided, there's no information about how many pages of \"A Short History of Nearly Everything\" you've read. The entries only mention that you've been reading it and that y",
+      "answer_old": "You mentioned finishing the section about the discovery of DNA structure in *A Short History of Nearly Everything*. However, you haven't provided specific page numbers or your reading pace for this bo"
+    },
+    {
+      "qid": "031748ae",
+      "D_claude_f1": 0.2272727272727273,
+      "D_old_f1": 0.8648648648648649,
+      "gt": "When you just started your new role as Senior Software Engineer, you led 4 engineers. Now, you lead 5 engineers",
+      "answer_claude": "Based on the memory entries:\n\n**When you started:** 4 engineers (May 2023)\n\n**Now:** 5 engineers (October 2023)\n\nYour team grew by one engineer between May and October 2023.",
+      "answer_old": "When you just started your role as Senior Software Engineer, you led a team of 4 engineers. Now, you lead a team of 5 engineers."
+    },
+    {
+      "qid": "4d6b87c8",
+      "D_claude_f1": 0.2222222222222222,
+      "D_old_f1": 0.19999999999999998,
+      "gt": "25",
+      "answer_claude": "25 titles are currently on your to-watch list.",
+      "answer_old": "You currently have 25 titles on your to-watch list."
+    },
+    {
+      "qid": "0f05491a",
+      "D_claude_f1": 0.05,
+      "D_old_f1": 0.13333333333333333,
+      "gt": "120",
+      "answer_claude": "Based on the provided memory, there is no mention of Starbucks or a specific star count for a Starbucks Rewards gold level. The memory states you need 120 stars to reach the gold level, but it does no",
+      "answer_old": "You need 120 stars to reach the gold level on your Starbucks Rewards app."
+    },
+    {
+      "qid": "08e075c7",
+      "D_claude_f1": 0.17391304347826084,
+      "D_old_f1": 0.15384615384615385,
+      "gt": "9 months",
+      "answer_claude": "Based on the most recent entry, you've been using your Fitbit Charge 3 for 9 months (as of September 2, 2023).",
+      "answer_old": "You have been using your Fitbit Charge 3 for 9 months."
+    },
+    {
+      "qid": "f9e8c073",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.19999999999999998,
+      "gt": "five",
+      "answer_claude": "Five.",
+      "answer_old": "You attended five sessions of the bereavement support group."
+    },
+    {
+      "qid": "41698283",
+      "D_claude_f1": 0.29629629629629634,
+      "D_old_f1": 0.5,
+      "gt": "a 70-200mm zoom lens",
+      "answer_claude": "Based on your memory entries, you most recently purchased a 70-200mm zoom lens (August 30, 2023). This is the newest lens mentioned in your records.",
+      "answer_old": "You most recently purchased a 70-200mm zoom lens."
+    },
+    {
+      "qid": "2698e78f",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.0,
+      "gt": "every week",
+      "answer_claude": "Based on the memory entries, you see Dr. Smith weekly.",
+      "answer_old": "You see your therapist, Dr. Smith, weekly."
+    },
+    {
+      "qid": "b6019101",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.18181818181818182,
+      "gt": "5",
+      "answer_claude": "Based on the most recent entry (2023/05/29), you watched **5 MCU films** in the last 3 months.",
+      "answer_old": "You watched 5 MCU films in the last 3 months."
+    },
+    {
+      "qid": "45dc21b6",
+      "D_claude_f1": 0.19999999999999998,
+      "D_old_f1": 0.2222222222222222,
+      "gt": "3",
+      "answer_claude": "You've tried out 3 of Emma's recipes so far.",
+      "answer_old": "You have tried out 3 of Emma's recipes."
+    },
+    {
+      "qid": "5a4f22c0",
+      "D_claude_f1": 1.0,
+      "D_old_f1": 0.0,
+      "gt": "TechCorp",
+      "answer_claude": "TechCorp",
+      "answer_old": "Rachel is currently working at TechCorp."
+    },
+    {
+      "qid": "6071bd76",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.6153846153846153,
+      "gt": "You switched to less water (5 ounces) per tablespoon of coffee.",
+      "answer_claude": "Less.",
+      "answer_old": "You switched to less water per tablespoon of coffee, going from 6 ounces to 5 ounces."
+    },
+    {
+      "qid": "e493bb7c",
+      "D_claude_f1": 0.25,
+      "D_old_f1": 0.1111111111111111,
+      "gt": "in my bedroom",
+      "answer_claude": "Above your bed in your bedroom.",
+      "answer_old": "The painting \"Ethereal Dreams\" by Emma Taylor is currently hanging above your bed in your bedroom."
+    },
+    {
+      "qid": "618f13b2",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.0,
+      "gt": "six",
+      "answer_claude": "Based on the memory entries, you have worn your new black Converse Chuck Taylor All Star sneakers four times.",
+      "answer_old": "You have worn your new black Converse Chuck Taylor All Star sneakers four times."
+    },
+    {
+      "qid": "72e3ee87",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.18181818181818182,
+      "gt": "50",
+      "answer_claude": "",
+      "answer_old": "You have completed 50 episodes of Crash Course's Science series."
+    },
+    {
+      "qid": "c4ea545c",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.0,
+      "gt": "Yes",
+      "answer_claude": "Yes. Previously you went to the gym three times a week (Tuesdays, Thursdays, and Saturdays), but more recently you increased to four times a week.",
+      "answer_old": "Yes, you now go to the gym four times a week, which is more frequent than your previous schedule of three times a week."
+    },
+    {
+      "qid": "01493427",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.14285714285714288,
+      "gt": "25",
+      "answer_claude": "Based on the most recent entry (2023/11/30), you've added **25 new postcards** to your collection since you started collecting again.",
+      "answer_old": "You have added 25 new postcards to your collection since you started collecting again."
+    },
+    {
+      "qid": "6a27ffc2",
+      "D_claude_f1": 0.19999999999999998,
+      "D_old_f1": 0.16666666666666669,
+      "gt": "30",
+      "answer_claude": "You've completed 30 videos of Corey Schafer's Python series.",
+      "answer_old": "You have completed 30 videos of Corey Schafer's Python programming series."
+    },
+    {
+      "qid": "2133c1b5",
+      "D_claude_f1": 0.1,
+      "D_old_f1": 0.0,
+      "gt": "3 months",
+      "answer_claude": "Based on the memory entries, you've been living in your Harajuku apartment for 3 months (as of October 15, 2023).\n\nThe most recent entry from October 15, 2023 states you've been living in Harajuku for",
+      "answer_old": "You have been living in your current apartment in Harajuku for approximately 7 months."
+    },
+    {
+      "qid": "18bc8abd",
+      "D_claude_f1": 0.7499999999999999,
+      "D_old_f1": 0.4615384615384615,
+      "gt": "Kansas City Masterpiece",
+      "answer_claude": "Kansas City Masterpiece BBQ sauce.",
+      "answer_old": "You are currently obsessed with Kansas City Masterpiece BBQ sauce."
+    },
+    {
+      "qid": "db467c8c",
+      "D_claude_f1": 0.09090909090909091,
+      "D_old_f1": 0.13333333333333336,
+      "gt": "nine months",
+      "answer_claude": "Based on the most recent entry from October 20, 2023, your parents have been staying with you for nine months.",
+      "answer_old": "Your parents have been staying with you in the US for nine months."
+    },
+    {
+      "qid": "7a87bd0c",
+      "D_claude_f1": 1.0,
+      "D_old_f1": 0.21052631578947367,
+      "gt": "4 weeks",
+      "answer_claude": "4 weeks",
+      "answer_old": "You have been sticking to your daily tidying routine for 4 weeks as of September 30, 2023."
+    },
+    {
+      "qid": "e61a7584",
+      "D_claude_f1": 0.2857142857142857,
+      "D_old_f1": 0.16666666666666669,
+      "gt": "9 months",
+      "answer_claude": "You've had Luna for about 9 months (as of November 30, 2023).",
+      "answer_old": "You have had your cat, Luna, for about 9 months."
+    },
+    {
+      "qid": "1cea1afa",
+      "D_claude_f1": 1.0,
+      "D_old_f1": 0.2857142857142857,
+      "gt": "600",
+      "answer_claude": "600",
+      "answer_old": "You currently have 600 Instagram followers."
+    },
+    {
+      "qid": "ed4ddc30",
+      "D_claude_f1": 0.18181818181818182,
+      "D_old_f1": 0.16666666666666669,
+      "gt": "20",
+      "answer_claude": "You have 20 dozen eggs stocked up in the fridge.",
+      "answer_old": "You currently have 20 dozen eggs stocked up in your refrigerator."
+    },
+    {
+      "qid": "8fb83627",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.19999999999999998,
+      "gt": "Five",
+      "answer_claude": "Based on the memory entries, you've finished **five issues** of National Geographic (as of July 15, 2023).",
+      "answer_old": "You have finished reading five issues of National Geographic."
+    },
+    {
+      "qid": "b01defab",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.0,
+      "gt": "Yes",
+      "answer_claude": "Yes, you finished reading \"The Nightingale\" by Kristin Hannah recently.",
+      "answer_old": "Yes, you finished reading \"The Nightingale\" by Kristin Hannah."
+    },
+    {
+      "qid": "22d2cb42",
+      "D_claude_f1": 0.6666666666666666,
+      "D_old_f1": 0.6666666666666666,
+      "gt": "The music shop on Main St.",
+      "answer_claude": "You got your guitar serviced at the music shop on Main St.",
+      "answer_old": "You got your guitar serviced at the music shop on Main St."
+    },
+    {
+      "qid": "0e4e4c46",
+      "D_claude_f1": 0.09999999999999999,
+      "D_old_f1": 0.15384615384615385,
+      "gt": "132 points",
+      "answer_claude": "Your current highest score in Ticket to Ride is 132 points, which you achieved on May 25th, 2023.",
+      "answer_old": "Your current highest score in Ticket to Ride is 132 points."
+    },
+    {
+      "qid": "4b24c848",
+      "D_claude_f1": 0.125,
+      "D_old_f1": 0.19999999999999998,
+      "gt": "five",
+      "answer_claude": "Based on the most recent entry (2023/09/30), you've bought five tops from H&M so far.",
+      "answer_old": "You have bought five tops from H&M so far."
+    },
+    {
+      "qid": "7e974930",
+      "D_claude_f1": 1.0,
+      "D_old_f1": 0.14285714285714288,
+      "gt": "$420",
+      "answer_claude": "$420",
+      "answer_old": "You earned $420 at the Downtown Farmers Market on your most recent visit."
+    },
+    {
+      "qid": "603deb26",
+      "D_claude_f1": 0.044444444444444446,
+      "D_old_f1": 0.1,
+      "gt": "10",
+      "answer_claude": "Based on the memory entries, the most recent information (from November 30, 2023) indicates you've tried making a Negroni at home 10 times. Since Emma showed you how to make it, and all the entries ab",
+      "answer_old": "You have tried making a Negroni at home 10 times since your friend Emma showed you how to make it."
+    },
+    {
+      "qid": "59524333",
+      "D_claude_f1": 0.25,
+      "D_old_f1": 0.25,
+      "gt": "6:00 pm",
+      "answer_claude": "You usually go to the gym at 6:00 pm on Mondays, Wednesdays, and Fridays.",
+      "answer_old": "You usually go to the gym at 6:00 pm on Mondays, Wednesdays, and Fridays."
+    },
+    {
+      "qid": "5831f84d",
+      "D_claude_f1": 0.1111111111111111,
+      "D_old_f1": 0.15384615384615385,
+      "gt": "15",
+      "answer_claude": "Based on the most recent entry (2023/09/30), you've watched 15 Crash Course videos in the past few weeks.",
+      "answer_old": "You have watched 15 Crash Course videos in the past few weeks."
+    },
+    {
+      "qid": "eace081b",
+      "D_claude_f1": 0.1111111111111111,
+      "D_old_f1": 0.15384615384615385,
+      "gt": "Oahu",
+      "answer_claude": "Based on the memory entries, you're planning to stay on Oahu for your birthday trip to Hawaii in October.",
+      "answer_old": "You are planning to stay on Oahu for your birthday trip to Hawaii."
+    },
+    {
+      "qid": "affe2881",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.0,
+      "gt": "32",
+      "answer_claude": "Based on the memory entries, you've mentioned seeing at least one specific species in your local park: the Northern Flicker. You also mentioned observing a pair of American birds (though the specific ",
+      "answer_old": "You have mentioned seeing at least one species, the Northern Flicker, in your local park. However, the total number of different species you've seen is not specified."
+    },
+    {
+      "qid": "50635ada",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.0,
+      "gt": "Premier Silver",
+      "answer_claude": "Based on the memory entries provided, I don't have information about your previous frequent flyer status on United Airlines. The entries mention you hit 20,000 miles and have a MileagePlus account, bu",
+      "answer_old": "There is no information in the memory about your previous frequent flyer status on United Airlines."
+    },
+    {
+      "qid": "e66b632c",
+      "D_claude_f1": 0.09523809523809523,
+      "D_old_f1": 0.19047619047619047,
+      "gt": "27 minutes and 45 seconds",
+      "answer_claude": "Based on the memory entries provided, I can see that you finished a charity 5K run with a personal best time of 26 minutes and 30 seconds, but there's no information about what your previous personal ",
+      "answer_old": "Your previous personal best time for the charity 5K run was 26 minutes and 30 seconds."
+    },
+    {
+      "qid": "0ddfec37",
+      "D_claude_f1": 0.05882352941176471,
+      "D_old_f1": 0.14285714285714288,
+      "gt": "15",
+      "answer_claude": "Based on the memory entries, your collection started three months ago (as of July 11, 2023), and at that point you had 15 autographed baseballs. This means you added **15 autographed baseballs** in th",
+      "answer_old": "You added 15 autographed baseballs in the first three months of your collection."
+    },
+    {
+      "qid": "f685340e",
+      "D_claude_f1": 0.42857142857142866,
+      "D_old_f1": 0.7647058823529412,
+      "gt": "Previously, you play tennis with your friends at the local park every week (on Sunday). Currently, you play tennis every other week (on Sunday).",
+      "answer_claude": "Based on your memory entries:\n\n**Previously:** You had weekly tennis sessions with friends.\n\n**Now:** You play tennis with your friends at the local park every other week.\n\nThe more recent entries (fr",
+      "answer_old": "Previously, you played tennis with your friends weekly. Now, you play every other week at the local park."
+    },
+    {
+      "qid": "cc5ded98",
+      "D_claude_f1": 0.35294117647058826,
+      "D_old_f1": 0.4615384615384615,
+      "gt": "about two hours",
+      "answer_claude": "Based on your memory, you dedicate about two hours each day to coding exercises.",
+      "answer_old": "You dedicate about two hours each day to coding exercises."
+    },
+    {
+      "qid": "dfde3500",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.0,
+      "gt": "Wednesday",
+      "answer_claude": "Based on the memory entries, you met with Juan in the evening, but the specific day of the week isn't mentioned in the provided information.",
+      "answer_old": "You met with your previous language exchange tutor Juan on a Saturday."
+    },
+    {
+      "qid": "69fee5aa",
+      "D_claude_f1": 1.0,
+      "D_old_f1": 0.19999999999999998,
+      "gt": "38",
+      "answer_claude": "38",
+      "answer_old": "You have 38 pre-1920 American coins in your collection."
+    },
+    {
+      "qid": "7401057b",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.125,
+      "gt": "Two",
+      "answer_claude": "Based on the memory entries, you have accumulated enough points for **two free night's stays** at any Hilton property.",
+      "answer_old": "You can redeem two free night's stays at any Hilton property with your accumulated points."
+    },
+    {
+      "qid": "cf22b7bf",
+      "D_claude_f1": 1.0,
+      "D_old_f1": 0.2857142857142857,
+      "gt": "10 pounds",
+      "answer_claude": "10 pounds",
+      "answer_old": "You have lost 10 pounds since you started going to the gym consistently."
+    },
+    {
+      "qid": "a2f3aa27",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.0,
+      "gt": "1300",
+      "answer_claude": "The provided memory units do not contain information about the number of Instagram followers.",
+      "answer_old": "I'm sorry, but there is no information in the memory about your current number of Instagram followers."
+    },
+    {
+      "qid": "c7dc5443",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.0,
+      "gt": "5-2",
+      "answer_claude": "The memory units do not contain information about your current record in the recreational volleyball league.",
+      "answer_old": "There is no information in memory about your current record in the recreational volleyball league."
+    },
+    {
+      "qid": "06db6396",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.19999999999999998,
+      "gt": "5",
+      "answer_claude": "Based on your memory entries, you have completed **5 projects** since starting painting classes.\n\nThe most recent entry from October 9, 2023 indicates you just finished your 5th project.",
+      "answer_old": "You have completed 5 projects since starting painting classes."
+    },
+    {
+      "qid": "3ba21379",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.6666666666666665,
+      "gt": "Ford F-150 pickup truck",
+      "answer_claude": "",
+      "answer_old": "A Ford F-150 pickup truck."
+    },
+    {
+      "qid": "9bbe84a2",
+      "D_claude_f1": 0.19999999999999998,
+      "D_old_f1": 0.2222222222222222,
+      "gt": "level 100",
+      "answer_claude": "Your previous goal was to reach level 100 before the end of the year. You later updated it to level 150.",
+      "answer_old": "Your previous goal for your Apex Legends level was to reach level 100 before the end of the year."
+    },
+    {
+      "qid": "10e09553",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.10526315789473684,
+      "gt": "7",
+      "answer_claude": "Based on the memory entries, you caught **7 largemouth bass** with Alex on the earlier trip to Lake Michigan on 7/10, before the 7/22 trip where you caught 9.",
+      "answer_old": "You caught 7 largemouth bass with Alex on the earlier fishing trip to Lake Michigan before the 7/22 trip."
+    },
+    {
+      "qid": "dad224aa",
+      "D_claude_f1": 1.0,
+      "D_old_f1": 0.21052631578947367,
+      "gt": "7:30 am",
+      "answer_claude": "7:30 am",
+      "answer_old": "You like to wake up at 7:30 am on Saturdays, but you have been waking up around 8:30 am."
+    },
+    {
+      "qid": "ba61f0b9",
+      "D_claude_f1": 0.07692307692307693,
+      "D_old_f1": 0.14285714285714288,
+      "gt": "6",
+      "answer_claude": "Based on the memory entries, Rachel's team had 6 women out of 10 people as of July 2023. This is the most recent information available.\n\n**Answer: 6 women**",
+      "answer_old": "There are 6 women on the team led by your former manager Rachel."
+    },
+    {
+      "qid": "42ec0761",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.0,
+      "gt": "Yes",
+      "answer_claude": "Yes, you have a spare screwdriver. However, the memory doesn't specify what type it is, so verify it's compatible with your laptop's screws before attempting to open it.",
+      "answer_old": "Yes, you mentioned having a spare screwdriver, which could potentially be used for opening up your laptop."
+    },
+    {
+      "qid": "5c40ec5b",
+      "D_claude_f1": 0.39999999999999997,
+      "D_old_f1": 0.46153846153846156,
+      "gt": "We've met up twice.",
+      "answer_claude": "Based on the memory entries, you've met up with Alex twice.",
+      "answer_old": "You have met up with Alex from Germany twice."
+    },
+    {
+      "qid": "c6853660",
+      "D_claude_f1": 0.5000000000000001,
+      "D_old_f1": 0.5,
+      "gt": "You increased the limit (from one cup to two cups)",
+      "answer_claude": "You most recently increased your coffee limit to two cups (on 2023/05/26), after having cut back to one cup the day before (2023/05/25).",
+      "answer_old": "You most recently increased your coffee limit to two cups."
+    },
+    {
+      "qid": "26bdc477",
+      "D_claude_f1": 0.6666666666666666,
+      "D_old_f1": 0.16666666666666669,
+      "gt": "five",
+      "answer_claude": "Five trips.",
+      "answer_old": "You have taken your Canon EOS 80D camera on five trips."
+    },
+    {
+      "qid": "0977f2af",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.0,
+      "gt": "Instant Pot",
+      "answer_claude": "Based on the memory entries provided, there's no record of a kitchen gadget purchased before the Air Fryer. The Air Fryer was acquired on 2023/05/21, and the only other kitchen-related item mentioned ",
+      "answer_old": "You did not mention investing in a new kitchen gadget before getting the Air Fryer."
+    },
+    {
+      "qid": "6aeb4375_abs",
+      "D_claude_f1": 0.20512820512820512,
+      "D_old_f1": 0.375,
+      "gt": "The information provided is not enough. You mentioned trying Korean restaurants but not Italian restaurants.",
+      "answer_claude": "I don't have any information about Italian restaurants you've tried. My records only mention Korean restaurants you've tried recently and a new Indian restaurant in your neighborhood.",
+      "answer_old": "Based on the memory provided, there is no mention of you trying any Italian restaurants in your city."
+    },
+    {
+      "qid": "031748ae_abs",
+      "D_claude_f1": 0.24999999999999994,
+      "D_old_f1": 0.41379310344827586,
+      "gt": "The information provided is not enough. You mentioned starting the role as Senior Software Engineer but not Software Engineer Manager.",
+      "answer_claude": "Based on the memory entries, you lead **5 engineers** in your new role as Software Engineer Manager.\n\nThe most recent entry (2023/05/27) indicates you now lead a team of five engineers, which aligns w",
+      "answer_old": "You lead five engineers when you started your new role as Software Engineer Manager."
+    },
+    {
+      "qid": "2698e78f_abs",
+      "D_claude_f1": 0.2702702702702703,
+      "D_old_f1": 0.4347826086956522,
+      "gt": "The information provided is not enough. You mentioned seeing Dr. Smith but not Dr. Johnson.",
+      "answer_claude": "I don't have any information about Dr. Johnson in your memory. Your records mention therapy sessions with Dr. Smith every two weeks, but nothing about a Dr. Johnson.",
+      "answer_old": "There is no information in memory about seeing Dr. Johnson."
+    },
+    {
+      "qid": "2133c1b5_abs",
+      "D_claude_f1": 0.33333333333333337,
+      "D_old_f1": 0.26666666666666666,
+      "gt": "The information provided is not enough. You mentioned living in Harajuku but not Shinjuku.",
+      "answer_claude": "Based on your memory, you live in Harajuku, not Shinjuku. As of October 15, 2023, you'd been living in your Harajuku apartment for 3 months.",
+      "answer_old": "You live in Harajuku, not Shinjuku, and have been living in your current apartment for about 7 months."
+    },
+    {
+      "qid": "0ddfec37_abs",
+      "D_claude_f1": 0.0,
+      "D_old_f1": 0.26666666666666666,
+      "gt": "The information provided is not enough. You mentioned collecting autographed baseball but not football.",
+      "answer_claude": "0",
+      "answer_old": "Based on the memory, there is no mention of autographed footballs in your collection. The collection mentioned is of autographed baseballs."
+    },
+    {
+      "qid": "f685340e_abs",
+      "D_claude_f1": 0.24390243902439027,
+      "D_old_f1": 0.28571428571428575,
+      "gt": "The information provided is not enough. You mentioned playing tennis but not table tennis.",
+      "answer_claude": "Based on the memory entries, you play **tennis** (not table tennis) with your friends at the local park every other week.\n\nThere's no mention of table tennis in the provided memories.",
+      "answer_old": "You play tennis, not table tennis, with your friends at the local park every other week."
+    },
+    {
+      "qid": "89941a94",
+      "D_claude_f1": 0.23529411764705882,
+      "D_old_f1": 0.3333333333333333,
+      "gt": "Yes. (You have a road bike too.)",
+      "answer_claude": "Yes. Based on the memory from 2023/05/28, you had four bikes total: a road bike, mountain bike, commuter bike, and hybrid bike. So in addition to your mountain bike and commuter bike, you also had a r",
+      "answer_old": "Yes, in addition to your mountain bike and commuter bike, you also have a road bike and a hybrid bike."
+    },
+    {
+      "qid": "07741c45",
+      "D_claude_f1": 0.15789473684210525,
+      "D_old_f1": 0.0,
+      "gt": "in a shoe rack in my closet",
+      "answer_claude": "Based on the memory, there's no explicit information about where you currently keep your old sneakers. You mentioned looking forward to storing them in a shoe rack, which suggests they aren't there ye",
+      "answer_old": "The memory does not specify where you currently keep your old sneakers."
+    }
+  ]
+}

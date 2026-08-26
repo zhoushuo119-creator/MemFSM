@@ -1,0 +1,45 @@
+{
+  "description": "Keyword exact match re-scoring robustness check (Appendix)",
+  "purpose": "Verify D>A holds under format-independent scoring, addressing potential GPT dataset bias",
+  "dataset_generator": "GPT-4o-mini",
+  "scoring": "Fuzzy keyword match with normalized text, expired-phrase handling",
+  "main_table": {
+    "A": {
+      "llm_pct": 67.0,
+      "kw_pct": 62.9
+    },
+    "B": {
+      "llm_pct": 71.7,
+      "kw_pct": 67.6
+    },
+    "C": {
+      "llm_pct": 73.2,
+      "kw_pct": 67.6
+    },
+    "D": {
+      "llm_pct": 77.9,
+      "kw_pct": 71.2
+    }
+  },
+  "da_delta": {
+    "llm_judge_pp": 10.9,
+    "keyword_pp": 8.4,
+    "preserved": true,
+    "reduction_pct": 23
+  },
+  "per_part_da": {
+    "A": {
+      "llm_pp": 10.6,
+      "kw_pp": 9.4
+    },
+    "B": {
+      "llm_pp": 10.7,
+      "kw_pp": 7.7
+    },
+    "C": {
+      "llm_pp": 12.0,
+      "kw_pp": 8.0
+    }
+  },
+  "conclusion": "D>A improvement is robust to scoring method. Keyword scoring reduces the delta by ~23% but all three parts maintain significant positive D-A gap."
+}

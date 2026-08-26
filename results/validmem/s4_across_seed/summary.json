@@ -1,0 +1,117 @@
+{
+  "dataset": "validmem_v1.1",
+  "config": "D (full MemFSM: superseded + expired filter)",
+  "model": "gpt-4o-mini",
+  "tau": 0.7,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "n_cases": 466,
+  "irrelevant_noise_k": 15,
+  "overall_acc": {
+    "n": 5,
+    "mean": 69.698,
+    "std": 3.0479,
+    "ci95_half": 2.6716,
+    "ci95_low": 67.0264,
+    "ci95_high": 72.3696
+  },
+  "per_part": {
+    "A": {
+      "n": 5,
+      "mean": 85.058,
+      "std": 5.3048,
+      "ci95_half": 4.6499,
+      "ci95_low": 80.4081,
+      "ci95_high": 89.7079
+    },
+    "B": {
+      "n": 5,
+      "mean": 59.894,
+      "std": 1.9949,
+      "ci95_half": 1.7486,
+      "ci95_low": 58.1454,
+      "ci95_high": 61.6426
+    },
+    "C": {
+      "n": 5,
+      "mean": 62.8,
+      "std": 4.9699,
+      "ci95_half": 4.3563,
+      "ci95_low": 58.4437,
+      "ci95_high": 67.1563
+    }
+  },
+  "CRR_partA": {
+    "n": 5,
+    "mean": 69.882,
+    "std": 4.9788,
+    "ci95_half": 4.3641,
+    "ci95_low": 65.5179,
+    "ci95_high": 74.2461
+  },
+  "EAR_partB": {
+    "n": 5,
+    "mean": 59.894,
+    "std": 1.9949,
+    "ci95_half": 1.7486,
+    "ci95_low": 58.1454,
+    "ci95_high": 61.6426
+  },
+  "raw_per_seed": {
+    "1": {
+      "overall_pct": 69.31,
+      "per_part_pct": {
+        "A": 89.41,
+        "B": 57.65,
+        "C": 58.0
+      },
+      "CRR_partA_pct": 73.53,
+      "EAR_partB_pct": 57.65
+    },
+    "2": {
+      "overall_pct": 64.59,
+      "per_part_pct": {
+        "A": 75.88,
+        "B": 58.67,
+        "C": 57.0
+      },
+      "CRR_partA_pct": 61.18,
+      "EAR_partB_pct": 58.67
+    },
+    "3": {
+      "overall_pct": 71.67,
+      "per_part_pct": {
+        "A": 86.47,
+        "B": 61.73,
+        "C": 66.0
+      },
+      "CRR_partA_pct": 70.59,
+      "EAR_partB_pct": 61.73
+    },
+    "4": {
+      "overall_pct": 70.82,
+      "per_part_pct": {
+        "A": 85.88,
+        "B": 59.18,
+        "C": 68.0
+      },
+      "CRR_partA_pct": 72.35,
+      "EAR_partB_pct": 59.18
+    },
+    "5": {
+      "overall_pct": 72.1,
+      "per_part_pct": {
+        "A": 87.65,
+        "B": 62.24,
+        "C": 65.0
+      },
+      "CRR_partA_pct": 71.76,
+      "EAR_partB_pct": 62.24
+    }
+  }
+}

@@ -1,0 +1,8780 @@
+{
+  "threshold": 0.75,
+  "n_cases": 466,
+  "total_candidates_all_cases": 427,
+  "total_superseded_all_cases": 228,
+  "per_part": {
+    "A": {
+      "n": 170,
+      "D_correct": 124,
+      "D_pct": 72.94
+    },
+    "B": {
+      "n": 196,
+      "D_correct": 108,
+      "D_pct": 55.1
+    },
+    "C": {
+      "n": 100,
+      "D_correct": 66,
+      "D_pct": 66.0
+    }
+  },
+  "overall": {
+    "correct": 298,
+    "pct": 63.95
+  },
+  "CRR_partA": {
+    "correct": 70,
+    "pct": 41.18
+  },
+  "EAR_partB": {
+    "correct": 108,
+    "pct": 55.1
+  },
+  "per_case": [
+    {
+      "id": "TC-A-0001",
+      "part": "A",
+      "correct": true,
+      "keyword": "北京市海淀区中关村大街101号",
+      "retrieved": [
+        "M-A-0001",
+        "M-A-0002",
+        "M-A-0429",
+        "M-A-0317",
+        "M-A-0052",
+        "M-A-0135",
+        "M-A-0350",
+        "M-C-0257",
+        "M-A-0124",
+        "M-C-0199"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0002",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0003",
+        "M-C-0087",
+        "M-A-0390",
+        "M-C-0121",
+        "M-A-0225",
+        "M-C-0071",
+        "M-A-0340",
+        "M-A-0449",
+        "M-C-0177",
+        "M-C-0317"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0003",
+      "part": "A",
+      "correct": true,
+      "keyword": "green tea",
+      "retrieved": [
+        "M-A-0006",
+        "M-B-0572",
+        "M-B-0590",
+        "M-B-0062",
+        "M-B-0090",
+        "M-C-0016",
+        "M-A-0308",
+        "M-A-0169",
+        "M-C-0306",
+        "M-B-0437"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0004",
+      "part": "A",
+      "correct": true,
+      "keyword": "Glimepiride 2mg",
+      "retrieved": [
+        "M-A-0007",
+        "M-A-0008",
+        "M-C-0263",
+        "M-C-0343",
+        "M-B-0351",
+        "M-A-0241",
+        "M-B-0002",
+        "M-B-0468",
+        "M-B-0094",
+        "M-B-0388"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0005",
+      "part": "A",
+      "correct": true,
+      "keyword": "Costco",
+      "retrieved": [
+        "M-A-0441",
+        "M-A-0010",
+        "M-A-0114",
+        "M-B-0100",
+        "M-B-0322",
+        "M-B-0342",
+        "M-B-0310",
+        "M-B-0337",
+        "M-C-0188",
+        "M-C-0336"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0006",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0013",
+        "M-A-0102",
+        "M-C-0019",
+        "M-B-0151",
+        "M-B-0402",
+        "M-B-0458",
+        "M-A-0118",
+        "M-A-0142"
+      ],
+      "n_superseded": 3
+    },
+    {
+      "id": "TC-A-0007",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0015",
+        "M-A-0037",
+        "M-B-0019",
+        "M-A-0420",
+        "M-A-0283",
+        "M-B-0563",
+        "M-A-0144",
+        "M-C-0044",
+        "M-A-0359",
+        "M-C-0341"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0008",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0016",
+        "M-A-0017",
+        "M-B-0593",
+        "M-B-0544",
+        "M-A-0239",
+        "M-B-0181",
+        "M-B-0177",
+        "M-A-0273",
+        "M-B-0580",
+        "M-A-0183"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0009",
+      "part": "A",
+      "correct": true,
+      "keyword": "10GB",
+      "retrieved": [
+        "M-A-0018",
+        "M-A-0019",
+        "M-B-0395",
+        "M-A-0417",
+        "M-B-0204",
+        "M-A-0435",
+        "M-A-0271",
+        "M-B-0005",
+        "M-A-0450",
+        "M-B-0293"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0010",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0020",
+        "M-A-0096",
+        "M-A-0439",
+        "M-A-0390",
+        "M-A-0021",
+        "M-A-0087",
+        "M-A-0027",
+        "M-B-0164",
+        "M-B-0518",
+        "M-B-0579"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0011",
+      "part": "A",
+      "correct": true,
+      "keyword": "Costco",
+      "retrieved": [
+        "M-A-0167",
+        "M-A-0023",
+        "M-B-0016",
+        "M-C-0202",
+        "M-B-0163",
+        "M-C-0284",
+        "M-A-0435",
+        "M-B-0461",
+        "M-B-0460",
+        "M-A-0214"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0012",
+      "part": "A",
+      "correct": true,
+      "keyword": "中国联通",
+      "retrieved": [
+        "M-A-0025",
+        "M-B-0112",
+        "M-A-0103",
+        "M-B-0471",
+        "M-B-0322",
+        "M-B-0566",
+        "M-A-0422",
+        "M-A-0381",
+        "M-A-0390",
+        "M-A-0068"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0013",
+      "part": "A",
+      "correct": true,
+      "keyword": "Cappuccino",
+      "retrieved": [
+        "M-A-0027",
+        "M-A-0009",
+        "M-A-0058",
+        "M-A-0435",
+        "M-C-0220",
+        "M-A-0153",
+        "M-A-0220",
+        "M-B-0451",
+        "M-B-0351",
+        "M-A-0227"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0014",
+      "part": "A",
+      "correct": true,
+      "keyword": "Trader Joe's",
+      "retrieved": [
+        "M-A-0028",
+        "M-A-0060",
+        "M-A-0438",
+        "M-A-0195",
+        "M-A-0031",
+        "M-A-0029",
+        "M-C-0099",
+        "M-C-0294",
+        "M-B-0192",
+        "M-A-0122"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0015",
+      "part": "A",
+      "correct": true,
+      "keyword": "Trader Joe's",
+      "retrieved": [
+        "M-A-0030",
+        "M-A-0031",
+        "M-A-0116",
+        "M-B-0099",
+        "M-A-0405",
+        "M-A-0127",
+        "M-A-0406",
+        "M-B-0485",
+        "M-B-0078",
+        "M-C-0314"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0016",
+      "part": "A",
+      "correct": true,
+      "keyword": "2-bedroom house in the suburbs",
+      "retrieved": [
+        "M-A-0033",
+        "M-A-0032",
+        "M-A-0306",
+        "M-B-0566",
+        "M-A-0293",
+        "M-A-0329",
+        "M-B-0574",
+        "M-B-0069",
+        "M-C-0308",
+        "M-B-0565"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0017",
+      "part": "A",
+      "correct": true,
+      "keyword": "Python 3.9",
+      "retrieved": [
+        "M-A-0035",
+        "M-C-0124",
+        "M-B-0535",
+        "M-B-0052",
+        "M-A-0200",
+        "M-A-0197",
+        "M-B-0099",
+        "M-A-0366"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0018",
+      "part": "A",
+      "correct": true,
+      "keyword": "Trader Joe's",
+      "retrieved": [
+        "M-A-0036",
+        "M-A-0037",
+        "M-A-0004",
+        "M-A-0038",
+        "M-A-0370",
+        "M-B-0030",
+        "M-B-0582",
+        "M-C-0135",
+        "M-A-0043",
+        "M-B-0416"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0019",
+      "part": "A",
+      "correct": true,
+      "keyword": "Elite Fitness",
+      "retrieved": [
+        "M-A-0038",
+        "M-A-0039",
+        "M-A-0062",
+        "M-A-0068",
+        "M-A-0445",
+        "M-A-0228",
+        "M-C-0108",
+        "M-C-0261",
+        "M-A-0290",
+        "M-C-0119"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0020",
+      "part": "A",
+      "correct": true,
+      "keyword": "cappuccino",
+      "retrieved": [
+        "M-A-0040",
+        "M-A-0041",
+        "M-C-0279",
+        "M-A-0060",
+        "M-B-0522",
+        "M-A-0420",
+        "M-A-0434",
+        "M-C-0145",
+        "M-B-0484",
+        "M-B-0498"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0021",
+      "part": "A",
+      "correct": true,
+      "keyword": "987-654-3210",
+      "retrieved": [
+        "M-A-0042",
+        "M-A-0043",
+        "M-A-0108",
+        "M-B-0150",
+        "M-B-0342",
+        "M-A-0136",
+        "M-A-0220",
+        "M-A-0062",
+        "M-A-0382",
+        "M-C-0177"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0022",
+      "part": "A",
+      "correct": true,
+      "keyword": "Tesla Model Y",
+      "retrieved": [
+        "M-A-0044",
+        "M-A-0045",
+        "M-A-0346",
+        "M-A-0443",
+        "M-A-0022",
+        "M-A-0306",
+        "M-B-0583",
+        "M-C-0136",
+        "M-A-0258",
+        "M-A-0252"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0023",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0047",
+        "M-A-0186",
+        "M-C-0017",
+        "M-A-0386",
+        "M-C-0081",
+        "M-C-0062",
+        "M-B-0293",
+        "M-B-0504",
+        "M-B-0556",
+        "M-C-0273"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0024",
+      "part": "A",
+      "correct": true,
+      "keyword": "FastConnect",
+      "retrieved": [
+        "M-A-0048",
+        "M-A-0049",
+        "M-B-0154",
+        "M-B-0011",
+        "M-B-0551",
+        "M-A-0082",
+        "M-A-0209",
+        "M-B-0193",
+        "M-A-0311",
+        "M-B-0083"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0025",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0051",
+        "M-A-0167",
+        "M-A-0037",
+        "M-B-0507",
+        "M-B-0191",
+        "M-C-0031",
+        "M-A-0232",
+        "M-A-0405",
+        "M-B-0501",
+        "M-C-0297"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0026",
+      "part": "A",
+      "correct": true,
+      "keyword": "Trader Joe's",
+      "retrieved": [
+        "M-A-0052",
+        "M-A-0068",
+        "M-A-0053",
+        "M-C-0004",
+        "M-A-0077",
+        "M-A-0127",
+        "M-A-0323",
+        "M-B-0532",
+        "M-A-0246",
+        "M-A-0300"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0027",
+      "part": "A",
+      "correct": true,
+      "keyword": "Trader Joe's",
+      "retrieved": [
+        "M-A-0085",
+        "M-A-0054",
+        "M-A-0055",
+        "M-B-0100",
+        "M-C-0130",
+        "M-A-0450",
+        "M-C-0016",
+        "M-B-0103",
+        "M-A-0341",
+        "M-B-0105"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0028",
+      "part": "A",
+      "correct": true,
+      "keyword": "Trader Joe's",
+      "retrieved": [
+        "M-A-0197",
+        "M-A-0056",
+        "M-A-0057",
+        "M-A-0017",
+        "M-B-0074",
+        "M-C-0089",
+        "M-B-0046",
+        "M-C-0091",
+        "M-B-0556",
+        "M-A-0257"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0029",
+      "part": "A",
+      "correct": true,
+      "keyword": "Trader Joe's",
+      "retrieved": [
+        "M-A-0060",
+        "M-A-0029",
+        "M-B-0590",
+        "M-B-0341",
+        "M-A-0407",
+        "M-A-0432",
+        "M-C-0252",
+        "M-A-0215",
+        "M-A-0165",
+        "M-A-0142"
+      ],
+      "n_superseded": 3
+    },
+    {
+      "id": "TC-A-0030",
+      "part": "A",
+      "correct": true,
+      "keyword": "university fitness center",
+      "retrieved": [
+        "M-A-0061",
+        "M-A-0062",
+        "M-A-0187",
+        "M-B-0121",
+        "M-A-0202",
+        "M-C-0336",
+        "M-B-0470",
+        "M-B-0413",
+        "M-A-0318",
+        "M-C-0111"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0031",
+      "part": "A",
+      "correct": true,
+      "keyword": "Algorithms, 4th Edition by Sedgewick",
+      "retrieved": [
+        "M-A-0064",
+        "M-C-0129",
+        "M-A-0047",
+        "M-A-0074",
+        "M-B-0465",
+        "M-A-0170",
+        "M-A-0230",
+        "M-A-0124",
+        "M-B-0543",
+        "M-A-0365"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0032",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0066",
+        "M-A-0065",
+        "M-A-0350",
+        "M-A-0038",
+        "M-C-0317",
+        "M-B-0190",
+        "M-C-0041",
+        "M-A-0449",
+        "M-A-0361",
+        "M-B-0526"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0033",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0067",
+        "M-A-0069",
+        "M-A-0068",
+        "M-B-0555",
+        "M-C-0234",
+        "M-C-0314",
+        "M-A-0235",
+        "M-A-0357",
+        "M-C-0114",
+        "M-A-0181"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0034",
+      "part": "A",
+      "correct": true,
+      "keyword": "Trader Joe's",
+      "retrieved": [
+        "M-A-0067",
+        "M-A-0070",
+        "M-A-0012",
+        "M-A-0071",
+        "M-C-0281",
+        "M-B-0527",
+        "M-B-0008",
+        "M-B-0568",
+        "M-A-0121",
+        "M-A-0208"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0035",
+      "part": "A",
+      "correct": true,
+      "keyword": "Costco",
+      "retrieved": [
+        "M-A-0073",
+        "M-A-0023",
+        "M-B-0013",
+        "M-B-0165",
+        "M-B-0208",
+        "M-B-0212",
+        "M-A-0292",
+        "M-C-0309",
+        "M-B-0579",
+        "M-B-0560"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0036",
+      "part": "A",
+      "correct": true,
+      "keyword": "Trader Joe's",
+      "retrieved": [
+        "M-A-0074",
+        "M-A-0075",
+        "M-A-0055",
+        "M-A-0422",
+        "M-A-0196",
+        "M-C-0019",
+        "M-B-0580",
+        "M-A-0110",
+        "M-C-0323",
+        "M-C-0263"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0037",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0077",
+        "M-A-0276",
+        "M-C-0003",
+        "M-C-0015",
+        "M-A-0353",
+        "M-C-0071",
+        "M-A-0360",
+        "M-A-0385",
+        "M-B-0517",
+        "M-C-0255"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0038",
+      "part": "A",
+      "correct": true,
+      "keyword": "成都市高新区天府大道中段999号",
+      "retrieved": [
+        "M-A-0079",
+        "M-A-0078",
+        "M-B-0540",
+        "M-B-0493",
+        "M-B-0322",
+        "M-A-0404",
+        "M-C-0216",
+        "M-A-0085",
+        "M-C-0257",
+        "M-A-0341"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0039",
+      "part": "A",
+      "correct": true,
+      "keyword": "Fitness First",
+      "retrieved": [
+        "M-A-0081",
+        "M-A-0080",
+        "M-A-0442",
+        "M-A-0198",
+        "M-A-0227",
+        "M-A-0032",
+        "M-A-0187",
+        "M-C-0328",
+        "M-C-0279",
+        "M-B-0382"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0040",
+      "part": "A",
+      "correct": true,
+      "keyword": "上海市徐汇区漕溪北路88号",
+      "retrieved": [
+        "M-B-0341",
+        "M-A-0083",
+        "M-A-0082",
+        "M-A-0211",
+        "M-C-0092",
+        "M-B-0136",
+        "M-A-0356",
+        "M-A-0160",
+        "M-A-0353",
+        "M-A-0170"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0041",
+      "part": "A",
+      "correct": true,
+      "keyword": "Trader Joe's",
+      "retrieved": [
+        "M-A-0085",
+        "M-A-0197",
+        "M-A-0088",
+        "M-B-0520",
+        "M-C-0221",
+        "M-B-0413",
+        "M-A-0365",
+        "M-B-0132",
+        "M-A-0246",
+        "M-B-0281"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0042",
+      "part": "A",
+      "correct": true,
+      "keyword": "Trader Joe's",
+      "retrieved": [
+        "M-A-0086",
+        "M-A-0075",
+        "M-A-0087",
+        "M-A-0423",
+        "M-B-0099",
+        "M-B-0429",
+        "M-B-0428",
+        "M-A-0406",
+        "M-C-0006",
+        "M-A-0309"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0043",
+      "part": "A",
+      "correct": true,
+      "keyword": "Costco",
+      "retrieved": [
+        "M-A-0441",
+        "M-A-0089",
+        "M-A-0090",
+        "M-B-0524",
+        "M-B-0562",
+        "M-C-0211",
+        "M-A-0269",
+        "M-C-0261",
+        "M-C-0100",
+        "M-B-0183"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0044",
+      "part": "A",
+      "correct": true,
+      "keyword": "Latte Lounge",
+      "retrieved": [
+        "M-A-0092",
+        "M-A-0072",
+        "M-B-0524",
+        "M-B-0257",
+        "M-C-0311",
+        "M-A-0387",
+        "M-B-0342",
+        "M-A-0451",
+        "M-B-0092",
+        "M-B-0090"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0045",
+      "part": "A",
+      "correct": true,
+      "keyword": "GreenGrocers",
+      "retrieved": [
+        "M-A-0094",
+        "M-C-0089",
+        "M-C-0152",
+        "M-A-0276",
+        "M-C-0137",
+        "M-B-0053",
+        "M-B-0469",
+        "M-A-0346",
+        "M-C-0191",
+        "M-B-0291"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0046",
+      "part": "A",
+      "correct": true,
+      "keyword": "Trader Joe's",
+      "retrieved": [
+        "M-A-0014",
+        "M-A-0096",
+        "M-A-0085",
+        "M-A-0135",
+        "M-A-0065",
+        "M-A-0259",
+        "M-B-0396",
+        "M-B-0522",
+        "M-B-0188",
+        "M-B-0173"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0047",
+      "part": "A",
+      "correct": true,
+      "keyword": "456 Oak Avenue, Springfield",
+      "retrieved": [
+        "M-A-0097",
+        "M-A-0098",
+        "M-A-0087",
+        "M-A-0099",
+        "M-B-0550",
+        "M-B-0164",
+        "M-B-0132",
+        "M-C-0052",
+        "M-C-0317",
+        "M-A-0399"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0048",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0101",
+        "M-A-0102",
+        "M-A-0100",
+        "M-A-0009",
+        "M-A-0053",
+        "M-A-0072",
+        "M-B-0387",
+        "M-B-0165",
+        "M-A-0129",
+        "M-B-0529"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0049",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0104",
+        "M-A-0103",
+        "M-B-0581",
+        "M-A-0384",
+        "M-C-0259",
+        "M-A-0150",
+        "M-A-0329",
+        "M-A-0108",
+        "M-C-0205",
+        "M-B-0153"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0050",
+      "part": "A",
+      "correct": true,
+      "keyword": "Costco",
+      "retrieved": [
+        "M-A-0015",
+        "M-A-0448",
+        "M-A-0443",
+        "M-A-0106",
+        "M-B-0019",
+        "M-A-0155",
+        "M-C-0024",
+        "M-A-0042",
+        "M-B-0105",
+        "M-A-0132"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0051",
+      "part": "A",
+      "correct": true,
+      "keyword": "43",
+      "retrieved": [
+        "M-A-0108",
+        "M-A-0109",
+        "M-B-0564",
+        "M-B-0533",
+        "M-C-0019",
+        "M-B-0512",
+        "M-B-0052",
+        "M-B-0099",
+        "M-B-0155",
+        "M-A-0373"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0052",
+      "part": "A",
+      "correct": true,
+      "keyword": "20 mg",
+      "retrieved": [
+        "M-A-0111",
+        "M-A-0112",
+        "M-C-0332",
+        "M-B-0293",
+        "M-B-0182",
+        "M-B-0550",
+        "M-B-0540",
+        "M-A-0447",
+        "M-B-0496",
+        "M-B-0402"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0053",
+      "part": "A",
+      "correct": true,
+      "keyword": "Express Shipping",
+      "retrieved": [
+        "M-A-0113",
+        "M-A-0114",
+        "M-A-0195",
+        "M-A-0212",
+        "M-A-0115",
+        "M-C-0252",
+        "M-B-0513",
+        "M-B-0372",
+        "M-B-0182",
+        "M-A-0164"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0054",
+      "part": "A",
+      "correct": true,
+      "keyword": "WellMed Pharmacy",
+      "retrieved": [
+        "M-A-0116",
+        "M-A-0117",
+        "M-A-0118",
+        "M-A-0165",
+        "M-A-0164",
+        "M-B-0322",
+        "M-B-0542",
+        "M-A-0130",
+        "M-B-0440",
+        "M-B-0539"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0055",
+      "part": "A",
+      "correct": true,
+      "keyword": "130/85 mmHg",
+      "retrieved": [
+        "M-A-0120",
+        "M-A-0119",
+        "M-C-0198",
+        "M-C-0208",
+        "M-A-0121",
+        "M-A-0209",
+        "M-C-0044",
+        "M-A-0334",
+        "M-C-0305",
+        "M-B-0103"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0056",
+      "part": "A",
+      "correct": true,
+      "keyword": "Ibuprofen",
+      "retrieved": [
+        "M-A-0123",
+        "M-A-0122",
+        "M-A-0124",
+        "M-A-0429",
+        "M-A-0086",
+        "M-A-0205",
+        "M-A-0063",
+        "M-B-0371",
+        "M-A-0301",
+        "M-B-0527"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0057",
+      "part": "A",
+      "correct": true,
+      "keyword": "20mg",
+      "retrieved": [
+        "M-A-0126",
+        "M-A-0125",
+        "M-A-0127",
+        "M-A-0351",
+        "M-C-0165",
+        "M-B-0394",
+        "M-A-0338",
+        "M-C-0108",
+        "M-A-0252",
+        "M-B-0105"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0058",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0128",
+        "M-A-0208",
+        "M-A-0129",
+        "M-A-0446",
+        "M-A-0412",
+        "M-A-0130",
+        "M-A-0379",
+        "M-B-0398",
+        "M-B-0582",
+        "M-B-0048"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0059",
+      "part": "A",
+      "correct": true,
+      "keyword": "Sulfa drugs",
+      "retrieved": [
+        "M-A-0131",
+        "M-A-0132",
+        "M-A-0133",
+        "M-C-0184",
+        "M-A-0074",
+        "M-A-0335",
+        "M-A-0076",
+        "M-A-0273",
+        "M-A-0344",
+        "M-B-0155"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0060",
+      "part": "A",
+      "correct": true,
+      "keyword": "Whole Foods",
+      "retrieved": [
+        "M-A-0134",
+        "M-A-0135",
+        "M-A-0136",
+        "M-B-0009",
+        "M-C-0166",
+        "M-B-0456",
+        "M-C-0135",
+        "M-B-0576",
+        "M-A-0181",
+        "M-B-0344"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0061",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0138",
+        "M-A-0244",
+        "M-A-0139",
+        "M-A-0118",
+        "M-A-0190",
+        "M-A-0314",
+        "M-A-0008",
+        "M-A-0058",
+        "M-B-0597",
+        "M-A-0227"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0062",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0142",
+        "M-C-0261",
+        "M-A-0388",
+        "M-B-0486",
+        "M-C-0131",
+        "M-A-0384",
+        "M-B-0163",
+        "M-A-0067",
+        "M-A-0011",
+        "M-C-0029"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0063",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0144",
+        "M-A-0145",
+        "M-A-0312",
+        "M-C-0043",
+        "M-A-0162",
+        "M-B-0587",
+        "M-C-0094",
+        "M-B-0348",
+        "M-B-0391",
+        "M-A-0360"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0064",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0147",
+        "M-A-0219",
+        "M-A-0144",
+        "M-A-0093",
+        "M-C-0121",
+        "M-B-0016",
+        "M-B-0568",
+        "M-B-0445",
+        "M-C-0342",
+        "M-A-0385"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0065",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0150",
+        "M-A-0149",
+        "M-A-0148",
+        "M-B-0087",
+        "M-A-0015",
+        "M-B-0155",
+        "M-C-0345",
+        "M-C-0031",
+        "M-A-0392",
+        "M-A-0360"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0066",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0153",
+        "M-A-0152",
+        "M-A-0151",
+        "M-B-0534",
+        "M-B-0530",
+        "M-A-0357",
+        "M-B-0487",
+        "M-B-0414",
+        "M-B-0155",
+        "M-B-0151"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0067",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0154",
+        "M-A-0155",
+        "M-C-0329",
+        "M-A-0156",
+        "M-A-0406",
+        "M-C-0071",
+        "M-C-0094",
+        "M-B-0126",
+        "M-A-0381",
+        "M-C-0251"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0068",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0158",
+        "M-C-0208",
+        "M-A-0159",
+        "M-B-0133",
+        "M-A-0051",
+        "M-B-0301",
+        "M-B-0444",
+        "M-C-0097",
+        "M-B-0557",
+        "M-A-0226"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0069",
+      "part": "A",
+      "correct": true,
+      "keyword": "45 East Avenue, Apt 302",
+      "retrieved": [
+        "M-A-0160",
+        "M-A-0162",
+        "M-A-0161",
+        "M-A-0417",
+        "M-B-0040",
+        "M-C-0300",
+        "M-A-0204",
+        "M-C-0306",
+        "M-B-0221",
+        "M-B-0066"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0070",
+      "part": "A",
+      "correct": true,
+      "keyword": "130/85 mmHg",
+      "retrieved": [
+        "M-A-0164",
+        "M-A-0163",
+        "M-A-0182",
+        "M-C-0198",
+        "M-C-0238",
+        "M-A-0165",
+        "M-B-0495",
+        "M-C-0289",
+        "M-A-0418",
+        "M-A-0196"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0071",
+      "part": "A",
+      "correct": true,
+      "keyword": "GreenGrocers",
+      "retrieved": [
+        "M-A-0166",
+        "M-A-0167",
+        "M-C-0004",
+        "M-A-0107",
+        "M-B-0081",
+        "M-B-0180",
+        "M-C-0092",
+        "M-B-0152",
+        "M-B-0329",
+        "M-A-0432"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0072",
+      "part": "A",
+      "correct": true,
+      "keyword": "No known drug allergies",
+      "retrieved": [
+        "M-A-0169",
+        "M-A-0168",
+        "M-A-0170",
+        "M-C-0077",
+        "M-B-0138",
+        "M-B-0088",
+        "M-A-0374",
+        "M-A-0349",
+        "M-A-0298",
+        "M-B-0571"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0073",
+      "part": "A",
+      "correct": true,
+      "keyword": "上海市浦东新区世纪大道2000号",
+      "retrieved": [
+        "M-A-0172",
+        "M-A-0171",
+        "M-A-0173",
+        "M-A-0446",
+        "M-A-0316",
+        "M-A-0414",
+        "M-A-0125",
+        "M-A-0207",
+        "M-B-0132",
+        "M-A-0080"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0074",
+      "part": "A",
+      "correct": true,
+      "keyword": "10mg",
+      "retrieved": [
+        "M-A-0175",
+        "M-A-0174",
+        "M-A-0176",
+        "M-B-0499",
+        "M-A-0048",
+        "M-B-0144",
+        "M-C-0341",
+        "M-A-0028",
+        "M-A-0375",
+        "M-A-0233"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0075",
+      "part": "A",
+      "correct": true,
+      "keyword": "Amoxicillin 500mg",
+      "retrieved": [
+        "M-A-0177",
+        "M-A-0178",
+        "M-A-0221",
+        "M-A-0123",
+        "M-B-0452",
+        "M-A-0417",
+        "M-B-0416",
+        "M-B-0147",
+        "M-B-0110",
+        "M-B-0376"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0076",
+      "part": "A",
+      "correct": true,
+      "keyword": "100mg",
+      "retrieved": [
+        "M-A-0179",
+        "M-A-0180",
+        "M-A-0181",
+        "M-A-0154",
+        "M-A-0370",
+        "M-B-0178",
+        "M-B-0586",
+        "M-B-0194",
+        "M-A-0429",
+        "M-C-0109"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0077",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0184",
+        "M-A-0182",
+        "M-A-0183",
+        "M-A-0007",
+        "M-A-0103",
+        "M-B-0503",
+        "M-C-0187",
+        "M-B-0158",
+        "M-C-0066",
+        "M-B-0448"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0078",
+      "part": "A",
+      "correct": true,
+      "keyword": "Costco",
+      "retrieved": [
+        "M-A-0185",
+        "M-A-0186",
+        "M-A-0187",
+        "M-B-0530",
+        "M-C-0174",
+        "M-B-0121",
+        "M-C-0171",
+        "M-C-0139",
+        "M-A-0414",
+        "M-A-0203"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0079",
+      "part": "A",
+      "correct": true,
+      "keyword": "125/80 mmHg",
+      "retrieved": [
+        "M-A-0188",
+        "M-A-0189",
+        "M-A-0190",
+        "M-A-0222",
+        "M-A-0122",
+        "M-A-0340",
+        "M-A-0303",
+        "M-B-0304",
+        "M-B-0345",
+        "M-B-0394"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0080",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0192",
+        "M-A-0191",
+        "M-A-0193",
+        "M-C-0238",
+        "M-A-0177",
+        "M-C-0073",
+        "M-C-0183",
+        "M-A-0104",
+        "M-B-0585",
+        "M-B-0580"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0081",
+      "part": "A",
+      "correct": true,
+      "keyword": "Whole Foods",
+      "retrieved": [
+        "M-A-0194",
+        "M-A-0195",
+        "M-A-0107",
+        "M-A-0196",
+        "M-A-0426",
+        "M-C-0069",
+        "M-B-0417",
+        "M-B-0142",
+        "M-A-0414",
+        "M-C-0188"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0082",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0441",
+        "M-A-0197",
+        "M-A-0060",
+        "M-A-0198",
+        "M-A-0087",
+        "M-A-0423",
+        "M-A-0199",
+        "M-A-0397",
+        "M-A-0282",
+        "M-C-0041"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0083",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0200",
+        "M-A-0202",
+        "M-C-0064",
+        "M-B-0442",
+        "M-A-0339",
+        "M-C-0011",
+        "M-A-0173",
+        "M-C-0137",
+        "M-C-0089",
+        "M-B-0520"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0084",
+      "part": "A",
+      "correct": true,
+      "keyword": "120/80 mmHg",
+      "retrieved": [
+        "M-A-0203",
+        "M-A-0204",
+        "M-A-0209",
+        "M-B-0315",
+        "M-B-0475",
+        "M-C-0065",
+        "M-B-0458",
+        "M-A-0303",
+        "M-B-0401",
+        "M-B-0064"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0085",
+      "part": "A",
+      "correct": true,
+      "keyword": "456 Oak Avenue, Springfield",
+      "retrieved": [
+        "M-A-0205",
+        "M-A-0206",
+        "M-A-0369",
+        "M-A-0106",
+        "M-A-0194",
+        "M-A-0207",
+        "M-B-0542",
+        "M-A-0062",
+        "M-C-0108",
+        "M-C-0072"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0086",
+      "part": "A",
+      "correct": true,
+      "keyword": "cefuroxime 250mg twice daily",
+      "retrieved": [
+        "M-A-0208",
+        "M-A-0209",
+        "M-A-0210",
+        "M-C-0214",
+        "M-A-0168",
+        "M-A-0021",
+        "M-B-0488",
+        "M-A-0187",
+        "M-A-0115",
+        "M-A-0206"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0087",
+      "part": "A",
+      "correct": true,
+      "keyword": "Costco",
+      "retrieved": [
+        "M-A-0052",
+        "M-A-0134",
+        "M-A-0212",
+        "M-A-0213",
+        "M-B-0572",
+        "M-B-0592",
+        "M-B-0589",
+        "M-A-0362",
+        "M-B-0150",
+        "M-B-0416"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0088",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0215",
+        "M-A-0214",
+        "M-A-0110",
+        "M-A-0216",
+        "M-B-0453",
+        "M-C-0038",
+        "M-A-0240",
+        "M-C-0279",
+        "M-A-0255",
+        "M-C-0334"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0089",
+      "part": "A",
+      "correct": true,
+      "keyword": "Metformin 750mg daily",
+      "retrieved": [
+        "M-A-0217",
+        "M-A-0218",
+        "M-A-0219",
+        "M-A-0194",
+        "M-A-0086",
+        "M-B-0129",
+        "M-B-0563",
+        "M-C-0274",
+        "M-B-0008",
+        "M-A-0223"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0090",
+      "part": "A",
+      "correct": true,
+      "keyword": "20mg",
+      "retrieved": [
+        "M-A-0221",
+        "M-A-0123",
+        "M-C-0014",
+        "M-A-0314",
+        "M-A-0222",
+        "M-A-0101",
+        "M-B-0508",
+        "M-B-0083",
+        "M-A-0105",
+        "M-C-0245"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0091",
+      "part": "A",
+      "correct": true,
+      "keyword": "Wednesday afternoon at 2pm",
+      "retrieved": [
+        "M-A-0224",
+        "M-B-0444",
+        "M-B-0500",
+        "M-B-0557",
+        "M-A-0225",
+        "M-B-0143",
+        "M-B-0513",
+        "M-A-0271",
+        "M-B-0269",
+        "M-B-0479"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0092",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0227",
+        "M-A-0286",
+        "M-A-0236",
+        "M-B-0465",
+        "M-B-0504",
+        "M-A-0415",
+        "M-B-0562",
+        "M-B-0375",
+        "M-C-0108",
+        "M-B-0577"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0093",
+      "part": "A",
+      "correct": true,
+      "keyword": "Thursday 6pm",
+      "retrieved": [
+        "M-C-0234",
+        "M-A-0229",
+        "M-A-0259",
+        "M-B-0031",
+        "M-B-0422",
+        "M-B-0510",
+        "M-B-0546",
+        "M-A-0018",
+        "M-B-0567",
+        "M-A-0166"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0094",
+      "part": "A",
+      "correct": true,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0231",
+        "M-B-0005",
+        "M-B-0357",
+        "M-A-0063",
+        "M-A-0092",
+        "M-B-0489",
+        "M-A-0164",
+        "M-C-0130",
+        "M-C-0087",
+        "M-A-0142"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0095",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0233",
+        "M-A-0241",
+        "M-B-0443",
+        "M-C-0109",
+        "M-A-0281",
+        "M-C-0125",
+        "M-A-0085",
+        "M-A-0037",
+        "M-A-0330",
+        "M-C-0292"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0096",
+      "part": "A",
+      "correct": true,
+      "keyword": "Thursday 9am in Hall C",
+      "retrieved": [
+        "M-A-0237",
+        "M-A-0236",
+        "M-C-0230",
+        "M-B-0359",
+        "M-A-0298",
+        "M-B-0375",
+        "M-B-0403",
+        "M-C-0318",
+        "M-B-0322",
+        "M-B-0239"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0097",
+      "part": "A",
+      "correct": true,
+      "keyword": "Sunday at 8am",
+      "retrieved": [
+        "M-A-0239",
+        "M-A-0363",
+        "M-C-0153",
+        "M-B-0194",
+        "M-B-0410",
+        "M-A-0090",
+        "M-C-0074",
+        "M-A-0304",
+        "M-A-0167",
+        "M-B-0052"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0098",
+      "part": "A",
+      "correct": true,
+      "keyword": "October 18",
+      "retrieved": [
+        "M-A-0241",
+        "M-A-0242",
+        "M-B-0508",
+        "M-C-0176",
+        "M-B-0269",
+        "M-C-0335",
+        "M-B-0359",
+        "M-B-0141",
+        "M-B-0115",
+        "M-C-0338"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0099",
+      "part": "A",
+      "correct": true,
+      "keyword": "Tuesday at 9am",
+      "retrieved": [
+        "M-A-0244",
+        "M-A-0245",
+        "M-C-0217",
+        "M-B-0502",
+        "M-A-0374",
+        "M-B-0133",
+        "M-A-0402",
+        "M-C-0020",
+        "M-A-0448",
+        "M-B-0517"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0100",
+      "part": "A",
+      "correct": true,
+      "keyword": "1pm",
+      "retrieved": [
+        "M-A-0247",
+        "M-A-0248",
+        "M-A-0362",
+        "M-B-0011",
+        "M-B-0042",
+        "M-C-0221",
+        "M-B-0552",
+        "M-A-0140",
+        "M-B-0557",
+        "M-A-0035"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0101",
+      "part": "A",
+      "correct": true,
+      "keyword": "December 20th, 10am",
+      "retrieved": [
+        "M-A-0250",
+        "M-A-0251",
+        "M-A-0436",
+        "M-B-0552",
+        "M-C-0321",
+        "M-B-0090",
+        "M-A-0192",
+        "M-A-0298",
+        "M-A-0354",
+        "M-A-0333"
+      ],
+      "n_superseded": 3
+    },
+    {
+      "id": "TC-A-0102",
+      "part": "A",
+      "correct": true,
+      "keyword": "October 25th",
+      "retrieved": [
+        "M-A-0253",
+        "M-A-0252",
+        "M-A-0254",
+        "M-B-0210",
+        "M-A-0434",
+        "M-B-0457",
+        "M-A-0181",
+        "M-B-0176",
+        "M-A-0280",
+        "M-C-0022"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0103",
+      "part": "A",
+      "correct": true,
+      "keyword": "Sunday at 8am",
+      "retrieved": [
+        "M-A-0256",
+        "M-A-0255",
+        "M-B-0187",
+        "M-B-0349",
+        "M-B-0033",
+        "M-C-0132",
+        "M-C-0091",
+        "M-C-0121",
+        "M-B-0486",
+        "M-C-0067"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0104",
+      "part": "A",
+      "correct": true,
+      "keyword": "June 17th, 10am",
+      "retrieved": [
+        "M-A-0258",
+        "M-B-0573",
+        "M-A-0259",
+        "M-B-0464",
+        "M-B-0503",
+        "M-B-0148",
+        "M-A-0198",
+        "M-A-0167",
+        "M-B-0411",
+        "M-B-0575"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0105",
+      "part": "A",
+      "correct": true,
+      "keyword": "Friday 1pm Cafe Delight",
+      "retrieved": [
+        "M-A-0261",
+        "M-A-0262",
+        "M-A-0391",
+        "M-B-0126",
+        "M-B-0192",
+        "M-B-0476",
+        "M-B-0493",
+        "M-B-0315",
+        "M-C-0344",
+        "M-B-0226"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0106",
+      "part": "A",
+      "correct": true,
+      "keyword": "December 8th at 9am",
+      "retrieved": [
+        "M-A-0264",
+        "M-A-0265",
+        "M-B-0124",
+        "M-B-0391",
+        "M-B-0525",
+        "M-B-0004",
+        "M-B-0558",
+        "M-A-0286",
+        "M-A-0024",
+        "M-A-0297"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0107",
+      "part": "A",
+      "correct": true,
+      "keyword": "4pm",
+      "retrieved": [
+        "M-A-0267",
+        "M-C-0050",
+        "M-B-0563",
+        "M-B-0109",
+        "M-C-0294",
+        "M-A-0038",
+        "M-C-0250",
+        "M-B-0386",
+        "M-A-0337",
+        "M-A-0425"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0108",
+      "part": "A",
+      "correct": true,
+      "keyword": "Friday at 1pm at Green Bistro",
+      "retrieved": [
+        "M-A-0269",
+        "M-A-0234",
+        "M-A-0240",
+        "M-A-0284",
+        "M-A-0286",
+        "M-A-0270",
+        "M-B-0134",
+        "M-A-0037",
+        "M-B-0148",
+        "M-C-0031"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0109",
+      "part": "A",
+      "correct": true,
+      "keyword": "Sunday at 5pm",
+      "retrieved": [
+        "M-A-0272",
+        "M-A-0273",
+        "M-A-0265",
+        "M-A-0232",
+        "M-C-0119",
+        "M-B-0159",
+        "M-B-0193",
+        "M-A-0220",
+        "M-C-0130",
+        "M-A-0036"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0110",
+      "part": "A",
+      "correct": true,
+      "keyword": "Thursday 7pm",
+      "retrieved": [
+        "M-A-0275",
+        "M-A-0231",
+        "M-B-0004",
+        "M-A-0276",
+        "M-C-0017",
+        "M-B-0551",
+        "M-B-0542",
+        "M-B-0485",
+        "M-B-0257",
+        "M-C-0176"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0111",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0278",
+        "M-A-0277",
+        "M-A-0279",
+        "M-B-0427",
+        "M-B-0569",
+        "M-C-0052",
+        "M-B-0341",
+        "M-A-0328",
+        "M-B-0170",
+        "M-C-0298"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0112",
+      "part": "A",
+      "correct": true,
+      "keyword": "2pm",
+      "retrieved": [
+        "M-A-0281",
+        "M-B-0165",
+        "M-B-0096",
+        "M-A-0417",
+        "M-B-0425",
+        "M-B-0551",
+        "M-C-0084",
+        "M-B-0365",
+        "M-B-0084",
+        "M-A-0132"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0113",
+      "part": "A",
+      "correct": true,
+      "keyword": "Saturday 6pm",
+      "retrieved": [
+        "M-A-0283",
+        "M-A-0284",
+        "M-A-0038",
+        "M-B-0131",
+        "M-C-0210",
+        "M-C-0007",
+        "M-A-0149",
+        "M-A-0433",
+        "M-A-0418",
+        "M-B-0568"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0114",
+      "part": "A",
+      "correct": true,
+      "keyword": "Saturday at 6pm",
+      "retrieved": [
+        "M-A-0286",
+        "M-B-0518",
+        "M-B-0522",
+        "M-B-0082",
+        "M-A-0287",
+        "M-A-0067",
+        "M-A-0084",
+        "M-A-0444",
+        "M-C-0113",
+        "M-B-0091"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0115",
+      "part": "A",
+      "correct": true,
+      "keyword": "Saturday at 6pm",
+      "retrieved": [
+        "M-A-0286",
+        "M-A-0289",
+        "M-A-0229",
+        "M-B-0503",
+        "M-B-0404",
+        "M-A-0290",
+        "M-B-0527",
+        "M-C-0201",
+        "M-B-0578",
+        "M-C-0068"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0116",
+      "part": "A",
+      "correct": true,
+      "keyword": "1:00pm",
+      "retrieved": [
+        "M-A-0292",
+        "M-A-0293",
+        "M-B-0211",
+        "M-A-0084",
+        "M-C-0086",
+        "M-B-0379",
+        "M-C-0218",
+        "M-B-0447",
+        "M-B-0043",
+        "M-B-0281"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0117",
+      "part": "A",
+      "correct": true,
+      "keyword": "October 20th",
+      "retrieved": [
+        "M-A-0295",
+        "M-A-0296",
+        "M-B-0588",
+        "M-A-0226",
+        "M-B-0202",
+        "M-B-0410",
+        "M-B-0426",
+        "M-B-0509",
+        "M-A-0077",
+        "M-C-0333"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0118",
+      "part": "A",
+      "correct": true,
+      "keyword": "Friday at 1pm",
+      "retrieved": [
+        "M-A-0298",
+        "M-A-0396",
+        "M-B-0145",
+        "M-B-0003",
+        "M-B-0266",
+        "M-A-0075",
+        "M-B-0394",
+        "M-C-0281",
+        "M-A-0331",
+        "M-B-0169"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0119",
+      "part": "A",
+      "correct": true,
+      "keyword": "Friday at 4pm",
+      "retrieved": [
+        "M-A-0300",
+        "M-A-0301",
+        "M-A-0250",
+        "M-B-0128",
+        "M-C-0153",
+        "M-C-0097",
+        "M-B-0531",
+        "M-B-0441",
+        "M-B-0092",
+        "M-B-0347"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0120",
+      "part": "A",
+      "correct": true,
+      "keyword": "October 20th at 10am",
+      "retrieved": [
+        "M-A-0303",
+        "M-B-0172",
+        "M-A-0449",
+        "M-B-0509",
+        "M-C-0188",
+        "M-A-0215",
+        "M-B-0163",
+        "M-B-0306",
+        "M-B-0418",
+        "M-B-0178"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0121",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0305",
+        "M-A-0306",
+        "M-A-0335",
+        "M-A-0301",
+        "M-B-0463",
+        "M-A-0280"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0122",
+      "part": "A",
+      "correct": true,
+      "keyword": "john.doe@email.com",
+      "retrieved": [
+        "M-A-0307",
+        "M-A-0309",
+        "M-A-0329",
+        "M-A-0047",
+        "M-A-0443",
+        "M-A-0018",
+        "M-B-0597",
+        "M-B-0053",
+        "M-A-0206",
+        "M-B-0088"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0123",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0310",
+        "M-A-0311",
+        "M-A-0004",
+        "M-A-0176",
+        "M-A-0392",
+        "M-B-0594",
+        "M-C-0299",
+        "M-B-0590",
+        "M-C-0311",
+        "M-C-0314"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0124",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0313",
+        "M-A-0312",
+        "M-A-0314",
+        "M-A-0324",
+        "M-A-0424",
+        "M-B-0147",
+        "M-A-0139",
+        "M-A-0271",
+        "M-B-0531",
+        "M-B-0446"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0125",
+      "part": "A",
+      "correct": true,
+      "keyword": "GYM67890",
+      "retrieved": [
+        "M-A-0316",
+        "M-A-0317",
+        "M-A-0023",
+        "M-B-0083",
+        "M-C-0251",
+        "M-C-0309",
+        "M-A-0250",
+        "M-A-0190",
+        "M-B-0049",
+        "M-A-0383"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0126",
+      "part": "A",
+      "correct": true,
+      "keyword": "tom.smith2023@example.com",
+      "retrieved": [
+        "M-A-0319",
+        "M-A-0320",
+        "M-A-0317",
+        "M-A-0101",
+        "M-A-0095",
+        "M-A-0044",
+        "M-A-0434",
+        "M-A-0140",
+        "M-A-0433",
+        "M-A-0228"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0127",
+      "part": "A",
+      "correct": true,
+      "keyword": "john_doe456@example.com",
+      "retrieved": [
+        "M-A-0322",
+        "M-A-0323",
+        "M-A-0198",
+        "M-B-0071",
+        "M-C-0330",
+        "M-C-0284",
+        "M-C-0319",
+        "M-C-0102"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0128",
+      "part": "A",
+      "correct": true,
+      "keyword": "456 Oak Avenue",
+      "retrieved": [
+        "M-A-0325",
+        "M-A-0326",
+        "M-A-0334",
+        "M-A-0319",
+        "M-A-0067",
+        "M-A-0040",
+        "M-A-0282",
+        "M-C-0273",
+        "M-C-0047"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0129",
+      "part": "A",
+      "correct": true,
+      "keyword": "Brew Haven",
+      "retrieved": [
+        "M-A-0328",
+        "M-A-0329",
+        "M-A-0417",
+        "M-A-0439",
+        "M-A-0260",
+        "M-A-0311",
+        "M-C-0344",
+        "M-C-0075",
+        "M-A-0215",
+        "M-B-0105"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0130",
+      "part": "A",
+      "correct": true,
+      "keyword": "204",
+      "retrieved": [
+        "M-A-0331",
+        "M-A-0332",
+        "M-A-0104",
+        "M-A-0070",
+        "M-A-0013",
+        "M-A-0225",
+        "M-B-0520",
+        "M-C-0324",
+        "M-A-0270",
+        "M-B-0035"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0131",
+      "part": "A",
+      "correct": true,
+      "keyword": "john.updated@example.com",
+      "retrieved": [
+        "M-A-0334",
+        "M-A-0335",
+        "M-A-0382",
+        "M-A-0329",
+        "M-C-0308",
+        "M-C-0139",
+        "M-A-0291",
+        "M-A-0294",
+        "M-A-0179",
+        "M-A-0034"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0132",
+      "part": "A",
+      "correct": true,
+      "keyword": "456 Oak Avenue",
+      "retrieved": [
+        "M-A-0337",
+        "M-A-0338",
+        "M-A-0051",
+        "M-A-0047",
+        "M-A-0397",
+        "M-A-0111",
+        "M-A-0152",
+        "M-A-0209",
+        "M-A-0140"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0133",
+      "part": "A",
+      "correct": true,
+      "keyword": "7856",
+      "retrieved": [
+        "M-A-0340",
+        "M-A-0341",
+        "M-A-0354",
+        "M-C-0280",
+        "M-B-0170",
+        "M-A-0434",
+        "M-C-0331",
+        "M-B-0526",
+        "M-B-0470"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0134",
+      "part": "A",
+      "correct": true,
+      "keyword": "52 Maple Street, Apt 3B",
+      "retrieved": [
+        "M-A-0342",
+        "M-A-0343",
+        "M-A-0344",
+        "M-A-0323",
+        "M-C-0003",
+        "M-A-0363",
+        "M-A-0044",
+        "M-B-0073",
+        "M-B-0537",
+        "M-A-0025"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0135",
+      "part": "A",
+      "correct": true,
+      "keyword": "XYZ-5678",
+      "retrieved": [
+        "M-A-0346",
+        "M-A-0347",
+        "M-A-0310",
+        "M-A-0369",
+        "M-A-0427",
+        "M-A-0390",
+        "M-A-0259",
+        "M-C-0006"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0136",
+      "part": "A",
+      "correct": true,
+      "keyword": "john.doe789@example.com",
+      "retrieved": [
+        "M-A-0349",
+        "M-A-0350",
+        "M-A-0101",
+        "M-B-0475",
+        "M-A-0054",
+        "M-A-0116",
+        "M-A-0291",
+        "M-A-0412",
+        "M-C-0187",
+        "M-B-0105"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0137",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0351",
+        "M-A-0352",
+        "M-A-0153",
+        "M-C-0117",
+        "M-B-0594",
+        "M-C-0092",
+        "M-A-0113",
+        "M-C-0058",
+        "M-A-0183",
+        "M-A-0250"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0138",
+      "part": "A",
+      "correct": true,
+      "keyword": "mike.jones99@example.com",
+      "retrieved": [
+        "M-A-0353",
+        "M-A-0354",
+        "M-A-0355",
+        "M-A-0320",
+        "M-B-0170",
+        "M-B-0003",
+        "M-A-0036",
+        "M-A-0417",
+        "M-A-0251",
+        "M-A-0364"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0139",
+      "part": "A",
+      "correct": true,
+      "keyword": "john.updated@example.com",
+      "retrieved": [
+        "M-A-0357",
+        "M-A-0358",
+        "M-A-0048",
+        "M-A-0380",
+        "M-A-0152",
+        "M-A-0050",
+        "M-B-0593",
+        "M-B-0534",
+        "M-A-0119",
+        "M-B-0448"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0140",
+      "part": "A",
+      "correct": true,
+      "keyword": "zhangwei_new2023",
+      "retrieved": [
+        "M-A-0361",
+        "M-A-0360",
+        "M-B-0039",
+        "M-C-0211",
+        "M-A-0167",
+        "M-C-0205",
+        "M-C-0110",
+        "M-C-0330",
+        "M-A-0380",
+        "M-A-0259"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0141",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0363",
+        "M-A-0362",
+        "M-A-0364",
+        "M-A-0127",
+        "M-B-0129",
+        "M-A-0062",
+        "M-A-0160",
+        "M-A-0091",
+        "M-A-0012",
+        "M-C-0299"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0142",
+      "part": "A",
+      "correct": true,
+      "keyword": "555-987-6543",
+      "retrieved": [
+        "M-A-0366",
+        "M-A-0367",
+        "M-A-0343",
+        "M-A-0363",
+        "M-B-0477",
+        "M-B-0112",
+        "M-A-0104",
+        "M-A-0202",
+        "M-A-0283",
+        "M-B-0417"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0143",
+      "part": "A",
+      "correct": true,
+      "keyword": "555-987-6543",
+      "retrieved": [
+        "M-A-0369",
+        "M-A-0370",
+        "M-A-0367",
+        "M-B-0164",
+        "M-B-0112",
+        "M-A-0277",
+        "M-A-0450",
+        "M-A-0269",
+        "M-C-0202",
+        "M-A-0414"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0144",
+      "part": "A",
+      "correct": true,
+      "keyword": "emma.new@example.com",
+      "retrieved": [
+        "M-A-0372",
+        "M-A-0373",
+        "M-A-0370",
+        "M-A-0416",
+        "M-A-0346",
+        "M-A-0029",
+        "M-A-0019",
+        "M-C-0135",
+        "M-C-0096",
+        "M-B-0550"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0145",
+      "part": "A",
+      "correct": true,
+      "keyword": "Day 130",
+      "retrieved": [
+        "M-A-0374",
+        "M-A-0375",
+        "M-A-0376",
+        "M-A-0308",
+        "M-B-0417",
+        "M-B-0520",
+        "M-B-0405",
+        "M-A-0147",
+        "M-A-0015",
+        "M-A-0373"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0146",
+      "part": "A",
+      "correct": true,
+      "keyword": "Blue Bottle",
+      "retrieved": [
+        "M-A-0378",
+        "M-A-0379",
+        "M-B-0535",
+        "M-C-0307",
+        "M-B-0553",
+        "M-B-0357",
+        "M-C-0123",
+        "M-A-0317",
+        "M-C-0147",
+        "M-A-0321"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0147",
+      "part": "A",
+      "correct": true,
+      "keyword": "San Francisco",
+      "retrieved": [
+        "M-A-0380",
+        "M-A-0382",
+        "M-C-0019",
+        "M-C-0324",
+        "M-B-0231",
+        "M-C-0139",
+        "M-C-0191",
+        "M-A-0223",
+        "M-C-0206",
+        "M-B-0009"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0148",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0385",
+        "M-C-0334",
+        "M-A-0037",
+        "M-A-0282",
+        "M-C-0306",
+        "M-B-0018",
+        "M-A-0215"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0149",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0388",
+        "M-A-0387",
+        "M-A-0386",
+        "M-C-0072",
+        "M-B-0475",
+        "M-B-0528",
+        "M-A-0003",
+        "M-B-0358",
+        "M-C-0213",
+        "M-B-0221"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0150",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0418",
+        "M-A-0391",
+        "M-A-0411",
+        "M-A-0092",
+        "M-B-0523",
+        "M-A-0173",
+        "M-B-0589",
+        "M-B-0440",
+        "M-C-0262"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0151",
+      "part": "A",
+      "correct": true,
+      "keyword": "MarketPlace",
+      "retrieved": [
+        "M-A-0394",
+        "M-B-0567",
+        "M-B-0410",
+        "M-A-0363",
+        "M-B-0341",
+        "M-A-0273",
+        "M-C-0220",
+        "M-A-0256",
+        "M-B-0466",
+        "M-C-0041"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0152",
+      "part": "A",
+      "correct": true,
+      "keyword": "Espresso Haven",
+      "retrieved": [
+        "M-A-0397",
+        "M-A-0395",
+        "M-A-0396",
+        "M-A-0333",
+        "M-A-0429",
+        "M-A-0350",
+        "M-A-0332",
+        "M-B-0147",
+        "M-A-0451",
+        "M-C-0165"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0153",
+      "part": "A",
+      "correct": true,
+      "keyword": "15mg",
+      "retrieved": [
+        "M-A-0400",
+        "M-C-0266",
+        "M-A-0131",
+        "M-B-0376",
+        "M-B-0141",
+        "M-C-0211",
+        "M-A-0426",
+        "M-C-0100",
+        "M-A-0161",
+        "M-B-0100"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0154",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0173",
+        "M-B-0549",
+        "M-C-0276",
+        "M-A-0033",
+        "M-A-0164",
+        "M-B-0003",
+        "M-A-0442",
+        "M-A-0448",
+        "M-A-0182",
+        "M-C-0232"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0155",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0406",
+        "M-A-0405",
+        "M-C-0068",
+        "M-C-0192",
+        "M-C-0251",
+        "M-C-0281",
+        "M-C-0209",
+        "M-C-0297",
+        "M-A-0229",
+        "M-C-0263"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0156",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0409",
+        "M-C-0006",
+        "M-B-0490",
+        "M-B-0507",
+        "M-B-0019",
+        "M-A-0236",
+        "M-A-0304",
+        "M-A-0098",
+        "M-C-0198"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0157",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0412",
+        "M-A-0031",
+        "M-A-0029",
+        "M-B-0231",
+        "M-B-0123",
+        "M-A-0208",
+        "M-A-0325",
+        "M-C-0259",
+        "M-A-0246",
+        "M-A-0111"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0158",
+      "part": "A",
+      "correct": true,
+      "keyword": "Calculus Mastery by Lee",
+      "retrieved": [
+        "M-A-0415",
+        "M-C-0083",
+        "M-B-0522",
+        "M-C-0053",
+        "M-B-0596",
+        "M-B-0495",
+        "M-B-0545",
+        "M-B-0166",
+        "M-B-0205",
+        "M-A-0393"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0159",
+      "part": "A",
+      "correct": true,
+      "keyword": "Whole Foods",
+      "retrieved": [
+        "M-A-0418",
+        "M-A-0441",
+        "M-A-0195",
+        "M-A-0397",
+        "M-A-0127",
+        "M-B-0562",
+        "M-B-0572",
+        "M-C-0008",
+        "M-B-0061",
+        "M-B-0170"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0160",
+      "part": "A",
+      "correct": true,
+      "keyword": "Conceptual Physics by Hewitt",
+      "retrieved": [
+        "M-A-0421",
+        "M-C-0287",
+        "M-A-0257",
+        "M-B-0208",
+        "M-A-0110",
+        "M-B-0358",
+        "M-B-0047",
+        "M-A-0190"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0161",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0424",
+        "M-A-0423",
+        "M-C-0280",
+        "M-A-0092",
+        "M-B-0019",
+        "M-B-0577",
+        "M-B-0557",
+        "M-B-0565",
+        "M-A-0276",
+        "M-C-0225"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0162",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0425",
+        "M-A-0427",
+        "M-A-0426",
+        "M-A-0010",
+        "M-A-0195",
+        "M-A-0053",
+        "M-B-0429",
+        "M-A-0324",
+        "M-C-0257",
+        "M-B-0177"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0163",
+      "part": "A",
+      "correct": true,
+      "keyword": "video lessons",
+      "retrieved": [
+        "M-A-0430",
+        "M-B-0577",
+        "M-A-0004",
+        "M-B-0346",
+        "M-A-0249",
+        "M-C-0153",
+        "M-C-0320",
+        "M-B-0307",
+        "M-C-0315",
+        "M-B-0505"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0164",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0433",
+        "M-A-0432",
+        "M-A-0431",
+        "M-A-0406",
+        "M-B-0566",
+        "M-A-0421",
+        "M-B-0488",
+        "M-B-0137",
+        "M-A-0410",
+        "M-A-0038"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0165",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0434",
+        "M-A-0436",
+        "M-A-0435",
+        "M-B-0552",
+        "M-B-0528",
+        "M-C-0291",
+        "M-C-0340",
+        "M-C-0341",
+        "M-A-0176",
+        "M-A-0431"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-A-0166",
+      "part": "A",
+      "correct": true,
+      "keyword": "GreenGrocers",
+      "retrieved": [
+        "M-A-0437",
+        "M-A-0439",
+        "M-A-0429",
+        "M-B-0094",
+        "M-C-0022",
+        "M-B-0554",
+        "M-B-0580",
+        "M-A-0161",
+        "M-A-0174",
+        "M-A-0292"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-A-0167",
+      "part": "A",
+      "correct": true,
+      "keyword": "Whole Foods",
+      "retrieved": [
+        "M-A-0442",
+        "M-A-0113",
+        "M-B-0590",
+        "M-B-0052",
+        "M-A-0273",
+        "M-A-0221",
+        "M-A-0334",
+        "M-A-0384",
+        "M-A-0277",
+        "M-A-0266"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0168",
+      "part": "A",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0445",
+        "M-A-0011",
+        "M-B-0530",
+        "M-A-0008",
+        "M-A-0066",
+        "M-A-0169",
+        "M-C-0145",
+        "M-A-0131",
+        "M-B-0189",
+        "M-B-0138"
+      ],
+      "n_superseded": 3
+    },
+    {
+      "id": "TC-A-0169",
+      "part": "A",
+      "correct": true,
+      "keyword": "Trader Joe's",
+      "retrieved": [
+        "M-A-0448",
+        "M-B-0591",
+        "M-B-0120",
+        "M-B-0577",
+        "M-C-0341",
+        "M-A-0263",
+        "M-B-0486"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-A-0170",
+      "part": "A",
+      "correct": true,
+      "keyword": "Campbell Biology, 11th Edition",
+      "retrieved": [
+        "M-A-0451",
+        "M-A-0376",
+        "M-A-0441",
+        "M-C-0276",
+        "M-A-0033",
+        "M-A-0283",
+        "M-A-0080",
+        "M-B-0180",
+        "M-A-0341",
+        "M-C-0222"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-B-0001",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-A-0196",
+        "M-A-0013",
+        "M-B-0150",
+        "M-A-0100",
+        "M-B-0363",
+        "M-B-0208",
+        "M-B-0579",
+        "M-C-0053",
+        "M-C-0047"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0002",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0004",
+        "M-B-0005",
+        "M-B-0060",
+        "M-B-0092",
+        "M-B-0566",
+        "M-A-0167",
+        "M-A-0321",
+        "M-A-0263",
+        "M-A-0420",
+        "M-A-0388"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0003",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0180",
+        "M-B-0008",
+        "M-A-0091",
+        "M-B-0577",
+        "M-A-0405",
+        "M-B-0507",
+        "M-B-0112",
+        "M-A-0210",
+        "M-B-0426"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0004",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0010",
+        "M-A-0117",
+        "M-A-0283",
+        "M-A-0250",
+        "M-A-0126",
+        "M-B-0147",
+        "M-A-0374"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0005",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0228",
+        "M-A-0003",
+        "M-B-0414",
+        "M-C-0198",
+        "M-A-0324",
+        "M-C-0303",
+        "M-A-0400",
+        "M-A-0208"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0006",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0055",
+        "M-B-0016",
+        "M-C-0187",
+        "M-B-0410",
+        "M-B-0071",
+        "M-B-0213",
+        "M-C-0112",
+        "M-A-0222",
+        "M-C-0131",
+        "M-C-0139"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0007",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0059",
+        "M-B-0019",
+        "M-B-0018",
+        "M-C-0095",
+        "M-B-0080",
+        "M-A-0041",
+        "M-B-0237",
+        "M-B-0089",
+        "M-A-0403",
+        "M-C-0042"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0008",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0021",
+        "M-B-0508",
+        "M-B-0171",
+        "M-A-0257",
+        "M-A-0437",
+        "M-A-0290",
+        "M-C-0190",
+        "M-B-0464",
+        "M-A-0133",
+        "M-A-0184"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0009",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0064",
+        "M-A-0283",
+        "M-B-0013",
+        "M-B-0024",
+        "M-B-0023",
+        "M-A-0010",
+        "M-C-0305",
+        "M-B-0092",
+        "M-B-0577",
+        "M-C-0241"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0010",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0027",
+        "M-B-0063",
+        "M-A-0041",
+        "M-A-0059",
+        "M-B-0514",
+        "M-A-0376",
+        "M-C-0259",
+        "M-B-0498"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0011",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-A-0155",
+        "M-B-0023",
+        "M-B-0487",
+        "M-A-0299",
+        "M-A-0126",
+        "M-C-0006",
+        "M-A-0107",
+        "M-A-0214",
+        "M-C-0238",
+        "M-C-0239"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0012",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0032",
+        "M-A-0341",
+        "M-B-0005",
+        "M-A-0009",
+        "M-B-0171",
+        "M-B-0090",
+        "M-C-0241",
+        "M-B-0213",
+        "M-A-0358",
+        "M-B-0454"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0013",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0035",
+        "M-A-0021",
+        "M-A-0036",
+        "M-A-0020",
+        "M-C-0072",
+        "M-A-0272",
+        "M-A-0115",
+        "M-A-0361",
+        "M-B-0562",
+        "M-C-0306"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0014",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0038",
+        "M-A-0172",
+        "M-C-0304",
+        "M-B-0385",
+        "M-B-0249",
+        "M-C-0132",
+        "M-C-0228",
+        "M-A-0140",
+        "M-B-0595",
+        "M-B-0213"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0015",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0041",
+        "M-A-0094",
+        "M-B-0402",
+        "M-A-0310",
+        "M-C-0014",
+        "M-A-0287",
+        "M-A-0248"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0016",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0043",
+        "M-A-0282",
+        "M-B-0110",
+        "M-A-0237",
+        "M-C-0240",
+        "M-A-0181",
+        "M-B-0393",
+        "M-B-0090",
+        "M-C-0302",
+        "M-A-0221"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0017",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0045",
+        "M-B-0149",
+        "M-B-0128",
+        "M-B-0172",
+        "M-C-0239",
+        "M-A-0117",
+        "M-B-0197",
+        "M-B-0391",
+        "M-A-0161",
+        "M-C-0341"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0018",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0226",
+        "M-A-0075",
+        "M-B-0047",
+        "M-C-0278",
+        "M-B-0138",
+        "M-A-0309",
+        "M-A-0373",
+        "M-A-0306",
+        "M-A-0121",
+        "M-B-0557"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0019",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0049",
+        "M-A-0228",
+        "M-B-0050",
+        "M-B-0156",
+        "M-A-0422",
+        "M-A-0410",
+        "M-C-0062",
+        "M-A-0090",
+        "M-A-0372",
+        "M-C-0253"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0020",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0052",
+        "M-B-0053",
+        "M-B-0575",
+        "M-C-0339",
+        "M-A-0385",
+        "M-A-0404",
+        "M-C-0111",
+        "M-A-0068",
+        "M-A-0392",
+        "M-A-0412"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0021",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0056",
+        "M-C-0234",
+        "M-A-0154",
+        "M-A-0329",
+        "M-A-0313",
+        "M-B-0027",
+        "M-A-0187",
+        "M-C-0225"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0022",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0357",
+        "M-A-0379",
+        "M-B-0045",
+        "M-B-0352",
+        "M-A-0381",
+        "M-C-0210",
+        "M-A-0281",
+        "M-C-0292",
+        "M-A-0206",
+        "M-B-0360"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0023",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0060",
+        "M-B-0206",
+        "M-B-0054",
+        "M-B-0055",
+        "M-B-0412",
+        "M-A-0255",
+        "M-A-0059",
+        "M-A-0102",
+        "M-A-0257",
+        "M-A-0113"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0024",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0357",
+        "M-B-0062",
+        "M-A-0084",
+        "M-C-0338",
+        "M-A-0334",
+        "M-B-0502",
+        "M-C-0279",
+        "M-A-0002",
+        "M-B-0103"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0025",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0064",
+        "M-A-0076",
+        "M-A-0341",
+        "M-A-0106",
+        "M-A-0047",
+        "M-C-0102",
+        "M-A-0322",
+        "M-B-0027",
+        "M-B-0173"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0026",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0066",
+        "M-B-0059",
+        "M-B-0122",
+        "M-B-0035",
+        "M-A-0255",
+        "M-A-0425",
+        "M-A-0320",
+        "M-A-0034",
+        "M-A-0008",
+        "M-A-0345"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0027",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0069",
+        "M-B-0586",
+        "M-C-0194",
+        "M-B-0123",
+        "M-B-0439",
+        "M-A-0085",
+        "M-C-0298",
+        "M-B-0504",
+        "M-B-0359",
+        "M-A-0118"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0028",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0071",
+        "M-A-0027",
+        "M-A-0277",
+        "M-A-0094",
+        "M-A-0132",
+        "M-C-0227",
+        "M-B-0559",
+        "M-B-0539",
+        "M-A-0362",
+        "M-C-0322"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0029",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0070",
+        "M-C-0204",
+        "M-A-0085",
+        "M-B-0074",
+        "M-A-0086",
+        "M-B-0073",
+        "M-C-0187",
+        "M-B-0373",
+        "M-C-0015",
+        "M-C-0122"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0030",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0019",
+        "M-A-0037",
+        "M-A-0013",
+        "M-A-0281",
+        "M-B-0138",
+        "M-C-0117",
+        "M-C-0166",
+        "M-C-0136",
+        "M-B-0213",
+        "M-B-0583"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0031",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0078",
+        "M-A-0194",
+        "M-A-0134",
+        "M-B-0501",
+        "M-C-0109",
+        "M-B-0555",
+        "M-A-0374",
+        "M-A-0330",
+        "M-B-0266",
+        "M-B-0234"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0032",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0081",
+        "M-B-0396",
+        "M-A-0060",
+        "M-A-0437",
+        "M-C-0089",
+        "M-B-0042",
+        "M-A-0261",
+        "M-B-0505",
+        "M-C-0073",
+        "M-B-0053"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0033",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-A-0229",
+        "M-B-0083",
+        "M-B-0522",
+        "M-C-0092",
+        "M-A-0350",
+        "M-C-0069",
+        "M-C-0209",
+        "M-C-0339",
+        "M-B-0480",
+        "M-B-0041"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0034",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-A-0185",
+        "M-A-0094",
+        "M-B-0100",
+        "M-C-0096",
+        "M-B-0432",
+        "M-C-0107",
+        "M-B-0382",
+        "M-A-0366",
+        "M-C-0319",
+        "M-A-0174"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0035",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0339",
+        "M-B-0088",
+        "M-A-0227",
+        "M-C-0278",
+        "M-A-0376",
+        "M-C-0297",
+        "M-B-0463",
+        "M-A-0132",
+        "M-A-0082",
+        "M-C-0041"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0036",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0090",
+        "M-B-0569",
+        "M-A-0159",
+        "M-B-0568",
+        "M-A-0055",
+        "M-B-0440",
+        "M-A-0326",
+        "M-A-0096",
+        "M-B-0114",
+        "M-A-0213"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0037",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0153",
+        "M-C-0281",
+        "M-B-0092",
+        "M-A-0052",
+        "M-A-0422",
+        "M-B-0579",
+        "M-C-0254",
+        "M-A-0289",
+        "M-A-0234",
+        "M-C-0276"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0038",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0076",
+        "M-A-0194",
+        "M-B-0178",
+        "M-A-0396",
+        "M-A-0268",
+        "M-A-0159",
+        "M-B-0157",
+        "M-C-0188",
+        "M-A-0304",
+        "M-A-0434"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0039",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-A-0096",
+        "M-C-0116",
+        "M-A-0263",
+        "M-A-0303",
+        "M-B-0580",
+        "M-C-0333",
+        "M-C-0102",
+        "M-B-0546",
+        "M-B-0476",
+        "M-A-0332"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0040",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0099",
+        "M-B-0100",
+        "M-B-0021",
+        "M-C-0186",
+        "M-A-0245",
+        "M-C-0309",
+        "M-A-0340",
+        "M-A-0236",
+        "M-A-0158",
+        "M-C-0135"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0041",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0095",
+        "M-B-0102",
+        "M-B-0103",
+        "M-C-0002",
+        "M-A-0390",
+        "M-A-0075",
+        "M-A-0109",
+        "M-B-0073",
+        "M-C-0181",
+        "M-A-0386"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0042",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0105",
+        "M-B-0122",
+        "M-A-0278",
+        "M-C-0246",
+        "M-B-0080",
+        "M-C-0337",
+        "M-B-0207",
+        "M-A-0300",
+        "M-A-0060",
+        "M-C-0072"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0043",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-A-0106",
+        "M-B-0186",
+        "M-A-0395",
+        "M-A-0410",
+        "M-B-0107",
+        "M-B-0303",
+        "M-A-0449",
+        "M-B-0446",
+        "M-A-0041",
+        "M-B-0524"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0044",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0110",
+        "M-A-0225",
+        "M-A-0304",
+        "M-A-0314",
+        "M-B-0053",
+        "M-A-0215",
+        "M-C-0274",
+        "M-C-0304"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0045",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0112",
+        "M-A-0092",
+        "M-C-0065",
+        "M-B-0552",
+        "M-B-0164",
+        "M-B-0547",
+        "M-C-0115",
+        "M-A-0182",
+        "M-B-0156",
+        "M-B-0277"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0046",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0114",
+        "M-A-0368",
+        "M-B-0334",
+        "M-B-0552",
+        "M-B-0468",
+        "M-B-0539",
+        "M-B-0116",
+        "M-A-0128",
+        "M-A-0109",
+        "M-C-0169"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0047",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0151",
+        "M-A-0239",
+        "M-A-0417",
+        "M-C-0038",
+        "M-B-0566",
+        "M-A-0301",
+        "M-C-0224",
+        "M-C-0064",
+        "M-A-0242",
+        "M-A-0126"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0048",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0166",
+        "M-B-0164",
+        "M-B-0569",
+        "M-C-0323",
+        "M-A-0354",
+        "M-A-0253",
+        "M-C-0205",
+        "M-A-0189",
+        "M-B-0572",
+        "M-C-0152"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0049",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0075",
+        "M-A-0050",
+        "M-A-0003",
+        "M-A-0373",
+        "M-A-0424",
+        "M-A-0092",
+        "M-C-0259",
+        "M-B-0120",
+        "M-B-0567",
+        "M-B-0262"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0050",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0550",
+        "M-B-0123",
+        "M-B-0564",
+        "M-A-0446",
+        "M-B-0362",
+        "M-B-0468",
+        "M-A-0428",
+        "M-C-0210",
+        "M-B-0571",
+        "M-C-0344"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0051",
+      "part": "B",
+      "correct": true,
+      "keyword": "Algebra Basics",
+      "retrieved": [
+        "M-B-0124",
+        "M-B-0510",
+        "M-C-0260",
+        "M-C-0326",
+        "M-A-0443",
+        "M-C-0341",
+        "M-B-0165",
+        "M-B-0126",
+        "M-B-0570",
+        "M-A-0427"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0052",
+      "part": "B",
+      "correct": true,
+      "keyword": "day 50",
+      "retrieved": [
+        "M-B-0127",
+        "M-B-0453",
+        "M-B-0011",
+        "M-C-0133",
+        "M-B-0129",
+        "M-C-0317",
+        "M-C-0298",
+        "M-C-0180",
+        "M-A-0033",
+        "M-A-0195"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0053",
+      "part": "B",
+      "correct": true,
+      "keyword": "day 100",
+      "retrieved": [
+        "M-B-0130",
+        "M-A-0257",
+        "M-B-0132",
+        "M-C-0276",
+        "M-C-0274",
+        "M-A-0033",
+        "M-B-0584",
+        "M-A-0123",
+        "M-A-0095",
+        "M-A-0392"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0054",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0133",
+        "M-B-0218",
+        "M-A-0257",
+        "M-B-0563",
+        "M-A-0282",
+        "M-C-0208",
+        "M-B-0054",
+        "M-C-0244",
+        "M-A-0176",
+        "M-A-0073"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0055",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0136",
+        "M-B-0335",
+        "M-B-0138",
+        "M-B-0074",
+        "M-A-0113",
+        "M-B-0214",
+        "M-C-0239",
+        "M-C-0044",
+        "M-C-0017",
+        "M-A-0061"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0056",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0139",
+        "M-B-0141",
+        "M-B-0431",
+        "M-B-0388",
+        "M-B-0179",
+        "M-A-0227",
+        "M-A-0168",
+        "M-B-0153",
+        "M-A-0106",
+        "M-A-0443"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0057",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0142",
+        "M-C-0274",
+        "M-B-0266",
+        "M-B-0464",
+        "M-C-0053",
+        "M-A-0062",
+        "M-B-0218",
+        "M-A-0170",
+        "M-A-0378",
+        "M-A-0183"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0058",
+      "part": "B",
+      "correct": true,
+      "keyword": "day 120",
+      "retrieved": [
+        "M-B-0145",
+        "M-B-0158",
+        "M-B-0147",
+        "M-B-0402",
+        "M-B-0460",
+        "M-A-0412",
+        "M-A-0425",
+        "M-B-0290",
+        "M-A-0003",
+        "M-A-0210"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0059",
+      "part": "B",
+      "correct": true,
+      "keyword": "Yes, valid until day_120",
+      "retrieved": [
+        "M-B-0148",
+        "M-A-0227",
+        "M-B-0019",
+        "M-A-0211",
+        "M-A-0105",
+        "M-A-0382",
+        "M-B-0145",
+        "M-C-0244",
+        "M-C-0274",
+        "M-A-0025"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0060",
+      "part": "B",
+      "correct": true,
+      "keyword": "WINTER20",
+      "retrieved": [
+        "M-B-0154",
+        "M-B-0151",
+        "M-A-0058",
+        "M-C-0305",
+        "M-A-0414",
+        "M-B-0231",
+        "M-A-0228",
+        "M-C-0195"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0061",
+      "part": "B",
+      "correct": true,
+      "keyword": "day_100",
+      "retrieved": [
+        "M-B-0155",
+        "M-B-0158",
+        "M-A-0243",
+        "M-B-0148",
+        "M-C-0283",
+        "M-A-0226",
+        "M-A-0337",
+        "M-C-0107",
+        "M-B-0473",
+        "M-B-0281"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0062",
+      "part": "B",
+      "correct": true,
+      "keyword": "day 50",
+      "retrieved": [
+        "M-B-0159",
+        "M-B-0430",
+        "M-B-0003",
+        "M-B-0147",
+        "M-A-0402",
+        "M-A-0285",
+        "M-B-0118",
+        "M-A-0016",
+        "M-A-0078",
+        "M-A-0309"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0063",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0162",
+        "M-A-0357",
+        "M-B-0164",
+        "M-A-0377",
+        "M-A-0137",
+        "M-A-0132",
+        "M-B-0120",
+        "M-C-0283",
+        "M-A-0437",
+        "M-A-0104"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0064",
+      "part": "B",
+      "correct": true,
+      "keyword": "day 120",
+      "retrieved": [
+        "M-B-0165",
+        "M-B-0166",
+        "M-B-0003",
+        "M-B-0231",
+        "M-A-0195",
+        "M-A-0332",
+        "M-A-0345",
+        "M-A-0412",
+        "M-A-0392",
+        "M-A-0406"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0065",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0168",
+        "M-B-0170",
+        "M-C-0122",
+        "M-B-0442",
+        "M-A-0403",
+        "M-B-0173",
+        "M-B-0024",
+        "M-A-0117",
+        "M-A-0233",
+        "M-A-0014"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0066",
+      "part": "B",
+      "correct": true,
+      "keyword": "day 90",
+      "retrieved": [
+        "M-B-0171",
+        "M-B-0541",
+        "M-B-0542",
+        "M-B-0173",
+        "M-C-0260",
+        "M-B-0582",
+        "M-B-0457",
+        "M-C-0287",
+        "M-A-0292",
+        "M-A-0326"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0067",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0176",
+        "M-B-0537",
+        "M-B-0174",
+        "M-C-0339",
+        "M-B-0580",
+        "M-C-0006",
+        "M-A-0054",
+        "M-A-0287",
+        "M-A-0138",
+        "M-A-0396"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0068",
+      "part": "B",
+      "correct": true,
+      "keyword": "valid until day 100",
+      "retrieved": [
+        "M-B-0177",
+        "M-B-0011",
+        "M-A-0381",
+        "M-B-0256",
+        "M-B-0539",
+        "M-B-0534",
+        "M-B-0049",
+        "M-A-0047",
+        "M-B-0179",
+        "M-C-0225"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0069",
+      "part": "B",
+      "correct": true,
+      "keyword": "DISCOUNT15",
+      "retrieved": [
+        "M-B-0180",
+        "M-B-0183",
+        "M-B-0110",
+        "M-B-0540",
+        "M-B-0591",
+        "M-B-0596",
+        "M-A-0241",
+        "M-B-0493",
+        "M-B-0567",
+        "M-B-0487"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0070",
+      "part": "B",
+      "correct": true,
+      "keyword": "day 50",
+      "retrieved": [
+        "M-B-0184",
+        "M-B-0477",
+        "M-B-0186",
+        "M-C-0024",
+        "M-A-0244",
+        "M-A-0034",
+        "M-C-0188",
+        "M-B-0566",
+        "M-B-0115",
+        "M-C-0269"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0071",
+      "part": "B",
+      "correct": true,
+      "keyword": "day 120",
+      "retrieved": [
+        "M-B-0187",
+        "M-B-0189",
+        "M-A-0240",
+        "M-A-0299",
+        "M-C-0276",
+        "M-C-0323",
+        "M-A-0103",
+        "M-A-0367",
+        "M-B-0569",
+        "M-A-0092"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0072",
+      "part": "B",
+      "correct": true,
+      "keyword": "Flash sale day 100",
+      "retrieved": [
+        "M-B-0190",
+        "M-A-0186",
+        "M-B-0165",
+        "M-C-0323",
+        "M-B-0193",
+        "M-A-0097",
+        "M-A-0147",
+        "M-C-0299",
+        "M-B-0454",
+        "M-B-0353"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0073",
+      "part": "B",
+      "correct": true,
+      "keyword": "day 50",
+      "retrieved": [
+        "M-B-0194",
+        "M-B-0212",
+        "M-B-0528",
+        "M-B-0594",
+        "M-B-0196",
+        "M-B-0178",
+        "M-C-0321",
+        "M-A-0150",
+        "M-A-0377",
+        "M-A-0422"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0074",
+      "part": "B",
+      "correct": true,
+      "keyword": "day 45",
+      "retrieved": [
+        "M-B-0139",
+        "M-B-0197",
+        "M-A-0294",
+        "M-B-0588",
+        "M-B-0004",
+        "M-C-0303",
+        "M-B-0591",
+        "M-A-0421",
+        "M-A-0277",
+        "M-A-0332"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0075",
+      "part": "B",
+      "correct": true,
+      "keyword": "day 50",
+      "retrieved": [
+        "M-B-0200",
+        "M-A-0064",
+        "M-C-0322",
+        "M-C-0341",
+        "M-B-0578",
+        "M-C-0109",
+        "M-C-0130",
+        "M-A-0156",
+        "M-A-0380",
+        "M-A-0330"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0076",
+      "part": "B",
+      "correct": true,
+      "keyword": "day 50",
+      "retrieved": [
+        "M-B-0203",
+        "M-B-0127",
+        "M-B-0205",
+        "M-B-0464",
+        "M-A-0435",
+        "M-B-0461",
+        "M-A-0301",
+        "M-B-0530",
+        "M-B-0543",
+        "M-A-0368"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0077",
+      "part": "B",
+      "correct": true,
+      "keyword": "day 80",
+      "retrieved": [
+        "M-B-0206",
+        "M-A-0317",
+        "M-B-0156",
+        "M-A-0241",
+        "M-A-0159",
+        "M-A-0228",
+        "M-B-0193",
+        "M-B-0208",
+        "M-A-0421",
+        "M-B-0183"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0078",
+      "part": "B",
+      "correct": true,
+      "keyword": "day 50",
+      "retrieved": [
+        "M-B-0209",
+        "M-B-0417",
+        "M-B-0231",
+        "M-B-0466",
+        "M-C-0121",
+        "M-C-0008",
+        "M-B-0207",
+        "M-C-0269",
+        "M-B-0183",
+        "M-C-0062"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0079",
+      "part": "B",
+      "correct": true,
+      "keyword": "day 120",
+      "retrieved": [
+        "M-B-0212",
+        "M-B-0215",
+        "M-A-0292",
+        "M-B-0214",
+        "M-B-0545",
+        "M-C-0299",
+        "M-A-0144",
+        "M-C-0225",
+        "M-A-0427",
+        "M-A-0417"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0080",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0216",
+        "M-A-0251",
+        "M-B-0140",
+        "M-B-0325",
+        "M-B-0487",
+        "M-B-0218",
+        "M-B-0354",
+        "M-C-0285",
+        "M-C-0292",
+        "M-C-0281"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0081",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0221",
+        "M-B-0220",
+        "M-C-0117",
+        "M-B-0407",
+        "M-B-0492",
+        "M-B-0419",
+        "M-B-0202",
+        "M-C-0328",
+        "M-A-0029",
+        "M-B-0363"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0082",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0223",
+        "M-B-0114",
+        "M-C-0308",
+        "M-B-0315",
+        "M-B-0136",
+        "M-C-0100",
+        "M-B-0175",
+        "M-B-0322",
+        "M-C-0086",
+        "M-C-0116"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0083",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0226",
+        "M-B-0239",
+        "M-A-0382",
+        "M-A-0446",
+        "M-B-0488",
+        "M-C-0191",
+        "M-A-0052",
+        "M-B-0468",
+        "M-B-0018",
+        "M-B-0412"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0084",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0231",
+        "M-B-0266",
+        "M-B-0355",
+        "M-B-0507",
+        "M-B-0505",
+        "M-C-0342",
+        "M-B-0341",
+        "M-A-0321",
+        "M-A-0425",
+        "M-B-0144"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0085",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0234",
+        "M-B-0329",
+        "M-B-0233",
+        "M-C-0137",
+        "M-C-0110",
+        "M-C-0022",
+        "M-A-0035",
+        "M-B-0539",
+        "M-C-0043",
+        "M-C-0227"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0087",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0038",
+        "M-B-0239",
+        "M-C-0247",
+        "M-C-0334",
+        "M-C-0065",
+        "M-B-0509",
+        "M-B-0518",
+        "M-A-0441",
+        "M-B-0074",
+        "M-A-0202"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0088",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0445",
+        "M-C-0153",
+        "M-B-0568",
+        "M-B-0242",
+        "M-B-0189",
+        "M-B-0230",
+        "M-B-0191",
+        "M-A-0248",
+        "M-B-0121",
+        "M-A-0013"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0089",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0477",
+        "M-B-0439",
+        "M-B-0167",
+        "M-B-0132",
+        "M-B-0456",
+        "M-B-0003",
+        "M-B-0560",
+        "M-C-0275",
+        "M-A-0334",
+        "M-A-0226"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0090",
+      "part": "B",
+      "correct": true,
+      "keyword": "Finalized the draft",
+      "retrieved": [
+        "M-B-0251",
+        "M-B-0145",
+        "M-B-0335",
+        "M-B-0357",
+        "M-B-0397",
+        "M-B-0559",
+        "M-B-0189",
+        "M-A-0144",
+        "M-C-0021",
+        "M-A-0173"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0092",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0544",
+        "M-B-0257",
+        "M-A-0257",
+        "M-C-0132",
+        "M-B-0256",
+        "M-C-0138",
+        "M-B-0442",
+        "M-B-0402",
+        "M-C-0193",
+        "M-B-0026"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0093",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0259",
+        "M-B-0510",
+        "M-B-0260",
+        "M-B-0520",
+        "M-C-0284",
+        "M-B-0020",
+        "M-B-0400",
+        "M-B-0038",
+        "M-B-0066",
+        "M-C-0206"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0094",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0263",
+        "M-A-0119",
+        "M-A-0194",
+        "M-B-0457",
+        "M-C-0053",
+        "M-A-0323",
+        "M-B-0565",
+        "M-A-0062",
+        "M-B-0515",
+        "M-B-0423"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0095",
+      "part": "B",
+      "correct": true,
+      "keyword": "Revised bibliography section",
+      "retrieved": [
+        "M-B-0266",
+        "M-B-0265",
+        "M-B-0140",
+        "M-B-0129",
+        "M-B-0437",
+        "M-B-0087",
+        "M-B-0065",
+        "M-A-0077",
+        "M-C-0003",
+        "M-B-0070"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0096",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-A-0451",
+        "M-B-0124",
+        "M-C-0335",
+        "M-B-0434",
+        "M-B-0217",
+        "M-B-0495",
+        "M-B-0269",
+        "M-A-0230",
+        "M-B-0400",
+        "M-B-0369"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0097",
+      "part": "B",
+      "correct": true,
+      "keyword": "Revised bibliography",
+      "retrieved": [
+        "M-B-0272",
+        "M-A-0294",
+        "M-B-0442",
+        "M-B-0099",
+        "M-C-0274",
+        "M-B-0560",
+        "M-C-0005",
+        "M-B-0586",
+        "M-A-0003",
+        "M-A-0262"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0098",
+      "part": "B",
+      "correct": true,
+      "keyword": "researching sources",
+      "retrieved": [
+        "M-B-0274",
+        "M-B-0275",
+        "M-B-0296",
+        "M-B-0550",
+        "M-B-0503",
+        "M-B-0335",
+        "M-C-0029",
+        "M-C-0231",
+        "M-A-0282",
+        "M-C-0205"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0099",
+      "part": "B",
+      "correct": true,
+      "keyword": "Yes, completed",
+      "retrieved": [
+        "M-B-0277",
+        "M-B-0138",
+        "M-B-0439",
+        "M-C-0010",
+        "M-B-0347",
+        "M-B-0167",
+        "M-B-0278",
+        "M-A-0300",
+        "M-A-0239",
+        "M-A-0172"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0100",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0281",
+        "M-B-0280",
+        "M-B-0481",
+        "M-C-0113",
+        "M-C-0289",
+        "M-C-0336",
+        "M-B-0129",
+        "M-C-0174",
+        "M-B-0496",
+        "M-B-0529"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0101",
+      "part": "B",
+      "correct": true,
+      "keyword": "Started practicing exercises",
+      "retrieved": [
+        "M-B-0284",
+        "M-B-0283",
+        "M-B-0242",
+        "M-B-0535",
+        "M-A-0433",
+        "M-A-0335",
+        "M-A-0361",
+        "M-A-0183",
+        "M-C-0017",
+        "M-A-0135"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0102",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0510",
+        "M-B-0286",
+        "M-B-0476",
+        "M-B-0594",
+        "M-B-0211",
+        "M-B-0356",
+        "M-A-0449",
+        "M-A-0240",
+        "M-C-0337",
+        "M-B-0043"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0103",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0290",
+        "M-B-0239",
+        "M-C-0260",
+        "M-B-0466",
+        "M-B-0442",
+        "M-B-0490",
+        "M-B-0452",
+        "M-A-0191",
+        "M-A-0318",
+        "M-C-0164"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0105",
+      "part": "B",
+      "correct": true,
+      "keyword": "Started researching sources",
+      "retrieved": [
+        "M-B-0295",
+        "M-B-0296",
+        "M-B-0464",
+        "M-C-0092",
+        "M-C-0146",
+        "M-A-0115",
+        "M-A-0430",
+        "M-C-0183",
+        "M-B-0262",
+        "M-C-0299"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0106",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0508",
+        "M-B-0433",
+        "M-B-0398",
+        "M-A-0103",
+        "M-B-0243",
+        "M-C-0112",
+        "M-A-0365",
+        "M-A-0042",
+        "M-B-0298",
+        "M-C-0325"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0107",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0300",
+        "M-B-0301",
+        "M-B-0561",
+        "M-B-0560",
+        "M-B-0488",
+        "M-B-0477",
+        "M-B-0576",
+        "M-B-0442",
+        "M-B-0505",
+        "M-B-0532"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0108",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0425",
+        "M-B-0304",
+        "M-B-0303",
+        "M-B-0353",
+        "M-B-0487",
+        "M-B-0197",
+        "M-B-0435",
+        "M-B-0243",
+        "M-C-0049",
+        "M-C-0312"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0110",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0309",
+        "M-C-0043",
+        "M-C-0143",
+        "M-B-0595",
+        "M-C-0167",
+        "M-C-0015",
+        "M-A-0129",
+        "M-A-0265",
+        "M-B-0358",
+        "M-A-0428"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0111",
+      "part": "B",
+      "correct": true,
+      "keyword": "peer review stage",
+      "retrieved": [
+        "M-B-0312",
+        "M-B-0313",
+        "M-B-0271",
+        "M-B-0450",
+        "M-B-0508",
+        "M-B-0291",
+        "M-B-0189",
+        "M-C-0309",
+        "M-A-0153",
+        "M-A-0053"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0112",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0144",
+        "M-B-0315",
+        "M-B-0452",
+        "M-B-0392",
+        "M-B-0090",
+        "M-C-0301",
+        "M-B-0159",
+        "M-B-0316",
+        "M-B-0351",
+        "M-B-0272"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0113",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0319",
+        "M-B-0318",
+        "M-B-0124",
+        "M-B-0286",
+        "M-A-0387",
+        "M-B-0001",
+        "M-B-0395",
+        "M-A-0373",
+        "M-A-0216",
+        "M-A-0419"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0114",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0304",
+        "M-B-0322",
+        "M-C-0031",
+        "M-B-0523",
+        "M-C-0008",
+        "M-B-0591",
+        "M-A-0126",
+        "M-C-0296",
+        "M-C-0128",
+        "M-A-0057"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0115",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0325",
+        "M-A-0042",
+        "M-B-0493",
+        "M-B-0291",
+        "M-B-0143",
+        "M-C-0097",
+        "M-B-0430",
+        "M-A-0406",
+        "M-A-0391",
+        "M-B-0410"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0116",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0329",
+        "M-B-0327",
+        "M-B-0328",
+        "M-B-0361",
+        "M-B-0124",
+        "M-B-0575",
+        "M-B-0199",
+        "M-B-0203",
+        "M-A-0251",
+        "M-B-0211"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0117",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0331",
+        "M-C-0097",
+        "M-C-0008",
+        "M-C-0082",
+        "M-C-0308",
+        "M-A-0174",
+        "M-A-0056",
+        "M-A-0186",
+        "M-B-0395",
+        "M-A-0016"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0118",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0334",
+        "M-B-0090",
+        "M-B-0335",
+        "M-B-0301",
+        "M-B-0021",
+        "M-A-0254",
+        "M-A-0170",
+        "M-B-0115",
+        "M-A-0041",
+        "M-A-0321"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0119",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0337",
+        "M-B-0338",
+        "M-B-0533",
+        "M-C-0135",
+        "M-A-0251",
+        "M-A-0095",
+        "M-C-0189",
+        "M-B-0501",
+        "M-A-0199",
+        "M-A-0317"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0120",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0340",
+        "M-B-0341",
+        "M-B-0233",
+        "M-A-0420",
+        "M-C-0070",
+        "M-B-0346",
+        "M-B-0481",
+        "M-C-0079",
+        "M-A-0394",
+        "M-B-0065"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0121",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0325",
+        "M-B-0463",
+        "M-C-0333",
+        "M-A-0245",
+        "M-A-0125",
+        "M-B-0337",
+        "M-A-0359",
+        "M-B-0486",
+        "M-C-0267"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0122",
+      "part": "B",
+      "correct": true,
+      "keyword": "active",
+      "retrieved": [
+        "M-B-0345",
+        "M-B-0452",
+        "M-B-0408",
+        "M-C-0177",
+        "M-C-0011",
+        "M-A-0114",
+        "M-A-0160",
+        "M-B-0567",
+        "M-C-0206",
+        "M-A-0148"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0123",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0349",
+        "M-B-0364",
+        "M-B-0555",
+        "M-C-0038",
+        "M-B-0350",
+        "M-A-0032",
+        "M-A-0040",
+        "M-A-0153",
+        "M-A-0097",
+        "M-A-0055"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0124",
+      "part": "B",
+      "correct": true,
+      "keyword": "pending review",
+      "retrieved": [
+        "M-B-0353",
+        "M-B-0351",
+        "M-B-0512",
+        "M-B-0397",
+        "M-B-0540",
+        "M-B-0525",
+        "M-A-0160",
+        "M-A-0405",
+        "M-A-0127",
+        "M-A-0299"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0125",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0354",
+        "M-A-0241",
+        "M-A-0081",
+        "M-A-0055",
+        "M-A-0095",
+        "M-A-0295",
+        "M-A-0153",
+        "M-A-0419",
+        "M-C-0019",
+        "M-A-0210"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0126",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0357",
+        "M-B-0359",
+        "M-C-0212",
+        "M-A-0062",
+        "M-A-0108",
+        "M-A-0015",
+        "M-A-0444",
+        "M-C-0215",
+        "M-A-0144",
+        "M-B-0556"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0127",
+      "part": "B",
+      "correct": true,
+      "keyword": "approved for revisions",
+      "retrieved": [
+        "M-B-0360",
+        "M-B-0362",
+        "M-B-0513",
+        "M-B-0144",
+        "M-A-0325",
+        "M-A-0270",
+        "M-C-0225",
+        "M-A-0327",
+        "M-B-0027",
+        "M-A-0121"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0128",
+      "part": "B",
+      "correct": true,
+      "keyword": "Active",
+      "retrieved": [
+        "M-B-0363",
+        "M-B-0365",
+        "M-A-0346",
+        "M-A-0202",
+        "M-A-0161",
+        "M-A-0379",
+        "M-B-0492",
+        "M-C-0329",
+        "M-C-0245",
+        "M-A-0260"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0129",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0417",
+        "M-C-0114",
+        "M-B-0368",
+        "M-B-0489",
+        "M-C-0319",
+        "M-B-0114",
+        "M-C-0130",
+        "M-A-0208"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0130",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0370",
+        "M-B-0371",
+        "M-B-0003",
+        "M-A-0350",
+        "M-A-0096",
+        "M-C-0094",
+        "M-C-0209",
+        "M-C-0290",
+        "M-A-0023",
+        "M-C-0343"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0131",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0373",
+        "M-B-0372",
+        "M-B-0131",
+        "M-B-0484",
+        "M-B-0498",
+        "M-B-0374",
+        "M-B-0256",
+        "M-A-0126",
+        "M-B-0593",
+        "M-C-0041"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0132",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0376",
+        "M-B-0231",
+        "M-B-0507",
+        "M-A-0428",
+        "M-A-0243",
+        "M-B-0378",
+        "M-B-0556",
+        "M-A-0317",
+        "M-B-0540",
+        "M-A-0310"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0133",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0379",
+        "M-B-0381",
+        "M-A-0264",
+        "M-C-0062",
+        "M-A-0232",
+        "M-C-0129",
+        "M-A-0157",
+        "M-A-0144",
+        "M-A-0061",
+        "M-C-0270"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0134",
+      "part": "B",
+      "correct": true,
+      "keyword": "approved and valid",
+      "retrieved": [
+        "M-B-0382",
+        "M-A-0421",
+        "M-B-0474",
+        "M-A-0133",
+        "M-B-0502",
+        "M-B-0045",
+        "M-A-0222",
+        "M-A-0297",
+        "M-A-0275",
+        "M-C-0097"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0135",
+      "part": "B",
+      "correct": true,
+      "keyword": "still active",
+      "retrieved": [
+        "M-B-0385",
+        "M-B-0387",
+        "M-C-0221",
+        "M-B-0350",
+        "M-A-0302",
+        "M-A-0442",
+        "M-A-0050",
+        "M-A-0084",
+        "M-C-0075",
+        "M-A-0125"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0136",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0390",
+        "M-A-0358",
+        "M-B-0023",
+        "M-A-0032",
+        "M-B-0522",
+        "M-A-0052",
+        "M-A-0049",
+        "M-B-0038",
+        "M-C-0333"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0137",
+      "part": "B",
+      "correct": true,
+      "keyword": "day 100",
+      "retrieved": [
+        "M-B-0391",
+        "M-B-0393",
+        "M-B-0468",
+        "M-B-0493",
+        "M-B-0591",
+        "M-A-0062",
+        "M-B-0008",
+        "M-A-0246",
+        "M-A-0047",
+        "M-A-0212"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0138",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0394",
+        "M-B-0396",
+        "M-B-0385",
+        "M-C-0292",
+        "M-A-0184",
+        "M-B-0553",
+        "M-A-0190",
+        "M-B-0208",
+        "M-A-0018",
+        "M-A-0377"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0139",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0397",
+        "M-B-0410",
+        "M-B-0170",
+        "M-B-0399",
+        "M-C-0071",
+        "M-A-0097",
+        "M-A-0420",
+        "M-C-0211",
+        "M-C-0285",
+        "M-B-0010"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0140",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0400",
+        "M-A-0205",
+        "M-B-0124",
+        "M-A-0039",
+        "M-A-0017",
+        "M-A-0407",
+        "M-B-0402",
+        "M-A-0167",
+        "M-B-0293",
+        "M-A-0156"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0141",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0405",
+        "M-A-0073",
+        "M-B-0023",
+        "M-A-0296",
+        "M-A-0137",
+        "M-A-0419",
+        "M-C-0310",
+        "M-B-0448"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0142",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0406",
+        "M-B-0408",
+        "M-A-0173",
+        "M-A-0062",
+        "M-A-0267",
+        "M-A-0323",
+        "M-C-0215",
+        "M-A-0131",
+        "M-A-0444",
+        "M-B-0069"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0143",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0411",
+        "M-B-0163",
+        "M-A-0424",
+        "M-A-0193",
+        "M-C-0047",
+        "M-A-0427",
+        "M-B-0146",
+        "M-A-0389",
+        "M-C-0245"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0144",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0412",
+        "M-B-0596",
+        "M-B-0414",
+        "M-A-0040",
+        "M-B-0183",
+        "M-A-0311",
+        "M-A-0212",
+        "M-A-0301",
+        "M-A-0384",
+        "M-A-0306"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0145",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0417",
+        "M-B-0477",
+        "M-A-0157",
+        "M-A-0060",
+        "M-A-0175",
+        "M-A-0163",
+        "M-A-0419",
+        "M-B-0511",
+        "M-C-0202"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0146",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0162",
+        "M-C-0006",
+        "M-A-0111",
+        "M-A-0237",
+        "M-A-0446",
+        "M-C-0136",
+        "M-A-0261",
+        "M-C-0027"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0147",
+      "part": "B",
+      "correct": true,
+      "keyword": "day 60",
+      "retrieved": [
+        "M-B-0421",
+        "M-B-0213",
+        "M-A-0403",
+        "M-B-0423",
+        "M-C-0135",
+        "M-B-0150",
+        "M-C-0151",
+        "M-C-0023",
+        "M-B-0483",
+        "M-B-0427"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0148",
+      "part": "B",
+      "correct": true,
+      "keyword": "Draft",
+      "retrieved": [
+        "M-B-0424",
+        "M-B-0426",
+        "M-B-0155",
+        "M-A-0267",
+        "M-C-0166",
+        "M-A-0415",
+        "M-A-0258",
+        "M-B-0423",
+        "M-B-0350",
+        "M-A-0125"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0149",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0429",
+        "M-B-0035",
+        "M-B-0433",
+        "M-A-0296",
+        "M-A-0429",
+        "M-A-0152",
+        "M-A-0215",
+        "M-B-0558"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0150",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0433",
+        "M-B-0430",
+        "M-B-0446",
+        "M-A-0257",
+        "M-B-0533",
+        "M-A-0435",
+        "M-A-0136",
+        "M-A-0200",
+        "M-A-0088",
+        "M-C-0259"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0151",
+      "part": "B",
+      "correct": true,
+      "keyword": "Recommended",
+      "retrieved": [
+        "M-B-0434",
+        "M-B-0436",
+        "M-A-0450",
+        "M-B-0549",
+        "M-A-0357",
+        "M-B-0501",
+        "M-A-0361",
+        "M-C-0298",
+        "M-B-0043",
+        "M-A-0412"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0152",
+      "part": "B",
+      "correct": true,
+      "keyword": "Revising calculus topics",
+      "retrieved": [
+        "M-B-0437",
+        "M-B-0439",
+        "M-C-0010",
+        "M-C-0326",
+        "M-B-0322",
+        "M-A-0249",
+        "M-C-0063",
+        "M-A-0045",
+        "M-C-0245"
+      ],
+      "n_superseded": 3
+    },
+    {
+      "id": "TC-B-0153",
+      "part": "B",
+      "correct": true,
+      "keyword": "Spaced repetition",
+      "retrieved": [
+        "M-B-0440",
+        "M-B-0442",
+        "M-B-0353",
+        "M-B-0578",
+        "M-C-0328",
+        "M-C-0262",
+        "M-A-0389",
+        "M-C-0087",
+        "M-B-0083",
+        "M-A-0080"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0154",
+      "part": "B",
+      "correct": true,
+      "keyword": "review materials valid",
+      "retrieved": [
+        "M-B-0443",
+        "M-B-0445",
+        "M-B-0595",
+        "M-B-0516",
+        "M-B-0514",
+        "M-C-0218",
+        "M-A-0259",
+        "M-A-0439",
+        "M-A-0083",
+        "M-A-0440"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0155",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0448",
+        "M-C-0066",
+        "M-A-0318",
+        "M-B-0439",
+        "M-C-0275",
+        "M-B-0053",
+        "M-A-0331",
+        "M-B-0114"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0156",
+      "part": "B",
+      "correct": true,
+      "keyword": "highly rated",
+      "retrieved": [
+        "M-B-0451",
+        "M-B-0449",
+        "M-C-0334",
+        "M-C-0329",
+        "M-B-0486",
+        "M-A-0321",
+        "M-A-0102",
+        "M-A-0268",
+        "M-C-0089"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0157",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0452",
+        "M-B-0454",
+        "M-B-0522",
+        "M-B-0585",
+        "M-C-0100",
+        "M-A-0388",
+        "M-C-0136",
+        "M-C-0287",
+        "M-C-0279",
+        "M-C-0340"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0158",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0457",
+        "M-B-0499",
+        "M-C-0083",
+        "M-A-0256",
+        "M-C-0213",
+        "M-A-0109",
+        "M-A-0290",
+        "M-A-0169"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0159",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0458",
+        "M-A-0296",
+        "M-B-0460",
+        "M-C-0217",
+        "M-C-0075",
+        "M-B-0556",
+        "M-B-0511",
+        "M-A-0353",
+        "M-A-0280"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0160",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0455",
+        "M-B-0461",
+        "M-B-0463",
+        "M-C-0334",
+        "M-B-0508",
+        "M-A-0066",
+        "M-A-0377",
+        "M-A-0014",
+        "M-B-0078"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0161",
+      "part": "B",
+      "correct": true,
+      "keyword": "Newton's third law",
+      "retrieved": [
+        "M-B-0466",
+        "M-B-0467",
+        "M-B-0458",
+        "M-B-0546",
+        "M-C-0324",
+        "M-A-0355",
+        "M-A-0187",
+        "M-A-0276"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0162",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0470",
+        "M-B-0595",
+        "M-B-0563",
+        "M-B-0466",
+        "M-A-0399",
+        "M-A-0207",
+        "M-A-0432",
+        "M-A-0238",
+        "M-B-0492",
+        "M-A-0343"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0163",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0471",
+        "M-B-0473",
+        "M-A-0406",
+        "M-C-0308",
+        "M-B-0571",
+        "M-C-0284",
+        "M-A-0357",
+        "M-A-0354",
+        "M-A-0189",
+        "M-B-0081"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0164",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0475",
+        "M-B-0477",
+        "M-C-0068",
+        "M-C-0303",
+        "M-A-0385",
+        "M-A-0001",
+        "M-A-0117"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0165",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0478",
+        "M-B-0480",
+        "M-B-0580",
+        "M-B-0501",
+        "M-A-0094",
+        "M-A-0048",
+        "M-C-0241",
+        "M-A-0148",
+        "M-A-0346"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0166",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0481",
+        "M-B-0483",
+        "M-B-0147",
+        "M-B-0176",
+        "M-B-0489",
+        "M-B-0402",
+        "M-B-0083",
+        "M-A-0134",
+        "M-A-0328",
+        "M-A-0324"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0167",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0484",
+        "M-B-0461",
+        "M-B-0486",
+        "M-A-0240",
+        "M-C-0280",
+        "M-A-0278",
+        "M-A-0221",
+        "M-A-0362",
+        "M-B-0180",
+        "M-B-0054"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0168",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0487",
+        "M-B-0489",
+        "M-A-0047",
+        "M-A-0250",
+        "M-B-0043",
+        "M-A-0147",
+        "M-A-0160",
+        "M-A-0230",
+        "M-A-0270"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0169",
+      "part": "B",
+      "correct": true,
+      "keyword": "valid",
+      "retrieved": [
+        "M-B-0490",
+        "M-B-0492",
+        "M-B-0449",
+        "M-C-0221",
+        "M-C-0331",
+        "M-B-0335",
+        "M-A-0163",
+        "M-C-0087",
+        "M-A-0018",
+        "M-A-0187"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0170",
+      "part": "B",
+      "correct": true,
+      "keyword": "Weekly",
+      "retrieved": [
+        "M-B-0493",
+        "M-B-0495",
+        "M-B-0016",
+        "M-A-0303",
+        "M-A-0339",
+        "M-A-0059",
+        "M-C-0343",
+        "M-A-0146",
+        "M-A-0161",
+        "M-A-0066"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0171",
+      "part": "B",
+      "correct": true,
+      "keyword": "review material",
+      "retrieved": [
+        "M-B-0496",
+        "M-B-0498",
+        "M-C-0134",
+        "M-B-0559",
+        "M-C-0096",
+        "M-A-0244",
+        "M-A-0186",
+        "M-A-0074",
+        "M-A-0079",
+        "M-A-0145"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0172",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0499",
+        "M-B-0501",
+        "M-B-0559",
+        "M-B-0365",
+        "M-B-0521",
+        "M-B-0446",
+        "M-B-0170",
+        "M-A-0051",
+        "M-B-0083",
+        "M-A-0256"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0173",
+      "part": "B",
+      "correct": true,
+      "keyword": "Review algebra topics daily",
+      "retrieved": [
+        "M-B-0502",
+        "M-B-0504",
+        "M-B-0507",
+        "M-B-0335",
+        "M-A-0443",
+        "M-B-0064",
+        "M-A-0275",
+        "M-B-0337",
+        "M-B-0567",
+        "M-A-0331"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0174",
+      "part": "B",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0507",
+        "M-A-0233",
+        "M-A-0169",
+        "M-A-0078",
+        "M-C-0283",
+        "M-C-0338",
+        "M-A-0126",
+        "M-A-0203",
+        "M-C-0206",
+        "M-B-0538"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0175",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0509",
+        "M-B-0511",
+        "M-C-0309",
+        "M-B-0545",
+        "M-C-0221",
+        "M-B-0021",
+        "M-A-0105",
+        "M-A-0178",
+        "M-A-0266",
+        "M-A-0437"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0176",
+      "part": "B",
+      "correct": true,
+      "keyword": "morning",
+      "retrieved": [
+        "M-B-0512",
+        "M-A-0197",
+        "M-A-0423",
+        "M-B-0515",
+        "M-B-0454",
+        "M-A-0409",
+        "M-C-0341",
+        "M-A-0308",
+        "M-A-0342",
+        "M-C-0185"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0177",
+      "part": "B",
+      "correct": true,
+      "keyword": "APA format",
+      "retrieved": [
+        "M-B-0516",
+        "M-B-0519",
+        "M-A-0423",
+        "M-A-0107",
+        "M-A-0097",
+        "M-C-0075",
+        "M-B-0023",
+        "M-A-0255"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0178",
+      "part": "B",
+      "correct": true,
+      "keyword": "digital flashcards",
+      "retrieved": [
+        "M-B-0520",
+        "M-B-0523",
+        "M-A-0076",
+        "M-A-0296",
+        "M-B-0110",
+        "M-C-0331",
+        "M-A-0360",
+        "M-B-0019",
+        "M-A-0215",
+        "M-C-0216"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0179",
+      "part": "B",
+      "correct": true,
+      "keyword": "morning",
+      "retrieved": [
+        "M-B-0524",
+        "M-B-0597",
+        "M-B-0526",
+        "M-A-0040",
+        "M-A-0439",
+        "M-B-0529",
+        "M-B-0509",
+        "M-B-0013",
+        "M-C-0310",
+        "M-A-0131"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0180",
+      "part": "B",
+      "correct": true,
+      "keyword": "visual learning",
+      "retrieved": [
+        "M-B-0527",
+        "M-B-0520",
+        "M-A-0022",
+        "M-B-0529",
+        "M-B-0581",
+        "M-C-0338",
+        "M-C-0064",
+        "M-A-0275",
+        "M-A-0139",
+        "M-B-0208"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0181",
+      "part": "B",
+      "correct": true,
+      "keyword": "early in the morning",
+      "retrieved": [
+        "M-B-0530",
+        "M-B-0579",
+        "M-B-0071",
+        "M-B-0533",
+        "M-B-0004",
+        "M-B-0402",
+        "M-A-0083",
+        "M-A-0218",
+        "M-A-0189",
+        "M-A-0082"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0182",
+      "part": "B",
+      "correct": true,
+      "keyword": "flashcards",
+      "retrieved": [
+        "M-B-0534",
+        "M-B-0536",
+        "M-C-0274",
+        "M-A-0251",
+        "M-C-0315",
+        "M-C-0080",
+        "M-B-0471",
+        "M-A-0126",
+        "M-A-0164",
+        "M-A-0281"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0183",
+      "part": "B",
+      "correct": true,
+      "keyword": "flashcards",
+      "retrieved": [
+        "M-B-0537",
+        "M-B-0540",
+        "M-A-0084",
+        "M-A-0069",
+        "M-C-0283",
+        "M-A-0091",
+        "M-A-0024",
+        "M-C-0083",
+        "M-C-0330",
+        "M-A-0214"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-B-0184",
+      "part": "B",
+      "correct": true,
+      "keyword": "Tuesdays and Thursdays",
+      "retrieved": [
+        "M-B-0541",
+        "M-C-0190",
+        "M-A-0248",
+        "M-B-0585",
+        "M-A-0275",
+        "M-C-0212",
+        "M-B-0544",
+        "M-C-0282",
+        "M-A-0382",
+        "M-A-0392"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0185",
+      "part": "B",
+      "correct": true,
+      "keyword": "beginner level Spanish course",
+      "retrieved": [
+        "M-B-0545",
+        "M-B-0547",
+        "M-B-0426",
+        "M-A-0250",
+        "M-B-0597",
+        "M-C-0257",
+        "M-B-0555",
+        "M-A-0232",
+        "M-A-0043",
+        "M-A-0120"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0186",
+      "part": "B",
+      "correct": true,
+      "keyword": "quiet",
+      "retrieved": [
+        "M-B-0549",
+        "M-B-0088",
+        "M-B-0557",
+        "M-C-0311",
+        "M-C-0284",
+        "M-B-0551",
+        "M-C-0297",
+        "M-A-0267",
+        "M-A-0247",
+        "M-A-0268"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0187",
+      "part": "B",
+      "correct": true,
+      "keyword": "morning",
+      "retrieved": [
+        "M-B-0552",
+        "M-A-0249",
+        "M-B-0083",
+        "M-B-0544",
+        "M-A-0412",
+        "M-C-0317",
+        "M-A-0229",
+        "M-A-0137",
+        "M-C-0206"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0188",
+      "part": "B",
+      "correct": true,
+      "keyword": "APA",
+      "retrieved": [
+        "M-B-0555",
+        "M-B-0582",
+        "M-A-0448",
+        "M-B-0557",
+        "M-A-0242",
+        "M-C-0100",
+        "M-A-0314",
+        "M-A-0263",
+        "M-A-0343",
+        "M-B-0296"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0189",
+      "part": "B",
+      "correct": true,
+      "keyword": "quiet spaces",
+      "retrieved": [
+        "M-B-0558",
+        "M-A-0251",
+        "M-C-0304",
+        "M-B-0560",
+        "M-B-0501",
+        "M-C-0322",
+        "M-C-0298",
+        "M-A-0154",
+        "M-B-0575",
+        "M-A-0255"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0190",
+      "part": "B",
+      "correct": true,
+      "keyword": "APA",
+      "retrieved": [
+        "M-B-0561",
+        "M-B-0231",
+        "M-B-0523",
+        "M-B-0563",
+        "M-B-0353",
+        "M-A-0307",
+        "M-A-0091",
+        "M-A-0038",
+        "M-C-0187",
+        "M-A-0131"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0191",
+      "part": "B",
+      "correct": true,
+      "keyword": "FreshMart",
+      "retrieved": [
+        "M-A-0009",
+        "M-A-0060",
+        "M-B-0564",
+        "M-A-0040",
+        "M-B-0567",
+        "M-A-0038",
+        "M-A-0103",
+        "M-A-0338",
+        "M-A-0352",
+        "M-C-0245"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0192",
+      "part": "B",
+      "correct": true,
+      "keyword": "flashcards",
+      "retrieved": [
+        "M-B-0568",
+        "M-A-0040",
+        "M-A-0005",
+        "M-A-0095",
+        "M-C-0304",
+        "M-B-0571",
+        "M-A-0244",
+        "M-A-0357",
+        "M-A-0191",
+        "M-A-0343"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0193",
+      "part": "B",
+      "correct": true,
+      "keyword": "at night",
+      "retrieved": [
+        "M-B-0572",
+        "M-A-0434",
+        "M-B-0018",
+        "M-A-0247",
+        "M-A-0114",
+        "M-B-0337",
+        "M-A-0339",
+        "M-A-0124",
+        "M-C-0206",
+        "M-C-0263"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0194",
+      "part": "B",
+      "correct": true,
+      "keyword": "Python",
+      "retrieved": [
+        "M-B-0575",
+        "M-B-0578",
+        "M-B-0572",
+        "M-A-0099",
+        "M-A-0196",
+        "M-A-0442",
+        "M-A-0191",
+        "M-A-0182",
+        "M-A-0176",
+        "M-B-0565"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0195",
+      "part": "B",
+      "correct": true,
+      "keyword": "morning",
+      "retrieved": [
+        "M-B-0579",
+        "M-A-0430",
+        "M-A-0257",
+        "M-B-0581",
+        "M-A-0236",
+        "M-B-0480",
+        "M-C-0165",
+        "M-B-0564",
+        "M-A-0404",
+        "M-B-0301"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0196",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0582",
+        "M-A-0135",
+        "M-A-0062",
+        "M-B-0501",
+        "M-A-0340",
+        "M-A-0344",
+        "M-B-0584",
+        "M-A-0332"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0197",
+      "part": "B",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0585",
+        "M-C-0317",
+        "M-C-0188",
+        "M-A-0326",
+        "M-A-0396",
+        "M-C-0238",
+        "M-B-0405",
+        "M-B-0100",
+        "M-A-0391",
+        "M-A-0379"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0198",
+      "part": "B",
+      "correct": true,
+      "keyword": "in the morning",
+      "retrieved": [
+        "M-B-0588",
+        "M-B-0590",
+        "M-C-0130",
+        "M-A-0261",
+        "M-C-0096",
+        "M-C-0216",
+        "M-B-0290"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0199",
+      "part": "B",
+      "correct": true,
+      "keyword": "morning",
+      "retrieved": [
+        "M-B-0591",
+        "M-A-0086",
+        "M-A-0378",
+        "M-A-0438",
+        "M-A-0106",
+        "M-B-0592",
+        "M-A-0369",
+        "M-C-0136",
+        "M-A-0309",
+        "M-A-0359"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-B-0200",
+      "part": "B",
+      "correct": true,
+      "keyword": "morning",
+      "retrieved": [
+        "M-B-0594",
+        "M-B-0597",
+        "M-B-0516",
+        "M-C-0291",
+        "M-A-0448",
+        "M-A-0153",
+        "M-A-0055",
+        "M-C-0215",
+        "M-A-0172",
+        "M-A-0155"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0001",
+      "part": "C",
+      "correct": true,
+      "keyword": "MegaStore",
+      "retrieved": [
+        "M-C-0003",
+        "M-A-0447",
+        "M-A-0194",
+        "M-C-0004",
+        "M-B-0508",
+        "M-A-0397",
+        "M-B-0513",
+        "M-C-0244",
+        "M-C-0297",
+        "M-B-0399"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0002",
+      "part": "C",
+      "correct": true,
+      "keyword": "Advanced Physics Principles",
+      "retrieved": [
+        "M-C-0006",
+        "M-C-0327",
+        "M-B-0417",
+        "M-A-0375",
+        "M-A-0259",
+        "M-A-0114",
+        "M-C-0278",
+        "M-A-0372",
+        "M-B-0575",
+        "M-C-0247"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0003",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0010",
+        "M-C-0102",
+        "M-B-0170",
+        "M-A-0020",
+        "M-A-0030",
+        "M-B-0591",
+        "M-A-0053",
+        "M-C-0315",
+        "M-A-0225",
+        "M-C-0206"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-C-0004",
+      "part": "C",
+      "correct": true,
+      "keyword": "15mg",
+      "retrieved": [
+        "M-C-0014",
+        "M-A-0112",
+        "M-C-0157",
+        "M-B-0475",
+        "M-B-0213",
+        "M-B-0032",
+        "M-A-0394",
+        "M-B-0063",
+        "M-A-0408",
+        "M-B-0482"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0005",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0104",
+        "M-A-0209",
+        "M-A-0425",
+        "M-A-0320",
+        "M-C-0239",
+        "M-B-0301"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0006",
+      "part": "C",
+      "correct": true,
+      "keyword": "Moonlight Bistro",
+      "retrieved": [
+        "M-C-0019",
+        "M-C-0281",
+        "M-A-0445",
+        "M-A-0194",
+        "M-A-0056",
+        "M-B-0524",
+        "M-A-0323",
+        "M-C-0054",
+        "M-B-0035",
+        "M-C-0302"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0007",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0023",
+        "M-C-0107",
+        "M-A-0014",
+        "M-B-0013",
+        "M-A-0053",
+        "M-A-0073",
+        "M-C-0304",
+        "M-A-0162",
+        "M-A-0357",
+        "M-A-0261"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0008",
+      "part": "C",
+      "correct": true,
+      "keyword": "Maple Lane",
+      "retrieved": [
+        "M-C-0027",
+        "M-B-0362",
+        "M-C-0083",
+        "M-B-0132",
+        "M-B-0576",
+        "M-C-0322",
+        "M-B-0094",
+        "M-A-0122",
+        "M-A-0384",
+        "M-B-0023"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-C-0009",
+      "part": "C",
+      "correct": true,
+      "keyword": "Advanced Quantum Physics, 4th Edition",
+      "retrieved": [
+        "M-C-0030",
+        "M-B-0458",
+        "M-B-0590",
+        "M-B-0537",
+        "M-B-0293",
+        "M-B-0055",
+        "M-A-0049",
+        "M-A-0318",
+        "M-A-0131",
+        "M-A-0231"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0010",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0323",
+        "M-C-0343",
+        "M-A-0055",
+        "M-B-0391",
+        "M-A-0263",
+        "M-A-0334",
+        "M-A-0330",
+        "M-B-0055",
+        "M-A-0115",
+        "M-C-0260"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-C-0011",
+      "part": "C",
+      "correct": true,
+      "keyword": "Physics Mastery",
+      "retrieved": [
+        "M-B-0477",
+        "M-C-0038",
+        "M-C-0209",
+        "M-A-0426",
+        "M-A-0262",
+        "M-A-0125",
+        "M-A-0142",
+        "M-C-0218",
+        "M-A-0002",
+        "M-A-0018"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0012",
+      "part": "C",
+      "correct": true,
+      "keyword": "Advanced Physics Concepts",
+      "retrieved": [
+        "M-C-0040",
+        "M-B-0577",
+        "M-B-0555",
+        "M-B-0581",
+        "M-B-0554",
+        "M-A-0440",
+        "M-B-0567",
+        "M-B-0138",
+        "M-B-0003",
+        "M-A-0311"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0013",
+      "part": "C",
+      "correct": true,
+      "keyword": "penicillin",
+      "retrieved": [
+        "M-C-0114",
+        "M-A-0191",
+        "M-B-0483",
+        "M-C-0044",
+        "M-A-0237",
+        "M-A-0450",
+        "M-A-0010",
+        "M-A-0200",
+        "M-B-0501",
+        "M-A-0027"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0014",
+      "part": "C",
+      "correct": true,
+      "keyword": "medication B",
+      "retrieved": [
+        "M-C-0047",
+        "M-C-0252",
+        "M-A-0111",
+        "M-A-0003",
+        "M-B-0597",
+        "M-B-0231",
+        "M-A-0061",
+        "M-C-0152",
+        "M-B-0185",
+        "M-A-0347"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0015",
+      "part": "C",
+      "correct": true,
+      "keyword": "4 PM",
+      "retrieved": [
+        "M-C-0050",
+        "M-B-0206",
+        "M-A-0247",
+        "M-B-0465",
+        "M-A-0297",
+        "M-B-0482",
+        "M-C-0231",
+        "M-A-0430",
+        "M-A-0035",
+        "M-B-0521"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0016",
+      "part": "C",
+      "correct": true,
+      "keyword": "Organic Chemistry Mastery",
+      "retrieved": [
+        "M-C-0054",
+        "M-C-0055",
+        "M-C-0192",
+        "M-B-0513",
+        "M-A-0011",
+        "M-A-0266",
+        "M-A-0147",
+        "M-A-0023",
+        "M-B-0090",
+        "M-A-0217"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0017",
+      "part": "C",
+      "correct": true,
+      "keyword": "75mg",
+      "retrieved": [
+        "M-C-0058",
+        "M-A-0175",
+        "M-A-0204",
+        "M-A-0123",
+        "M-A-0244",
+        "M-B-0528",
+        "M-B-0148",
+        "M-B-0597",
+        "M-B-0010",
+        "M-A-0057"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-C-0018",
+      "part": "C",
+      "correct": true,
+      "keyword": "resolved completely",
+      "retrieved": [
+        "M-C-0064",
+        "M-C-0063",
+        "M-C-0216",
+        "M-B-0158",
+        "M-A-0360",
+        "M-A-0420",
+        "M-C-0315",
+        "M-B-0563",
+        "M-A-0094",
+        "M-B-0532"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0019",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0066",
+        "M-C-0068",
+        "M-A-0264",
+        "M-B-0137",
+        "M-B-0231",
+        "M-B-0045",
+        "M-A-0399",
+        "M-A-0372",
+        "M-A-0097",
+        "M-B-0357"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0020",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0071",
+        "M-C-0100",
+        "M-B-0515",
+        "M-B-0545",
+        "M-A-0136",
+        "M-A-0002",
+        "M-C-0313"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0021",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0075",
+        "M-A-0208",
+        "M-B-0179",
+        "M-A-0370",
+        "M-B-0008",
+        "M-A-0087",
+        "M-A-0229",
+        "M-A-0371",
+        "M-C-0336"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-C-0022",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0077",
+        "M-C-0217",
+        "M-C-0199",
+        "M-B-0481",
+        "M-A-0020",
+        "M-B-0403",
+        "M-B-0202",
+        "M-B-0206",
+        "M-A-0003",
+        "M-C-0327"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0023",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0080",
+        "M-B-0585",
+        "M-A-0430",
+        "M-C-0125",
+        "M-C-0323",
+        "M-B-0579",
+        "M-C-0307",
+        "M-A-0025",
+        "M-B-0342",
+        "M-A-0346"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0024",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0083",
+        "M-B-0450",
+        "M-C-0036",
+        "M-A-0433",
+        "M-B-0393",
+        "M-B-0524",
+        "M-B-0581",
+        "M-C-0316",
+        "M-A-0412",
+        "M-A-0289"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0025",
+      "part": "C",
+      "correct": true,
+      "keyword": "MarketSquare",
+      "retrieved": [
+        "M-C-0087",
+        "M-A-0020",
+        "M-A-0014",
+        "M-C-0209",
+        "M-A-0397",
+        "M-A-0121",
+        "M-B-0047",
+        "M-B-0142",
+        "M-C-0045",
+        "M-C-0103"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0026",
+      "part": "C",
+      "correct": true,
+      "keyword": "Brand B",
+      "retrieved": [
+        "M-C-0089",
+        "M-C-0004",
+        "M-A-0442",
+        "M-C-0341",
+        "M-B-0478",
+        "M-C-0027",
+        "M-A-0449",
+        "M-B-0149",
+        "M-A-0279",
+        "M-C-0187"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0027",
+      "part": "C",
+      "correct": true,
+      "keyword": "Physics Principles, 10th Edition",
+      "retrieved": [
+        "M-C-0092",
+        "M-B-0402",
+        "M-B-0301",
+        "M-B-0584",
+        "M-B-0576",
+        "M-A-0223",
+        "M-A-0234",
+        "M-B-0214",
+        "M-A-0090"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0028",
+      "part": "C",
+      "correct": true,
+      "keyword": "Botanical Garden Pavilion",
+      "retrieved": [
+        "M-C-0096",
+        "M-A-0293",
+        "M-A-0054",
+        "M-A-0002",
+        "M-A-0425",
+        "M-A-0230",
+        "M-B-0519",
+        "M-A-0307",
+        "M-A-0107",
+        "M-B-0170"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0029",
+      "part": "C",
+      "correct": true,
+      "keyword": "Physics Essentials, 13th Edition",
+      "retrieved": [
+        "M-C-0100",
+        "M-C-0335",
+        "M-C-0150",
+        "M-C-0273",
+        "M-B-0582",
+        "M-B-0447",
+        "M-C-0299",
+        "M-B-0052",
+        "M-B-0251",
+        "M-A-0318"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0030",
+      "part": "C",
+      "correct": true,
+      "keyword": "Advanced Physics, 4th Edition",
+      "retrieved": [
+        "M-C-0102",
+        "M-C-0134",
+        "M-B-0478",
+        "M-B-0176",
+        "M-B-0537",
+        "M-C-0286",
+        "M-B-0393",
+        "M-C-0326",
+        "M-C-0218"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0031",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0427",
+        "M-A-0096",
+        "M-B-0452",
+        "M-A-0255",
+        "M-A-0114",
+        "M-A-0124",
+        "M-B-0142",
+        "M-C-0245",
+        "M-A-0153",
+        "M-B-0483"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-C-0032",
+      "part": "C",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-C-0110",
+        "M-B-0513",
+        "M-A-0422",
+        "M-B-0549",
+        "M-A-0334",
+        "M-C-0343",
+        "M-A-0143",
+        "M-A-0172",
+        "M-A-0149",
+        "M-A-0208"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0033",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0114",
+        "M-C-0021",
+        "M-C-0146",
+        "M-A-0436",
+        "M-C-0326",
+        "M-B-0344",
+        "M-C-0213",
+        "M-C-0208",
+        "M-A-0437",
+        "M-A-0228"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-C-0034",
+      "part": "C",
+      "correct": true,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0080",
+        "M-B-0514",
+        "M-B-0566",
+        "M-C-0279",
+        "M-A-0445",
+        "M-B-0162",
+        "M-B-0083",
+        "M-A-0365",
+        "M-C-0239"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0035",
+      "part": "C",
+      "correct": true,
+      "keyword": "no longer active",
+      "retrieved": [
+        "M-B-0167",
+        "M-A-0248",
+        "M-A-0068",
+        "M-A-0153",
+        "M-B-0170",
+        "M-A-0270",
+        "M-C-0006",
+        "M-C-0322",
+        "M-B-0100",
+        "M-C-0247"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0036",
+      "part": "C",
+      "correct": true,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0022",
+        "M-C-0037",
+        "M-A-0252",
+        "M-A-0244",
+        "M-C-0247",
+        "M-C-0241",
+        "M-A-0351"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-C-0037",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0408",
+        "M-C-0038",
+        "M-B-0546",
+        "M-A-0026",
+        "M-C-0208",
+        "M-C-0313",
+        "M-A-0440",
+        "M-B-0520",
+        "M-A-0080",
+        "M-A-0345"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0038",
+      "part": "C",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0577",
+        "M-A-0383",
+        "M-B-0437",
+        "M-C-0129",
+        "M-C-0327",
+        "M-B-0399",
+        "M-A-0402",
+        "M-A-0303",
+        "M-A-0175",
+        "M-C-0244"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0039",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0130",
+        "M-A-0405",
+        "M-C-0261",
+        "M-B-0563",
+        "M-B-0549",
+        "M-A-0253",
+        "M-A-0445",
+        "M-A-0055",
+        "M-C-0306",
+        "M-C-0329"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0040",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0135",
+        "M-A-0409",
+        "M-B-0442",
+        "M-B-0530",
+        "M-A-0436",
+        "M-A-0010",
+        "M-A-0037",
+        "M-A-0036",
+        "M-C-0195"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-C-0041",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0449",
+        "M-C-0139",
+        "M-A-0006",
+        "M-B-0365",
+        "M-B-0149",
+        "M-B-0412",
+        "M-A-0177",
+        "M-A-0156",
+        "M-B-0110"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0042",
+      "part": "C",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-A-0184",
+        "M-A-0326",
+        "M-A-0109",
+        "M-A-0414",
+        "M-A-0362",
+        "M-B-0166",
+        "M-B-0188",
+        "M-A-0083",
+        "M-A-0383",
+        "M-A-0001"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0043",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0296",
+        "M-C-0327",
+        "M-C-0145",
+        "M-A-0293",
+        "M-B-0133",
+        "M-C-0338",
+        "M-B-0186",
+        "M-B-0281",
+        "M-A-0040",
+        "M-A-0361"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0044",
+      "part": "C",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0466",
+        "M-B-0192",
+        "M-C-0329",
+        "M-A-0204",
+        "M-A-0411",
+        "M-A-0091",
+        "M-A-0155",
+        "M-C-0020",
+        "M-C-0179",
+        "M-A-0287"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-C-0045",
+      "part": "C",
+      "correct": true,
+      "keyword": "expired",
+      "retrieved": [
+        "M-B-0440",
+        "M-A-0200",
+        "M-B-0523",
+        "M-B-0003",
+        "M-C-0228",
+        "M-B-0040",
+        "M-B-0162"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-C-0046",
+      "part": "C",
+      "correct": true,
+      "keyword": "Calculus Essentials, 2nd Ed.",
+      "retrieved": [
+        "M-C-0152",
+        "M-A-0027",
+        "M-A-0085",
+        "M-B-0281",
+        "M-A-0446",
+        "M-A-0175",
+        "M-A-0016",
+        "M-A-0123",
+        "M-A-0329",
+        "M-A-0310"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0047",
+      "part": "C",
+      "correct": true,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0221",
+        "M-C-0157",
+        "M-C-0234",
+        "M-C-0292",
+        "M-A-0339",
+        "M-A-0372",
+        "M-A-0009",
+        "M-C-0108",
+        "M-C-0017",
+        "M-C-0039"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0048",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0170",
+        "M-A-0042",
+        "M-C-0255",
+        "M-C-0154",
+        "M-A-0448",
+        "M-B-0086",
+        "M-B-0527",
+        "M-A-0294",
+        "M-B-0094",
+        "M-C-0119"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0049",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0180",
+        "M-A-0165",
+        "M-B-0164",
+        "M-C-0163",
+        "M-C-0052",
+        "M-C-0342",
+        "M-A-0278",
+        "M-C-0295",
+        "M-A-0071",
+        "M-C-0211"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0050",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-B-0577",
+        "M-C-0108",
+        "M-B-0434",
+        "M-A-0450",
+        "M-C-0030",
+        "M-A-0143",
+        "M-A-0111",
+        "M-A-0397",
+        "M-A-0092",
+        "M-A-0066"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0051",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-A-0112",
+        "M-C-0169",
+        "M-C-0212",
+        "M-B-0521",
+        "M-B-0373",
+        "M-B-0484",
+        "M-C-0135",
+        "M-B-0536",
+        "M-B-0328",
+        "M-B-0034"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0052",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0174",
+        "M-B-0177",
+        "M-A-0070",
+        "M-A-0006",
+        "M-C-0132",
+        "M-C-0107",
+        "M-A-0383",
+        "M-A-0429",
+        "M-B-0368",
+        "M-C-0084"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0053",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0177",
+        "M-C-0269",
+        "M-C-0134",
+        "M-B-0464",
+        "M-C-0111",
+        "M-C-0259",
+        "M-C-0341",
+        "M-A-0316",
+        "M-A-0136",
+        "M-B-0156"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0054",
+      "part": "C",
+      "correct": true,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0180",
+        "M-A-0159",
+        "M-A-0020",
+        "M-A-0293",
+        "M-C-0053",
+        "M-B-0281",
+        "M-A-0032",
+        "M-B-0430",
+        "M-B-0396"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0055",
+      "part": "C",
+      "correct": true,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0331",
+        "M-C-0184",
+        "M-B-0566",
+        "M-B-0109",
+        "M-A-0391",
+        "M-A-0212",
+        "M-A-0324",
+        "M-B-0466",
+        "M-C-0121",
+        "M-C-0095"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0056",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0187",
+        "M-A-0038",
+        "M-A-0378",
+        "M-B-0116",
+        "M-B-0356",
+        "M-A-0058",
+        "M-A-0383",
+        "M-A-0268",
+        "M-A-0301",
+        "M-C-0260"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0057",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0191",
+        "M-C-0190",
+        "M-C-0083",
+        "M-A-0303",
+        "M-A-0213",
+        "M-C-0228",
+        "M-A-0262",
+        "M-B-0105",
+        "M-A-0121",
+        "M-C-0195"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0058",
+      "part": "C",
+      "correct": true,
+      "keyword": "Chapter 2",
+      "retrieved": [
+        "M-C-0192",
+        "M-C-0194",
+        "M-A-0081",
+        "M-A-0108",
+        "M-B-0231",
+        "M-B-0585",
+        "M-B-0250",
+        "M-A-0170",
+        "M-A-0374",
+        "M-B-0042"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0059",
+      "part": "C",
+      "correct": true,
+      "keyword": "120/80 mmHg",
+      "retrieved": [
+        "M-C-0195",
+        "M-A-0201",
+        "M-C-0198",
+        "M-C-0197",
+        "M-C-0178",
+        "M-C-0313",
+        "M-B-0278",
+        "M-A-0240",
+        "M-A-0238",
+        "M-B-0435"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0060",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0201",
+        "M-A-0104",
+        "M-C-0176",
+        "M-C-0333",
+        "M-C-0285",
+        "M-C-0264",
+        "M-B-0482",
+        "M-C-0342",
+        "M-C-0124",
+        "M-C-0034"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0061",
+      "part": "C",
+      "correct": true,
+      "keyword": "200 yuan",
+      "retrieved": [
+        "M-C-0205",
+        "M-C-0202",
+        "M-B-0026",
+        "M-C-0269",
+        "M-A-0250",
+        "M-A-0032",
+        "M-A-0177",
+        "M-B-0371",
+        "M-A-0321",
+        "M-A-0109"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0062",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0208",
+        "M-A-0398",
+        "M-C-0206",
+        "M-C-0209",
+        "M-A-0214",
+        "M-A-0438",
+        "M-B-0505",
+        "M-B-0590",
+        "M-C-0176",
+        "M-A-0113"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0063",
+      "part": "C",
+      "correct": true,
+      "keyword": "300 yuan",
+      "retrieved": [
+        "M-C-0212",
+        "M-C-0210",
+        "M-A-0276",
+        "M-A-0230",
+        "M-A-0086",
+        "M-A-0287",
+        "M-B-0537",
+        "M-B-0073",
+        "M-C-0019",
+        "M-C-0266"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0064",
+      "part": "C",
+      "correct": true,
+      "keyword": "10mg daily",
+      "retrieved": [
+        "M-C-0213",
+        "M-C-0215",
+        "M-A-0183",
+        "M-B-0440",
+        "M-B-0124",
+        "M-B-0476",
+        "M-B-0365",
+        "M-A-0051",
+        "M-B-0406",
+        "M-B-0157"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0065",
+      "part": "C",
+      "correct": true,
+      "keyword": "120/80 mmHg",
+      "retrieved": [
+        "M-C-0216",
+        "M-C-0180",
+        "M-A-0316",
+        "M-B-0561",
+        "M-B-0593",
+        "M-A-0195",
+        "M-A-0411",
+        "M-B-0064",
+        "M-A-0171"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0066",
+      "part": "C",
+      "correct": true,
+      "keyword": "500mg",
+      "retrieved": [
+        "M-C-0058",
+        "M-C-0219",
+        "M-C-0221",
+        "M-C-0215",
+        "M-C-0224",
+        "M-B-0146",
+        "M-B-0166",
+        "M-A-0105",
+        "M-A-0428",
+        "M-C-0316"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0067",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0222",
+        "M-A-0180",
+        "M-A-0175",
+        "M-C-0224",
+        "M-B-0559",
+        "M-B-0380",
+        "M-A-0087",
+        "M-A-0366",
+        "M-C-0338",
+        "M-C-0116"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0068",
+      "part": "C",
+      "correct": true,
+      "keyword": "120/80 mmHg",
+      "retrieved": [
+        "M-C-0225",
+        "M-C-0227",
+        "M-C-0228",
+        "M-A-0190",
+        "M-C-0047",
+        "M-B-0179",
+        "M-B-0301",
+        "M-B-0497",
+        "M-B-0022",
+        "M-B-0158"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0069",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0231",
+        "M-B-0090",
+        "M-B-0419",
+        "M-C-0308",
+        "M-B-0170",
+        "M-B-0544",
+        "M-A-0007",
+        "M-A-0327",
+        "M-A-0124",
+        "M-A-0325"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-C-0070",
+      "part": "C",
+      "correct": true,
+      "keyword": "100 dollars per month",
+      "retrieved": [
+        "M-C-0232",
+        "M-B-0070",
+        "M-B-0002",
+        "M-C-0234",
+        "M-C-0327",
+        "M-B-0566",
+        "M-B-0490",
+        "M-A-0371",
+        "M-C-0299",
+        "M-A-0064"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0071",
+      "part": "C",
+      "correct": true,
+      "keyword": "9 AM to 5 PM",
+      "retrieved": [
+        "M-C-0235",
+        "M-B-0522",
+        "M-B-0231",
+        "M-B-0128",
+        "M-C-0338",
+        "M-A-0437",
+        "M-A-0385",
+        "M-B-0170",
+        "M-B-0040",
+        "M-B-0384"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0072",
+      "part": "C",
+      "correct": true,
+      "keyword": "Type 2 diabetes",
+      "retrieved": [
+        "M-A-0148",
+        "M-C-0240",
+        "M-C-0238",
+        "M-C-0234",
+        "M-A-0307",
+        "M-B-0540",
+        "M-B-0231",
+        "M-B-0266"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0073",
+      "part": "C",
+      "correct": true,
+      "keyword": "200 yuan",
+      "retrieved": [
+        "M-C-0244",
+        "M-C-0241",
+        "M-A-0199",
+        "M-B-0358",
+        "M-A-0143",
+        "M-B-0131",
+        "M-A-0242",
+        "M-A-0279",
+        "M-C-0191",
+        "M-A-0426"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0074",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0245",
+        "M-C-0247",
+        "M-C-0088",
+        "M-B-0082",
+        "M-A-0108",
+        "M-A-0067",
+        "M-A-0384",
+        "M-A-0425",
+        "M-C-0149",
+        "M-B-0183"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0075",
+      "part": "C",
+      "correct": true,
+      "keyword": "200 dollars",
+      "retrieved": [
+        "M-C-0248",
+        "M-C-0251",
+        "M-C-0211",
+        "M-B-0218",
+        "M-A-0201",
+        "M-A-0019",
+        "M-A-0232",
+        "M-A-0197",
+        "M-B-0510",
+        "M-A-0348"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0076",
+      "part": "C",
+      "correct": true,
+      "keyword": "50mg daily",
+      "retrieved": [
+        "M-C-0252",
+        "M-A-0126",
+        "M-B-0576",
+        "M-A-0036",
+        "M-C-0283",
+        "M-A-0376",
+        "M-A-0372",
+        "M-B-0492",
+        "M-A-0304",
+        "M-A-0326"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0077",
+      "part": "C",
+      "correct": true,
+      "keyword": "20mg",
+      "retrieved": [
+        "M-C-0255",
+        "M-C-0257",
+        "M-A-0150",
+        "M-A-0363",
+        "M-B-0068",
+        "M-C-0333",
+        "M-C-0122",
+        "M-C-0031",
+        "M-B-0468",
+        "M-A-0411"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0078",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0259",
+        "M-C-0071",
+        "M-C-0261",
+        "M-C-0262",
+        "M-A-0023",
+        "M-C-0047",
+        "M-B-0049",
+        "M-C-0267"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0079",
+      "part": "C",
+      "correct": true,
+      "keyword": "10mg daily",
+      "retrieved": [
+        "M-C-0263",
+        "M-C-0266",
+        "M-B-0588",
+        "M-A-0104",
+        "M-B-0466",
+        "M-A-0003",
+        "M-B-0045",
+        "M-B-0011",
+        "M-A-0285",
+        "M-A-0251"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0080",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0269",
+        "M-C-0267",
+        "M-A-0126",
+        "M-C-0270",
+        "M-A-0201",
+        "M-B-0487",
+        "M-B-0382",
+        "M-C-0066",
+        "M-B-0157",
+        "M-A-0213"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0081",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0273",
+        "M-C-0274",
+        "M-C-0286",
+        "M-A-0376",
+        "M-B-0052",
+        "M-B-0387",
+        "M-B-0023",
+        "M-C-0187",
+        "M-B-0045",
+        "M-A-0342"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0082",
+      "part": "C",
+      "correct": true,
+      "keyword": "Ancient Greek philosophy",
+      "retrieved": [
+        "M-C-0276",
+        "M-C-0275",
+        "M-B-0455",
+        "M-B-0481",
+        "M-B-0546",
+        "M-C-0312",
+        "M-B-0550",
+        "M-A-0348",
+        "M-A-0247",
+        "M-A-0142"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0083",
+      "part": "C",
+      "correct": true,
+      "keyword": "Blue Bean Cafe",
+      "retrieved": [
+        "M-C-0278",
+        "M-C-0279",
+        "M-B-0524",
+        "M-C-0306",
+        "M-A-0435",
+        "M-A-0284",
+        "M-C-0023",
+        "M-B-0585",
+        "M-B-0501"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0084",
+      "part": "C",
+      "correct": true,
+      "keyword": "Python",
+      "retrieved": [
+        "M-C-0282",
+        "M-C-0284",
+        "M-C-0283",
+        "M-C-0321",
+        "M-A-0064",
+        "M-C-0324",
+        "M-B-0558",
+        "M-A-0413",
+        "M-B-0281",
+        "M-A-0326"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0085",
+      "part": "C",
+      "correct": true,
+      "keyword": "Spanish",
+      "retrieved": [
+        "M-C-0288",
+        "M-C-0286",
+        "M-C-0287",
+        "M-A-0302",
+        "M-B-0008",
+        "M-B-0467",
+        "M-A-0397",
+        "M-C-0244",
+        "M-C-0257",
+        "M-A-0133"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0086",
+      "part": "C",
+      "correct": true,
+      "keyword": "Khan Academy",
+      "retrieved": [
+        "M-C-0290",
+        "M-C-0291",
+        "M-C-0339",
+        "M-B-0524",
+        "M-C-0136",
+        "M-B-0024",
+        "M-A-0333",
+        "M-A-0356",
+        "M-A-0379",
+        "M-C-0263"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0087",
+      "part": "C",
+      "correct": false,
+      "keyword": "",
+      "retrieved": [
+        "M-C-0296",
+        "M-B-0590",
+        "M-B-0588",
+        "M-B-0170",
+        "M-A-0354",
+        "M-B-0452",
+        "M-A-0356",
+        "M-B-0110",
+        "M-A-0205"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0088",
+      "part": "C",
+      "correct": true,
+      "keyword": "French",
+      "retrieved": [
+        "M-C-0299",
+        "M-C-0297",
+        "M-C-0298",
+        "M-C-0300",
+        "M-B-0499",
+        "M-C-0301",
+        "M-B-0567",
+        "M-B-0147",
+        "M-A-0301",
+        "M-A-0006"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0089",
+      "part": "C",
+      "correct": true,
+      "keyword": "French",
+      "retrieved": [
+        "M-C-0302",
+        "M-C-0304",
+        "M-A-0393",
+        "M-B-0193",
+        "M-A-0244",
+        "M-B-0090",
+        "M-B-0052",
+        "M-B-0486",
+        "M-A-0032",
+        "M-A-0252"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0090",
+      "part": "C",
+      "correct": true,
+      "keyword": "French",
+      "retrieved": [
+        "M-C-0306",
+        "M-C-0308",
+        "M-C-0307",
+        "M-C-0309",
+        "M-A-0355",
+        "M-A-0353",
+        "M-A-0098",
+        "M-A-0190",
+        "M-A-0339",
+        "M-A-0112"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0091",
+      "part": "C",
+      "correct": true,
+      "keyword": "China's Dynasties Explained",
+      "retrieved": [
+        "M-C-0310",
+        "M-C-0311",
+        "M-A-0079",
+        "M-C-0215",
+        "M-B-0009",
+        "M-A-0307",
+        "M-A-0426",
+        "M-A-0088",
+        "M-B-0576",
+        "M-A-0097"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0092",
+      "part": "C",
+      "correct": true,
+      "keyword": "Japanese",
+      "retrieved": [
+        "M-C-0313",
+        "M-C-0315",
+        "M-B-0581",
+        "M-B-0515",
+        "M-A-0361",
+        "M-B-0016",
+        "M-C-0198",
+        "M-A-0009",
+        "M-B-0183",
+        "M-A-0241"
+      ],
+      "n_superseded": 1
+    },
+    {
+      "id": "TC-C-0093",
+      "part": "C",
+      "correct": true,
+      "keyword": "Khan Academy",
+      "retrieved": [
+        "M-C-0319",
+        "M-C-0317",
+        "M-C-0318",
+        "M-C-0344",
+        "M-B-0541",
+        "M-A-0373",
+        "M-A-0024",
+        "M-B-0083",
+        "M-A-0248",
+        "M-B-0343"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0094",
+      "part": "C",
+      "correct": true,
+      "keyword": "Spanish",
+      "retrieved": [
+        "M-C-0321",
+        "M-C-0322",
+        "M-C-0286",
+        "M-C-0324",
+        "M-B-0499",
+        "M-A-0322",
+        "M-B-0536",
+        "M-C-0047",
+        "M-A-0387",
+        "M-A-0426"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0095",
+      "part": "C",
+      "correct": true,
+      "keyword": "flashcards",
+      "retrieved": [
+        "M-C-0325",
+        "M-C-0068",
+        "M-C-0323",
+        "M-B-0569",
+        "M-C-0328",
+        "M-A-0005",
+        "M-A-0364",
+        "M-A-0397",
+        "M-A-0282",
+        "M-B-0183"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-C-0096",
+      "part": "C",
+      "correct": true,
+      "keyword": "Ibuprofen",
+      "retrieved": [
+        "M-C-0329",
+        "M-C-0330",
+        "M-C-0331",
+        "M-C-0184",
+        "M-C-0339",
+        "M-B-0513",
+        "M-A-0056",
+        "M-A-0015",
+        "M-A-0306",
+        "M-B-0493"
+      ],
+      "n_superseded": 2
+    },
+    {
+      "id": "TC-C-0097",
+      "part": "C",
+      "correct": true,
+      "keyword": "Introduction to Calculus",
+      "retrieved": [
+        "M-C-0333",
+        "M-C-0334",
+        "M-A-0266",
+        "M-C-0228",
+        "M-A-0159",
+        "M-B-0120"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0098",
+      "part": "C",
+      "correct": true,
+      "keyword": "local community center",
+      "retrieved": [
+        "M-C-0336",
+        "M-C-0338",
+        "M-A-0428",
+        "M-B-0558",
+        "M-B-0475",
+        "M-A-0444",
+        "M-B-0023",
+        "M-A-0080",
+        "M-A-0451",
+        "M-C-0192"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0099",
+      "part": "C",
+      "correct": true,
+      "keyword": "DuoLingo",
+      "retrieved": [
+        "M-C-0339",
+        "M-C-0340",
+        "M-C-0341",
+        "M-B-0572",
+        "M-A-0374",
+        "M-A-0045",
+        "M-A-0359",
+        "M-A-0243",
+        "M-B-0092",
+        "M-A-0097"
+      ],
+      "n_superseded": 0
+    },
+    {
+      "id": "TC-C-0100",
+      "part": "C",
+      "correct": true,
+      "keyword": "Spanish",
+      "retrieved": [
+        "M-C-0343",
+        "M-C-0344",
+        "M-B-0539",
+        "M-B-0458",
+        "M-B-0466",
+        "M-A-0386",
+        "M-A-0263",
+        "M-B-0442",
+        "M-C-0235",
+        "M-A-0246"
+      ],
+      "n_superseded": 0
+    }
+  ]
+}

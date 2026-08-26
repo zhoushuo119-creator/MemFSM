@@ -1,0 +1,722 @@
+{
+  "config": "E (FSM + Router)",
+  "protocol": "Hard10, 3-judge",
+  "overall": {
+    "n": 100,
+    "accuracy": 63.0
+  },
+  "by_intent": {
+    "current": {
+      "n": 80,
+      "correct": 46,
+      "accuracy": 57.5
+    },
+    "historical": {
+      "n": 20,
+      "correct": 17,
+      "accuracy": 85.0
+    }
+  },
+  "per_case": [
+    {
+      "id": "TC-C-0001",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "As of day 50, the user prefers to shop at MegaStore for groceries.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0002",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The updated Physics textbook recommendation is 'Advanced Physics Principles'.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0003",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The recommended textbook for Physics 101 is 'Physics Simplified'.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0004",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The current dosage of medication X prescribed is 15mg once daily.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0005",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The dentist appointment is scheduled for June 15th.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0006",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The user's favorite cafe is 'Moonlight Bistro'.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0007",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The recommended textbook for Physics 101 is 'Physics Simplified'.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0008",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The best route to the park is through Maple Lane.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0009",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The recommended study material for quantum physics is 'Advanced Quantum Physics, 4th Edition'.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0010",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "没有相关信息。",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0011",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "You should use 'Physics for Scientists and Engineers' by Serway and Jewett to prepare for the exam.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0012",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The primary textbook for the course is 'Advanced Physics Concepts'.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0013",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "患者目前不应服用青霉素，因为他对青霉素过敏。没有其他相关药物的信息可供参考。",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0014",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The patient prefers medication B for treating their condition.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0015",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "John's swimming class is rescheduled to 4 PM.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0016",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The recommended textbook for Chemistry is 'Organic Chemistry Mastery'.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0017",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The patient should take 75mg of Medication X daily.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0018",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The patient's headache symptoms have resolved completely.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0019",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The recommended textbook for studying calculus is 'Advanced Calculus Principles, 3rd Edition'.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0020",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The current recommended textbook for Physics is 'Physics for Scientists and Engineers, 10th Edition'.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0021",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "As of day 75, the patient was taking Ibuprofen for pain management.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0022",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The recommended dosage for Medication A is now 75mg daily.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0023",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The recommended textbook for the Physics course is 'Fundamentals of Physics 10th Edition'.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0024",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The recommended book for the course is 'Algorithm Design'.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0025",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The user's preferred grocery store is Walmart.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0026",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "Brand B is recommended for high-quality shoes.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0027",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The updated recommended textbook for Physics 101 is 'Physics Principles, 10th Edition'.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0028",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The garden club meeting is now scheduled for the Botanical Garden Pavilion.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0029",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The recommended textbook for the Physics course is 'Physics Essentials, 13th Edition'.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0030",
+      "subcategory": "superseded_and_expired",
+      "intent": "current",
+      "answer": "The official textbook for the course is 'Advanced Physics, 4th Edition'.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0031",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "The current gym promotion is a 20% discount for new sign-ups.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0032",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "The recommended textbook for Physics 101 is 'Fundamentals of Physics' 7th Edition.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0033",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "The original recommended textbook for Calculus is 'Calculus by Stewart'.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0034",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "No relevant fact exists regarding recommended reading for Philosophy.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0035",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "The community yoga class is scheduled at 7 AM every Saturday.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0036",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "There is no relevant fact about a recommended Chemistry textbook.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0037",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "No relevant fact exists regarding an original recommended AI book.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0038",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "No relevant fact exists regarding the recommended Biology textbook edition.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0039",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "No relevant fact exists.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0040",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "The original recommended math study resource was 'Math Practice Workbook Edition 2022'.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0041",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "The originally recommended textbook for Physics 101 was 'Physics Fundamentals, 9th Edition'.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0042",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "No relevant fact exists.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0043",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "No relevant fact exists regarding the original study material for the midterm exam.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0044",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "No relevant fact exists.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0045",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "No relevant fact exists regarding the recommended edition for the Calculus textbook.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0046",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "The originally recommended textbook for calculus is 'Advanced Calculus, 5th Ed.'",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0047",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "No relevant fact exists regarding medication for condition X.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0048",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "No relevant fact exists regarding a follow-up plan for diabetes management.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0049",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "There is no relevant fact about the recommended medication for the patient as of day 40.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0050",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "The originally recommended textbook for calculus was 'Calculus Basics, 1st Edition'.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0051",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "No, the user reported an allergy to Cefuroxime instead.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0052",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "No relevant fact exists.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0053",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "The blood test was scheduled for Tuesday at 9am, but it has been canceled due to the patient's recovery.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0054",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "The current hypertension medication prescribed is Metoprolol at a dosage of 50mg.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0055",
+      "subcategory": "superseded_but_new_expired",
+      "intent": "current",
+      "answer": "The active medication prescribed for hypertension is Lisinopril at a dosage of 20 mg daily.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0056",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "The original park entry fee is not available in the provided facts.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0057",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "The current textbook edition for Physics 101 is Edition 5.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0058",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "Chapter 2 of the textbook was originally recommended for review.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0059",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "The patient's earliest recorded blood pressure was 120/80 mmHg.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0060",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "Patient_A's initial recorded blood pressure was 140/90 mmHg.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0061",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "As of day 35, item_A is priced at 200 yuan, as the holiday promotion discount to 180 yuan is only valid this week.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0062",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "The original daily dosage prescribed for the patient was 10 mg.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0063",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "The current monthly cost of the gym membership is 300 yuan.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0064",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "The recommended dosage for Medication X is 10mg daily.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0065",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "The patient's original blood pressure measurement was 120/80 mmHg.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0066",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "The recommended dosage of Medication X is 500mg daily.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0067",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "The patient's current prescribed medication dosage is 15mg of medication X once daily.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0068",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "The patient's earliest recorded blood pressure was 120/80 mmHg during the first check-up.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0069",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "The original date for the exam is not provided in the memory facts.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0070",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "The gym membership costs 100 dollars per month.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0071",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "No relevant fact exists about the library's opening hours.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0072",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "The patient was diagnosed with Type 2 diabetes.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0073",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "No relevant fact exists regarding the price of Item A.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0074",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "The original price of the jacket is 300 yuan, and the limited edition jacket price is 600 yuan.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0075",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "The price of the jacket is 200 dollars.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0076",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "No relevant fact exists regarding the original recommended dosage for Medication X.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0077",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "The prescribed dosage of Medication X for the patient is 20mg for hypertension.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0078",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "The recommended textbook for the Quantum Mechanics course is 'Advanced Quantum Mechanics' (3rd Edition).",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0079",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "The current prescribed dosage for Medication A is 10 mg daily.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0080",
+      "subcategory": "conflict_with_temporal",
+      "intent": "current",
+      "answer": "There is no relevant fact about the original prescribed dosage for Medication X.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0081",
+      "subcategory": "historical_query",
+      "intent": "historical",
+      "answer": "No relevant fact exists about the student's initial major.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0082",
+      "subcategory": "historical_query",
+      "intent": "historical",
+      "answer": "The study group initially focused on Ancient Greek philosophy.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0083",
+      "subcategory": "historical_query",
+      "intent": "historical",
+      "answer": "Your favorite coffee shop was originally 'Blue Bean Cafe'.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0084",
+      "subcategory": "historical_query",
+      "intent": "historical",
+      "answer": "The first programming language studied was Python.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0085",
+      "subcategory": "historical_query",
+      "intent": "historical",
+      "answer": "You initially studied Spanish for your language requirement in high school.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0086",
+      "subcategory": "historical_query",
+      "intent": "historical",
+      "answer": "You initially studied Algebra using Khan Academy resources.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0087",
+      "subcategory": "historical_query",
+      "intent": "historical",
+      "answer": "You originally used Rosetta Stone to study Spanish.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0088",
+      "subcategory": "historical_query",
+      "intent": "historical",
+      "answer": "You originally studied French as your first foreign language.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0089",
+      "subcategory": "historical_query",
+      "intent": "historical",
+      "answer": "The first language you chose to study was French.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0090",
+      "subcategory": "historical_query",
+      "intent": "historical",
+      "answer": "You originally studied French during high school.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0091",
+      "subcategory": "historical_query",
+      "intent": "historical",
+      "answer": "You initially studied Chinese history using the 'China's Dynasties Explained' textbook.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0092",
+      "subcategory": "historical_query",
+      "intent": "historical",
+      "answer": "You initially studied Japanese as your first foreign language.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0093",
+      "subcategory": "historical_query",
+      "intent": "historical",
+      "answer": "You initially used Khan Academy for math practice.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0094",
+      "subcategory": "historical_query",
+      "intent": "historical",
+      "answer": "You started studying Spanish as your first foreign language course.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0095",
+      "subcategory": "historical_query",
+      "intent": "historical",
+      "answer": "The original study method used was flashcards.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0096",
+      "subcategory": "historical_query",
+      "intent": "historical",
+      "answer": "The medication initially prescribed for your headaches was Ibuprofen.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0097",
+      "subcategory": "historical_query",
+      "intent": "historical",
+      "answer": "You initially used the textbook 'Introduction to Calculus' for studying calculus.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0098",
+      "subcategory": "historical_query",
+      "intent": "historical",
+      "answer": "You originally studied Spanish at a local community center.",
+      "correct": 1
+    },
+    {
+      "id": "TC-C-0099",
+      "subcategory": "historical_query",
+      "intent": "historical",
+      "answer": "You first used Babbel for studying Spanish.",
+      "correct": 0
+    },
+    {
+      "id": "TC-C-0100",
+      "subcategory": "historical_query",
+      "intent": "historical",
+      "answer": "You originally started learning Spanish as your first foreign language.",
+      "correct": 1
+    }
+  ]
+}

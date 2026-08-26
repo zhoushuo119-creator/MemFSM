@@ -1,0 +1,24 @@
+{
+  "method": "MemFSM Dense+FSM (paper-faithful)",
+  "encoder": "contriever",
+  "subset": "262k",
+  "emb_threshold": 0.7,
+  "top_k": 10,
+  "candidate_over_fetch": 20,
+  "chunk_baseline": 26,
+  "memfsm": 71,
+  "total": 200,
+  "per_source": {
+    "factconsolidation_mh_262k": {
+      "chunk_baseline": 2,
+      "memfsm": 8,
+      "total": 100
+    },
+    "factconsolidation_sh_262k": {
+      "chunk_baseline": 24,
+      "memfsm": 63,
+      "total": 100
+    }
+  },
+  "llm_cache_size": 7890
+}

@@ -1,0 +1,102 @@
+{
+  "progress_convs": 10,
+  "model": "gpt-4o-mini",
+  "forget_stats": [
+    {
+      "conv": "conv-26",
+      "total": 184,
+      "kept": 0,
+      "dropped": 184,
+      "forget_rate": 1.0
+    },
+    {
+      "conv": "conv-30",
+      "total": 169,
+      "kept": 0,
+      "dropped": 169,
+      "forget_rate": 1.0
+    },
+    {
+      "conv": "conv-41",
+      "total": 324,
+      "kept": 0,
+      "dropped": 324,
+      "forget_rate": 1.0
+    },
+    {
+      "conv": "conv-42",
+      "total": 266,
+      "kept": 0,
+      "dropped": 266,
+      "forget_rate": 1.0
+    },
+    {
+      "conv": "conv-43",
+      "total": 267,
+      "kept": 0,
+      "dropped": 267,
+      "forget_rate": 1.0
+    },
+    {
+      "conv": "conv-44",
+      "total": 277,
+      "kept": 0,
+      "dropped": 277,
+      "forget_rate": 1.0
+    },
+    {
+      "conv": "conv-47",
+      "total": 268,
+      "kept": 0,
+      "dropped": 268,
+      "forget_rate": 1.0
+    },
+    {
+      "conv": "conv-48",
+      "total": 291,
+      "kept": 0,
+      "dropped": 291,
+      "forget_rate": 1.0
+    },
+    {
+      "conv": "conv-49",
+      "total": 240,
+      "kept": 0,
+      "dropped": 240,
+      "forget_rate": 1.0
+    },
+    {
+      "conv": "conv-50",
+      "total": 255,
+      "kept": 0,
+      "dropped": 255,
+      "forget_rate": 1.0
+    }
+  ],
+  "results": {
+    "temporal": {
+      "n": 321,
+      "f1": 0.0
+    },
+    "_all": {
+      "n": 1986,
+      "f1": 0.22356495468277945
+    },
+    "multi-hop": {
+      "n": 96,
+      "f1": 0.0
+    },
+    "single-hop": {
+      "n": 282,
+      "f1": 0.0
+    },
+    "open-domain": {
+      "n": 841,
+      "f1": 0.0
+    },
+    "adversarial": {
+      "n": 446,
+      "f1": 0.9955156950672646
+    }
+  }
+}

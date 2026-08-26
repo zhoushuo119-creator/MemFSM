@@ -1,0 +1,26 @@
+{
+  "system": "Mem0",
+  "overall": {
+    "correct": 323,
+    "total": 600,
+    "pct": 53.833333333333336,
+    "stale_rate": 0.0
+  },
+  "per_type": {
+    "slow": {
+      "correct": 115,
+      "total": 220,
+      "stale": 0
+    },
+    "never": {
+      "correct": 118,
+      "total": 225,
+      "stale": 0
+    },
+    "fast": {
+      "correct": 90,
+      "total": 155,
+      "stale": 0
+    }
+  }
+}

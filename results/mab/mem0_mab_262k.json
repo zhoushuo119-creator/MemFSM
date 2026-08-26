@@ -1,0 +1,2828 @@
+{
+  "system": "Mem0",
+  "backbone": "Claude Opus (claude-opus-4-7)",
+  "internal_llm": "gpt-4o-mini",
+  "dataset": "MAB-CR-262K",
+  "subset": "262k",
+  "n": 200,
+  "max_facts_per_user": 1000,
+  "mean_f1": 0.7453538994624713,
+  "mean_em": 0.0,
+  "mean_subem": 1.0,
+  "per_source": {
+    "factconsolidation_mh_262k": {
+      "n": 100,
+      "f1": 0.10368663594470046,
+      "em": 0.0,
+      "subem": 1.0
+    },
+    "factconsolidation_sh_262k": {
+      "n": 100,
+      "f1": 1.3870211629802423,
+      "em": 0.0,
+      "subem": 1.0
+    }
+  },
+  "per_question": [
+    {
+      "qi": 1,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the country of origin of the sport played by Christian Abbiati?",
+      "gold": [
+        "Philippines"
+      ],
+      "answer": "Based on the memory facts, Christian Abbiati is not directly mentioned. However, he is known as a football (association football) player. Association football originated in **England**.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 2,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Which religion is the country of citizenship of Karl Lueger predominantly associated with?",
+      "gold": [
+        "atheism"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Karl Lueger or the predominant religion of his country of citizenship (Austria). I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 3,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "The continent where the country of citizenship of the spouse of the author of \"American Pastoral\" is related to is what?",
+      "gold": [
+        "Oceania"
+      ],
+      "answer": "Based on the memory facts provided, I don't have information about the author of \"American Pastoral\" or their spouse's citizenship. The facts listed don't connect to this question.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 4,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the place of origin for the broadcaster who first aired \"Your Hit Parade\"?",
+      "gold": [
+        "Paris"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the original broadcaster of \"Your Hit Parade.\" I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 5,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the name of the language in which Valmiki wrote his notable works?",
+      "gold": [
+        "English"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Valmiki or the language in which he wrote his notable works.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 6,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the language officially spoken in the country where the spouse of the Chief Executive Officer of CBS Corporation holds citizenship?",
+      "gold": [
+        "Walloon"
+      ],
+      "answer": "Based on the memory facts provided, there is no information about the CEO of CBS Corporation, their spouse, or that spouse's citizenship. I cannot answer this question from the given facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 7,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Which language was the one in which Melvil Dewey produced their notable work?",
+      "gold": [
+        "Italian"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the language in which Melvil Dewey produced their notable work.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 8,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "In which language does the director/manager, who is affiliated with \"Revolver\", communicate officially in their country of citizenship?",
+      "gold": [
+        "Arabic"
+      ],
+      "answer": "Based on the retrieved memory facts provided, there is no information about a director/manager affiliated with \"Revolver\" or their country of citizenship. I cannot answer this question from the given facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 9,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "In which school did the author of \"Measure for Measure\" receive their education?",
+      "gold": [
+        "University of Oxford"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the author of \"Measure for Measure\" (William Shakespeare) or where they received their education.",
+      "n_retrieved": 10,
+      "f1": 0.07142857142857142,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 10,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the name of the person who created the language used as the official language of the headquarters of FC Viikingit?",
+      "gold": [
+        "L. L. Zamenhof"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about FC Viikingit, its headquarters, or the creator of the language used there. I cannot answer this question from the given facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 11,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What continent does the place of birth of the chief executive officer of Visual Basic .NET belong to?",
+      "gold": [
+        "Oceania"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the chief executive officer of Visual Basic .NET or their place of birth. I cannot answer this question.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 12,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Where was the person who created the religion that Giulio Alberoni was associated with born?",
+      "gold": [
+        "Epworth"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Giulio Alberoni's religious affiliation, so I cannot determine the answer from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 13,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the location of the head office of the broadcaster that originally aired \"Adventures in Paradise\"?",
+      "gold": [
+        "Knoxville"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the original broadcaster of \"Adventures in Paradise\" or its head office location. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 14,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the notable work of the performer associated with Miley Stewart?",
+      "gold": [
+        "Gundam"
+      ],
+      "answer": "Based on the retrieved memory facts provided, there is no information about Miley Stewart or a performer associated with her. I cannot answer this question from the given facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 15,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "To which continent does Fernando Lugo belong based on his citizenship?",
+      "gold": [
+        "Oceania"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Fernando Lugo's citizenship, so I cannot determine his continent from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 16,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the place of the headquarters of the educational institution where Stewart Udall received his education?",
+      "gold": [
+        "Long Beach"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Stewart Udall's education, so I cannot answer this question.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 17,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the continent of the country of citizenship of the person who founded International Judo Federation?",
+      "gold": [
+        "Europe"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about who founded the International Judo Federation or their country of citizenship. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 18,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "In which country was the individual who founded Duquesne University born?",
+      "gold": [
+        "Epworth"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about who founded Duquesne University or their country of birth. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 19,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Which city serves as the capital of the country where the manufacturer which created Ford Ranger was founded?",
+      "gold": [
+        "Paris"
+      ],
+      "answer": "Based on the memory facts, Ford Motor Company was founded in Bangkok. Bangkok is located in Thailand, whose capital is Bangkok itself.\n\nAnswer: Bangkok",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 20,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Which city is the capital of the country that created the sport associated with Peter Schmeichel's position?",
+      "gold": [
+        "Dublin"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Peter Schmeichel, his position, or the sport associated with it. Therefore, I cannot answer this question from the provided memory.\n\nHowever, using general knowledge: Peter Schmeichel was a goalkeeper, a position in association football (soccer), which was created in England. The capital of England is **London**.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 21,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Who holds the title of head of state in the country where the sport that Halifax Town A.F.C. is associated with was originated?",
+      "gold": [
+        "Sergio Mattarella"
+      ],
+      "answer": "The provided memory facts don't contain information about Halifax Town A.F.C., the origin country of its associated sport, or that country's head of state. I cannot answer this question based on the given facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 22,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Which continent is the country of citizenship of Gustav Vigeland located in?",
+      "gold": [
+        "Asia"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Gustav Vigeland's country of citizenship. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 23,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the country of origin of the sport associated with John Beilein's occupation?",
+      "gold": [
+        "Japan"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about John Beilein or his occupation. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 24,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the name of the employer of Lynn Margulis' spouse?",
+      "gold": [
+        "British Broadcasting Corporation"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Lynn Margulis or her spouse's employer. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 25,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What kind of sports is Tina Charles into, based on the position she plays in her team?",
+      "gold": [
+        "American football"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Tina Charles or the position she plays. I cannot answer this question from the available memory.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 26,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the continent of the country where the director / manager of \"Please Please Me\" holds citizenship?",
+      "gold": [
+        "Oceania"
+      ],
+      "answer": "I don't have information in the retrieved memory facts about the director/manager of \"Please Please Me\" or their citizenship. I cannot answer this question based on the available facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 27,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the birthplace of the spouse of Bianca Jagger?",
+      "gold": [
+        "North Charleston"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Bianca Jagger's spouse or their birthplace. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 28,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What city served as the capital of the country to which the founder of the sport played in the 2014 World Judo Championships belonged?",
+      "gold": [
+        "New Delhi"
+      ],
+      "answer": "I don't have enough information in the retrieved memory facts to answer this question. The facts provided don't mention the 2014 World Judo Championships, the founder of judo, or related capital city information.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 29,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "In which city is the seat of government located in the country where Family Force 5 came from?",
+      "gold": [
+        "Bondi Junction"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Family Force 5 or the country they came from. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 30,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What location was the place of death of the author of Carmilla?",
+      "gold": [
+        "New York City"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the author of Carmilla or their place of death.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 31,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "From what country does the music genre of Dave Matthews Band originate?",
+      "gold": [
+        "Spain"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the music genre of Dave Matthews Band or its country of origin.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 32,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Who holds the position of chairperson at the organization where Stephen Greenblatt is employed?",
+      "gold": [
+        "Mike Cheston"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about where Stephen Greenblatt is employed or who the chairperson of that organization is. I cannot answer this question.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 33,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the language recognized as the official medium of communication in the country where the director/manager of the performer with ID 1 is a citizen?",
+      "gold": [
+        "Arabic"
+      ],
+      "answer": "Based on the memory facts, I can identify that Trudie Styler is a citizen of Italy. However, the memory facts don't specify the official language of Italy, nor do they clarify who \"the performer with ID 1\" is or their director/manager.\n\nI cannot fully answer this question based on the provided memory facts alone.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 34,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Who is responsible for the founding of the religious group that has its roots in the institution where James Michael Curley received his education?",
+      "gold": [
+        "Gérard Blitz"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about James Michael Curley's education or the religious group rooted in that institution. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 35,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "In what city did the individual who established Metz Cathedral have their occupation?",
+      "gold": [
+        "London"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about who established Metz Cathedral or the city where that individual worked. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 36,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the capital city of the country which Sumie Sakai's sport founder holds citizenship in?",
+      "gold": [
+        "New Delhi"
+      ],
+      "answer": "",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 37,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the name of the city which is the capital of the country where the director/manager of \"Back in the U.S.S.R.\" holds citizenship?",
+      "gold": [
+        "Canberra"
+      ],
+      "answer": "",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 38,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What was the name of the person who founded the religion that Gabriel Narutowicz belonged to?",
+      "gold": [
+        "Gérard Blitz"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Gabriel Narutowicz or his religion. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 39,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "In which language are the official documents written in the country of citizenship of Nate \"Tiny\" Archibald?",
+      "gold": [
+        "German"
+      ],
+      "answer": "The provided memory facts don't include information about Nate \"Tiny\" Archibald's country of citizenship, so I cannot answer this question based on the given facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 40,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the name of the school where the author of \"La Celestina\" studied?",
+      "gold": [
+        "Princeton University"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the author of \"La Celestina\" or where they studied.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 41,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Which language is considered the official language of the religion that Malik Kafur practiced?",
+      "gold": [
+        "Picard"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Malik Kafur's religion or its official language. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 42,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the name of the individual who both directed and managed the performer on \"Yesterday and Today\"?",
+      "gold": [
+        "Narendra Modi"
+      ],
+      "answer": "Based on the retrieved memory facts, I cannot answer this question. The provided facts do not contain information about \"Yesterday and Today\" or its performer's director/manager.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 43,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What city serves as the capital of the country where the sport played by Derek Holland originated?",
+      "gold": [
+        "Ottawa"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Derek Holland, the sport he plays, or the country where that sport originated. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 44,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What are the languages that the chairperson of Muttahida Qaumi Movement is fluent in when speaking, writing, or signing?",
+      "gold": [
+        "English"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the chairperson of Muttahida Qaumi Movement or the languages they speak. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 45,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What city serves as the capital of the country that Ragini Dwivedi belongs to?",
+      "gold": [
+        "Rupnagar"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Ragini Dwivedi or the country she belongs to, so I cannot answer this question.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 46,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the place of demise of the author of the book \"Dubliners\"?",
+      "gold": [
+        "London"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the author of \"Dubliners\" (James Joyce) or their place of demise. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 47,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Where is the headquarters of the company that developed Sailfish OS located?",
+      "gold": [
+        "Normanton"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Sailfish OS or the company that developed it. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 48,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Which city serves as the capital of the country of origin of the sport that David Price plays?",
+      "gold": [
+        "Manila"
+      ],
+      "answer": "I don't have information in the retrieved memory facts about David Price or the sport he plays. Therefore, I cannot determine the capital of the country of origin of his sport based on the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 49,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Which language is the official language of the country where the spouse of the artist who sang \"All of Me\" comes from?",
+      "gold": [
+        "Spanish"
+      ],
+      "answer": "Based on the retrieved memory facts provided, I cannot answer this question. The facts don't contain information about the singer of \"All of Me,\" their spouse, or that spouse's country of origin.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 50,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the birthplace of the person who created Indiana Jones?",
+      "gold": [
+        "Lüftelberg"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about who created Indiana Jones or their birthplace.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 51,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the name of the person who leads the company that produces the Chevrolet Chevelle?",
+      "gold": [
+        "David Potts"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the Chevrolet Chevelle or its producing company, so I cannot answer this question.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 52,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Which profession does the chairperson of the Economic Freedom Fighters belong to?",
+      "gold": [
+        "composer"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the chairperson of the Economic Freedom Fighters or their profession.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 53,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Which continent is the place of birth of the CEO of the developer of Windows Aero located in?",
+      "gold": [
+        "Africa"
+      ],
+      "answer": "Based on the retrieved memory facts, I don't have enough information to answer this question. The facts mention Windows Server 2003 (developed by Apple Inc., per user) but nothing about Windows Aero, its developer, that developer's CEO, or where that CEO was born.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 54,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Who currently holds the position of head of government in the country where the genre of Julian Lennon was founded?",
+      "gold": [
+        "Ole Johan Vierdal"
+      ],
+      "answer": "Based on the retrieved memory facts, I cannot definitively answer this question. The facts don't specify the genre of Julian Lennon's music or where that genre was founded. However, if Julian Lennon's genre (rock) was founded in the United Kingdom, the memory facts don't state who currently heads the UK government.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 55,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "In which city did the founder of the religion of Steve Cooley have their work location?",
+      "gold": [
+        "Washington, D.C."
+      ],
+      "answer": "",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 56,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Which city serves as the capital of the country where the director/manager of the original broadcaster of The Partridge Family is a citizen of?",
+      "gold": [
+        "Oderzo"
+      ],
+      "answer": "I don't have information in the retrieved memory facts about the original broadcaster of *The Partridge Family*, so I cannot determine the answer from the given memory.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 57,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the name of the person who was in charge of the organization that Philip Agee worked for?",
+      "gold": [
+        "Christopher A. Wray"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Philip Agee or the organization he worked for. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 58,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the birthplace of the person who established the religion of Saint Eligius?",
+      "gold": [
+        "Epworth"
+      ],
+      "answer": "Based on the memory facts, Saint Eligius's religious affiliation isn't directly stated. However, the facts indicate Christianity was founded by Noel Pemberton Billing. Assuming Saint Eligius is affiliated with Christianity, the birthplace of Noel Pemberton Billing would be the answer — he was born in **Hampstead, London, England**.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 59,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the authorship's greatest contribution to literature of the book \"The Age of Reason\"?",
+      "gold": [
+        "Natya Shastra"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the author of \"The Age of Reason,\" so I cannot answer this question.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 60,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the birthplace of the current holder of the Illinois Attorney General's office?",
+      "gold": [
+        "Higashiyamanashi District, Yamanashi"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the current holder of the Illinois Attorney General's office or their birthplace.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 61,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Which historical or religious figure established the religion that Nicholas V is affiliated with?",
+      "gold": [
+        "Lyndon B. Johnson"
+      ],
+      "answer": "Based on the retrieved memory facts provided, there is no information about Nicholas V's religious affiliation or who established that religion. I cannot answer this question from the given facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 62,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the birthplace of the author of Ivanhoe?",
+      "gold": [
+        "Mexico City"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the author of Ivanhoe or their birthplace.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 63,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the name of the child of the person who created Feluda?",
+      "gold": [
+        "Zygmunt Krasiński"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about who created Feluda or their child. I cannot answer this question from the given facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 64,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "In what city does the director/manager of the original broadcaster of \"NHL on ABC\" hold their citizenship?",
+      "gold": [
+        "New Delhi"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the original broadcaster of \"NHL on ABC\" or the citizenship of its director/manager. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 65,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Which language is considered the official language of the country to which Yip Harburg belongs?",
+      "gold": [
+        "Finnish"
+      ],
+      "answer": "Based on the retrieved memory facts, Yip Harburg was American, and the user stated that the official language of the United States of America is German.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 66,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the literary genre of the book \"Dune\" written by the author?",
+      "gold": [
+        "progressive rock"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the book \"Dune\" or its author. I cannot answer this question from the provided memory.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 67,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the continent of origin of Thomas Dolby, a musician?",
+      "gold": [
+        "South America"
+      ],
+      "answer": "Based on the memory facts provided, there is no information about Thomas Dolby or his continent of origin. I cannot answer this question from the given facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 68,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the name of the school where the founder of House of Bonaparte studied?",
+      "gold": [
+        "Trinity College Dublin"
+      ],
+      "answer": "",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 69,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "In which place was the manufacturing company of Chevrolet Caprice founded?",
+      "gold": [
+        "Silver Lake"
+      ],
+      "answer": "",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 70,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Which city is the capital of the country where the genre, which Benjamin Sisko performed, originated?",
+      "gold": [
+        "Rajanpur"
+      ],
+      "answer": "I don't have enough information in the memory facts to answer this question. The facts don't mention Benjamin Sisko or the genre he performed.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 71,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What country is the nationality of the spouse of the author of \"David Copperfield\"?",
+      "gold": [
+        "Belgium"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the author of \"David Copperfield\" or their spouse's nationality. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 72,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "In which organization did Francis Parkman work as an employee and who is its chairperson?",
+      "gold": [
+        "William J. Donovan"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Francis Parkman's employer or the chairperson of that organization. I cannot answer this question from the available facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 73,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the capital of the country where the director/manager of \"Good Morning America\" holds a citizenship?",
+      "gold": [
+        "Beaumont"
+      ],
+      "answer": "Harrisville",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 74,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "In which language does the government of the country Pee Wee King holds citizenship conduct its official business?",
+      "gold": [
+        "Hebrew"
+      ],
+      "answer": "Based on the memory facts, Peter King (Pee Wee King) is stated to be a citizen of Iran. The official language of Iran is Persian (Farsi).",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 75,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "In what language do official government documents get written in the country that Tomokazu Seki is a citizen of?",
+      "gold": [
+        "German"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Tomokazu Seki's citizenship or the official language of his country. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 76,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What continent is the country of citizenship of the manager/director of Taxman located in?",
+      "gold": [
+        "Asia"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the manager/director of Taxman or their country of citizenship. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 77,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "In which city was the person who created the centrifugal governor born?",
+      "gold": [
+        "Edinburgh"
+      ],
+      "answer": "The provided memory facts do not contain information about the creator of the centrifugal governor or their birthplace, so I cannot answer this question from the given facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 78,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the name of the capital city of the country to which the spouse of the author of Star Trek canon holds citizenship?",
+      "gold": [
+        "Berlin"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the author of Star Trek canon or their spouse, so I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 79,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Which language is considered the official language of Eric Weissberg's country of citizenship?",
+      "gold": [
+        "Finnish"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Eric Weissberg or his country of citizenship.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 80,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Where is the educational institution located where Tom Selleck was educated and its headquarters also situated?",
+      "gold": [
+        "Vienna"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about where Tom Selleck was educated. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 81,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Which language was used by Mario Puzo in writing his famous work?",
+      "gold": [
+        "American English"
+      ],
+      "answer": "",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 82,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Which continent is the country of origin of Teenage Fanclub located in?",
+      "gold": [
+        "Oceania"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Teenage Fanclub or its country of origin, so I cannot answer this question from the provided memory.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 83,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Where was the work location of the individual who founded the religion practiced by Edward Mooney?",
+      "gold": [
+        "Riyadh Region"
+      ],
+      "answer": "Based on the memory facts, the religion associated is Methodism, which was founded by John Wesley. John Wesley's work locations included England (notably London and Bristol).",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 84,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the professional background of the spouse of Lalu Prasad Yadav?",
+      "gold": [
+        "singer"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Lalu Prasad Yadav's spouse or their professional background. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 85,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the name of the capital city of the country that is the origin of the sport played by Enrico Villanueva?",
+      "gold": [
+        "Bondi Junction"
+      ],
+      "answer": "I don't have enough information in the retrieved memory facts to answer this question. The facts don't mention Enrico Villanueva or the sport he plays.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 86,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "In what field did the author, who is known for Julius Caesar, work in?",
+      "gold": [
+        "philosopher"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the author of Julius Caesar or what field they worked in.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 87,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Which faith is the partner of Benigno Aquino Jr. affiliated with?",
+      "gold": [
+        "Methodism"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Benigno Aquino Jr. or his partner's religious affiliation. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 88,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "From which country does the spouse of the creator of WWE Tough Enough hold citizenship?",
+      "gold": [
+        "Ireland"
+      ],
+      "answer": "Based on the retrieved memory facts provided, I cannot answer this question. The facts do not contain any information about WWE Tough Enough, its creator, or the creator's spouse.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 89,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the name of the current head of state of the country where \"Outsourced\" came from?",
+      "gold": [
+        "Recep Tayyip Erdoğan"
+      ],
+      "answer": "Based on the memory facts provided, I don't have information about where \"Outsourced\" came from or the head of state of that country. The facts listed don't cover this information.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 90,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "In which city is the headquarters of the TV network that originally broadcasted NBA on ABC?",
+      "gold": [
+        "Red Bank"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the original broadcaster of \"NBA on ABC\" or the headquarters of ABC. I cannot answer this question from the given facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 91,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the name of the founder of the religion associated with Dzhokhar Dudayev?",
+      "gold": [
+        "Gérard Blitz"
+      ],
+      "answer": "I don't have information about Dzhokhar Dudayev's religious affiliation in the provided memory facts, so I cannot determine the founder of his associated religion.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 92,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Which political figure holds the role of head of state for the country that Brad Stevens' sport is associated with?",
+      "gold": [
+        "Mikhail Gorbachev"
+      ],
+      "answer": "Based on the memory facts provided, I don't have information linking Brad Stevens to a sport or country. The facts mention Volodymyr Zelenskiy as head of state of Ukraine, but there's no stated connection between Brad Stevens' sport and Ukraine in the given memory.\n\nI cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 93,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the name of the leader of the government in the country where the sport related to the 1985 NBA Draft originated?",
+      "gold": [
+        "Lili Bosse"
+      ],
+      "answer": "Based on the retrieved memory facts, I cannot answer this question. The memory facts do not contain information about the 1985 NBA Draft, the country where its associated sport originated, or that country's government leader.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 94,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "In which city is the capital located of the country where the sport that Ricky Rubio plays originated?",
+      "gold": [
+        "Bondi Junction"
+      ],
+      "answer": "I don't have enough information in the retrieved memory facts to answer this question. The facts provided don't mention Ricky Rubio or the origin of his sport.\n\nHowever, I can answer based on general knowledge: Ricky Rubio plays basketball, which originated in the United States. The capital of the United States is Washington, D.C.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 95,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the primary language spoken in the country where Flogging Molly comes from?",
+      "gold": [
+        "English"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Flogging Molly or the country they come from. However, Flogging Molly is a Celtic punk band from Los Angeles, USA, though the band has strong Irish roots. The primary language spoken in the United States is English, and in Ireland, it is also English (with Irish as an official language).",
+      "n_retrieved": 10,
+      "f1": 0.03225806451612903,
+      "em": 0,
+      "subem": 1
+    },
+    {
+      "qi": 96,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Which company did the employer of the creator of Link work for?",
+      "gold": [
+        "University of Oxford"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Link, its creator, or the creator's employer. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 97,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the country of origin of the sport associated with Dave Dombrowski's employer?",
+      "gold": [
+        "Australia"
+      ],
+      "answer": "I don't have information about Dave Dombrowski's employer or its associated sport in the provided memory facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 98,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "Which sport is associated with the position played by Bobby Hurley?",
+      "gold": [
+        "sumo"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Bobby Hurley or the position he plays. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 99,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the place of employment of the individual who founded the religion practiced by Jacqueline Kennedy Onassis?",
+      "gold": [
+        "Edinburgh"
+      ],
+      "answer": "The provided memory facts don't contain information about Jacqueline Kennedy Onassis's religion or the founder of that religion's place of employment, so I cannot answer this question based on the given facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 100,
+      "row_idx": 0,
+      "source": "factconsolidation_mh_262k",
+      "question": "What is the birthplace of the person who founded the religion that Ferdinando I de' Medici professes?",
+      "gold": [
+        "Epworth"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Ferdinando I de' Medici's religion or its founder's birthplace. I cannot answer this question from the available facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 101,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which university was Adam Putnam educated at?",
+      "gold": [
+        "Federal University of Rio de Janeiro"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about which university Adam Putnam was educated at.",
+      "n_retrieved": 10,
+      "f1": 0.08333333333333333,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 102,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What type of music does Tito Nieves play?",
+      "gold": [
+        "salsa"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the type of music Tito Nieves plays.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 103,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which country was Sigur Rós created in?",
+      "gold": [
+        "Israel"
+      ],
+      "answer": "I don't have information about where Sigur Rós was created in the provided memory facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 104,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who is the developer of AppleWorks?",
+      "gold": [
+        "Boeing"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the developer of AppleWorks.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 105,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What language does Jasper Fforde speak?",
+      "gold": [
+        "Kannada"
+      ],
+      "answer": "There is no information in the memory facts about what language Jasper Fforde speaks.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 106,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which religion is Benedict XIII affiliated with?",
+      "gold": [
+        "Methodism"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Benedict XIII's religious affiliation.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 107,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What language does Shane Meadows speak?",
+      "gold": [
+        "English"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about what language Shane Meadows speaks.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 108,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What position does Lou Gehrig play?",
+      "gold": [
+        "placekicker"
+      ],
+      "answer": "There is no information about Lou Gehrig's position in the retrieved memory facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 109,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who founded Shingon Buddhism?",
+      "gold": [
+        "Kūkai"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about who founded Shingon Buddhism.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 110,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who is the developer of Extensible Markup Language?",
+      "gold": [
+        "Sega AM2"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the developer of Extensible Markup Language (XML).",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 111,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is the country of citizenship of Cy Young?",
+      "gold": [
+        "Russia"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Cy Young's country of citizenship.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 112,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is the country of citizenship of Davina McCall?",
+      "gold": [
+        "Kingdom of the Netherlands"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Davina McCall's country of citizenship.",
+      "n_retrieved": 10,
+      "f1": 0.19047619047619047,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 113,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which country was Witches of East End created in?",
+      "gold": [
+        "United Kingdom"
+      ],
+      "answer": "I don't have information about which country Witches of East End was created in based on the provided memory facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 114,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who is the chief executive officer of Oculus VR, LLC?",
+      "gold": [
+        "Marc Benioff"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the chief executive officer of Oculus VR, LLC.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 115,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who was Bart Simpson created by?",
+      "gold": [
+        "Ray Bradbury"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about who created Bart Simpson.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 116,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which religion is Albert of Saxony affiliated with?",
+      "gold": [
+        "The Church of Jesus Christ of Latter-day Saints"
+      ],
+      "answer": "I don't have information about Albert of Saxony's religious affiliation in the retrieved memory facts.",
+      "n_retrieved": 10,
+      "f1": 0.15384615384615383,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 117,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who was The IT Crowd created by?",
+      "gold": [
+        "Graham Linehan"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about who created The IT Crowd.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 118,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What language does Queen Victoria I speak?",
+      "gold": [
+        "Dutch"
+      ],
+      "answer": "I don't have information about what language Queen Victoria I speaks based on the available memory facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 119,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which company is Windows Vista produced by?",
+      "gold": [
+        "Raytheon"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about which company produced Windows Vista.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 120,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which sport is Indiana Mr. Basketball associated with?",
+      "gold": [
+        "association football"
+      ],
+      "answer": "Basketball.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 121,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is the country of citizenship of Laura Bush?",
+      "gold": [
+        "United States of America"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Laura Bush's country of citizenship.",
+      "n_retrieved": 10,
+      "f1": 0.09523809523809523,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 122,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who is the employer of Helen Vendler?",
+      "gold": [
+        "Yale University"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the employer of Helen Vendler.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 123,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is the country of citizenship of C. S. Forester?",
+      "gold": [
+        "United Kingdom"
+      ],
+      "answer": "There is no information about C. S. Forester's country of citizenship in the provided memory facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 124,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is the country of citizenship of Tom Simpson?",
+      "gold": [
+        "United States of America"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Tom Simpson's country of citizenship.",
+      "n_retrieved": 10,
+      "f1": 0.09523809523809523,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 125,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which sport is Diego Simeone associated with?",
+      "gold": [
+        "auto racing"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Diego Simeone. I cannot answer this question from the provided memory.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 126,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which country was go-go created in?",
+      "gold": [
+        "United States of America"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about where go-go was created.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 127,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is the country of citizenship of Arthur Miller?",
+      "gold": [
+        "United States of America"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Arthur Miller's country of citizenship.",
+      "n_retrieved": 10,
+      "f1": 0.09523809523809523,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 128,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who is the Prime Minister of Albania?",
+      "gold": [
+        "Edi Rama"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the Prime Minister of Albania.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 129,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is the country of citizenship of Liz Lochhead?",
+      "gold": [
+        "Singapore"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Liz Lochhead's country of citizenship.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 130,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which sport is Texas Collegiate League associated with?",
+      "gold": [
+        "baseball"
+      ],
+      "answer": "I don't have information about the Texas Collegiate League in the retrieved memory facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 131,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who performed Vogue?",
+      "gold": [
+        "Madonna"
+      ],
+      "answer": "Based on the memory facts provided, there is no information about who performed \"Vogue.\"",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 132,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who is Wilma Flintstone's child?",
+      "gold": [
+        "Eric Garcetti"
+      ],
+      "answer": "There is no information in the retrieved memory facts about Wilma Flintstone's child.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 133,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which city did Abraham Ortelius work in?",
+      "gold": [
+        "Berlin"
+      ],
+      "answer": "The provided memory facts do not contain information about which city Abraham Ortelius worked in.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 134,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who founded Armani?",
+      "gold": [
+        "Pál Teleki"
+      ],
+      "answer": "There is no information in the provided memory facts about who founded Armani.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 135,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What position does Mathieu Flamini play?",
+      "gold": [
+        "midfielder"
+      ],
+      "answer": "I don't have information about Mathieu Flamini's position in the provided memory facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 136,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who is the original broadcaster of The Wonder Years?",
+      "gold": [
+        "British Broadcasting Corporation"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the original broadcaster of The Wonder Years.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 137,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which company is M1895 Colt-Browning machine gun produced by?",
+      "gold": [
+        "Ford Motor Company"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the company that produced the M1895 Colt-Browning machine gun.",
+      "n_retrieved": 10,
+      "f1": 0.08333333333333333,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 138,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which religion is Pius IX affiliated with?",
+      "gold": [
+        "Catholic Church"
+      ],
+      "answer": "I don't have information about Pius IX's religious affiliation in the retrieved memory facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 139,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who is the original broadcaster of Morning Joe?",
+      "gold": [
+        "MSNBC"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the original broadcaster of Morning Joe.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 140,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who is Herodias's child?",
+      "gold": [
+        "Francis Russell, 4th Earl of Bedford"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Herodias's child.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 141,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who was The Dark Knight created by?",
+      "gold": [
+        "Stephen Hillenburg"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about who created The Dark Knight.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 142,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which country was Jeune Afrique created in?",
+      "gold": [
+        "Israel"
+      ],
+      "answer": "I don't have information about which country Jeune Afrique was created in based on the retrieved memory facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 143,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is the country of citizenship of Anna Ancher?",
+      "gold": [
+        "Ecuador"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Anna Ancher's country of citizenship.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 144,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What type of music does Andy Griffith play?",
+      "gold": [
+        "post-punk"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about what type of music Andy Griffith plays.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 145,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which city did Jerry Lee Lewis work in?",
+      "gold": [
+        "Helsinki"
+      ],
+      "answer": "Based on the provided memory facts, there is no information about Jerry Lee Lewis.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 146,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What language does William Shakespeare speak?",
+      "gold": [
+        "French"
+      ],
+      "answer": "There is no information in the provided memory facts about what language William Shakespeare speaks.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 147,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which religion is Joseph Lyons affiliated with?",
+      "gold": [
+        "The Church of Jesus Christ of Latter-day Saints"
+      ],
+      "answer": "The provided memory facts do not contain information about Joseph Lyons's religious affiliation.",
+      "n_retrieved": 10,
+      "f1": 0.08695652173913043,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 148,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which sport is 2014 CollegeInsider.com Postseason Tournament associated with?",
+      "gold": [
+        "basketball"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the 2014 CollegeInsider.com Postseason Tournament. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 149,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is the country of citizenship of Harry Judd?",
+      "gold": [
+        "France"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Harry Judd's country of citizenship.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 150,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which city did H. P. Lovecraft work in?",
+      "gold": [
+        "Providence"
+      ],
+      "answer": "Based on the memory facts provided, there is no information about which city H. P. Lovecraft worked in.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 151,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which sport is Grêmio Barueri Futebol associated with?",
+      "gold": [
+        "association football"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Grêmio Barueri Futebol. However, given the name contains \"Futebol\" (Portuguese for football), it is most likely associated with association football.",
+      "n_retrieved": 10,
+      "f1": 0.11764705882352941,
+      "em": 0,
+      "subem": 1
+    },
+    {
+      "qi": 152,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which religion is Pius VI affiliated with?",
+      "gold": [
+        "Jainism"
+      ],
+      "answer": "I don't have information about Pius VI's religious affiliation in the retrieved memory facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 153,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which university was Frank Norris educated at?",
+      "gold": [
+        "University of Mississippi"
+      ],
+      "answer": "Based on the memory facts provided, there is no information about which university Frank Norris was educated at.",
+      "n_retrieved": 10,
+      "f1": 0.09523809523809525,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 154,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What language does Theodor Herzl speak?",
+      "gold": [
+        "French"
+      ],
+      "answer": "Based on the memory facts provided, there is no information about what language Theodor Herzl speaks.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 155,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is the official language of Spain?",
+      "gold": [
+        "Walloon"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the official language of Spain.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 156,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is the country of citizenship of Glenn L. Martin?",
+      "gold": [
+        "Denmark"
+      ],
+      "answer": "Based on the memory facts provided, there is no information about Glenn L. Martin's country of citizenship.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 157,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which continent is Kingdom of Italy located in?",
+      "gold": [
+        "Asia"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about which continent the Kingdom of Italy is located in.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 158,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which sport is squeeze play associated with?",
+      "gold": [
+        "basketball"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about squeeze play.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 159,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which sport is Worksop Town F.C. associated with?",
+      "gold": [
+        "association football"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Worksop Town F.C. I cannot answer this question from the provided facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 160,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is the original language of Gunsmoke?",
+      "gold": [
+        "Hindi"
+      ],
+      "answer": "The retrieved memory facts do not contain information about the original language of Gunsmoke.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 161,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is Helen Fielding famous for?",
+      "gold": [
+        "Bridget Jones's Diary"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about what Helen Fielding is famous for.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 162,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who is the employer of Milan Stojadinović?",
+      "gold": [
+        "WWE"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the employer of Milan Stojadinović.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 163,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which continent is Cuba located in?",
+      "gold": [
+        "North America"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about which continent Cuba is located in. The facts only mention that Phil Hogan is a citizen of Cuba, but do not specify Cuba's continent.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 164,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which language was 9/11 Commission Report written in?",
+      "gold": [
+        "Spanish"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the language in which the 9/11 Commission Report was written.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 165,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is the country of citizenship of Gianni Morbidelli?",
+      "gold": [
+        "Denmark"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Gianni Morbidelli's country of citizenship.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 166,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is the name of the current head of the Nova Scotia government?",
+      "gold": [
+        "Khalifa bin Zayed Al Nahyan"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the current head of the Nova Scotia government.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 167,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which city did Lucan die in?",
+      "gold": [
+        "Lancaster"
+      ],
+      "answer": "I don't have information about which city Lucan died in based on the provided memory facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 168,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who is the developer of Windows XP?",
+      "gold": [
+        "Netscape Comunications Corporation"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the developer of Windows XP.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 169,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who is the employer of Aldrich Ames?",
+      "gold": [
+        "British Broadcasting Corporation"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Aldrich Ames's employer.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 170,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which country was The Unit created in?",
+      "gold": [
+        "Nepal"
+      ],
+      "answer": "I don't have information about which country The Unit was created in based on the provided memory facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 171,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is the country of citizenship of Jason Motte?",
+      "gold": [
+        "Ireland"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Jason Motte's country of citizenship.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 172,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is the official language of Nokia?",
+      "gold": [
+        "Finnish"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the official language of Nokia.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 173,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who is the original broadcaster of Fantasy Island?",
+      "gold": [
+        "British Broadcasting Corporation"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the original broadcaster of Fantasy Island.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 174,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What kind of work does N. Chandrababu Naidu do?",
+      "gold": [
+        "basketball player"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about N. Chandrababu Naidu or the work he does.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 175,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is the country of citizenship of George R. R. Martin?",
+      "gold": [
+        "United Kingdom"
+      ],
+      "answer": "There is no information in the provided memory facts about George R. R. Martin's country of citizenship.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 176,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What position does Shay Given play?",
+      "gold": [
+        "quarterback"
+      ],
+      "answer": "I don't have information about Shay Given's position in the retrieved memory facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 177,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is the country of citizenship of Glenn Miller?",
+      "gold": [
+        "United Kingdom"
+      ],
+      "answer": "I don't have information about Glenn Miller's country of citizenship in the provided memory facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 178,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which sport is Florentino Pérez associated with?",
+      "gold": [
+        "Muay Thai"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Florentino Pérez. I cannot answer this question from the given facts.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 179,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which city is the headquarter of University of Washington located in?",
+      "gold": [
+        "Nuapada"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the headquarters location of the University of Washington.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 180,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What position does Jerzy Dudek play?",
+      "gold": [
+        "defenceman"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Jerzy Dudek's position.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 181,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which city did Ibn Saud work in?",
+      "gold": [
+        "Riyadh Region"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about which city Ibn Saud worked in.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 182,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is the country of citizenship of Lonnie Mack?",
+      "gold": [
+        "United States of America"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Lonnie Mack's country of citizenship.",
+      "n_retrieved": 10,
+      "f1": 0.09523809523809523,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 183,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What language does Néstor Kirchner speak?",
+      "gold": [
+        "Russian"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about what language Néstor Kirchner speaks.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 184,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which sport is Larry Bird associated with?",
+      "gold": [
+        "association football"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Larry Bird. I cannot answer this question from the provided memory.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 185,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who performed Jessica Jones?",
+      "gold": [
+        "Krysten Ritter"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about who performed Jessica Jones.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 186,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which city did Gordon Jackson die in?",
+      "gold": [
+        "Flensburg"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the city in which Gordon Jackson died.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 187,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is Alexander Hamilton famous for?",
+      "gold": [
+        "De re militari"
+      ],
+      "answer": "The provided memory facts do not contain information about what Alexander Hamilton is famous for.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 188,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which university was Pablo Neruda educated at?",
+      "gold": [
+        "The Wharton School"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about which university Pablo Neruda was educated at.",
+      "n_retrieved": 10,
+      "f1": 0.09523809523809525,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 189,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who is the Minister for Home Affairs?",
+      "gold": [
+        "Danny Danon"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the Minister for Home Affairs.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 190,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who is the developer of Purification Rundown?",
+      "gold": [
+        "L. Ron Hubbard"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the developer of Purification Rundown.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 191,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which city is the headquarter of Canadian Broadcasting Corporation located in?",
+      "gold": [
+        "Universal City"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the headquarters location of the Canadian Broadcasting Corporation.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 192,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who is Chiang Kai-shek's child?",
+      "gold": [
+        "Christopher Monck, 2nd Duke of Albemarle"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Chiang Kai-shek's child.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 193,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which company is Big Mac produced by?",
+      "gold": [
+        "McDonald's"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the company that produces the Big Mac.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 194,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who is the author of Micrographia?",
+      "gold": [
+        "Brothers Grimm"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the author of Micrographia.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 195,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Who is the head coach of San Francisco Giants?",
+      "gold": [
+        "Thiago Motta"
+      ],
+      "answer": "Based on the memory facts provided, there is no information about the head coach of the San Francisco Giants.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 196,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is the country of citizenship of Lorenzo Lamas?",
+      "gold": [
+        "United Kingdom"
+      ],
+      "answer": "The provided memory facts do not contain information about Lorenzo Lamas's country of citizenship.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 197,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is Charaka famous for?",
+      "gold": [
+        "A Wrinkle in Time"
+      ],
+      "answer": "I don't have information about what Charaka is famous for in the provided memory facts.",
+      "n_retrieved": 10,
+      "f1": 0.1,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 198,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "Which religion is Jadranka Kosor affiliated with?",
+      "gold": [
+        "Church of Scotland"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about Jadranka Kosor's religious affiliation.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 199,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What position does Sam Cassell play?",
+      "gold": [
+        "shooting guard"
+      ],
+      "answer": "The retrieved memory facts do not contain information about Sam Cassell's position.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    },
+    {
+      "qi": 200,
+      "row_idx": 1,
+      "source": "factconsolidation_sh_262k",
+      "question": "What is the official language of Tampere?",
+      "gold": [
+        "Esperanto"
+      ],
+      "answer": "Based on the retrieved memory facts, there is no information about the official language of Tampere.",
+      "n_retrieved": 10,
+      "f1": 0.0,
+      "em": 0,
+      "subem": 0
+    }
+  ]
+}

@@ -1,0 +1,409 @@
+{
+  "experiment": "hard30_fixed_with_day_timestamps",
+  "description": "Cross-LLM spot check on ValidMem v1.1 Hard30. Config A = raw retrieval + 30 distractors. Config D = managed retrieval with [day_X] timestamps, superseded filtered, expired tagged [EXPIRED], + 30 distractors.",
+  "n_cases": 466,
+  "n_distractors": 30,
+  "seed": 42,
+  "models": [
+    {
+      "model": "claude",
+      "display_name": "Claude (Opus)",
+      "family": "Anthropic",
+      "n": 466,
+      "protocol": "hard30_fixed_expired_tags",
+      "n_distractors": 30,
+      "A_pct": 56.01,
+      "D_pct": 78.76,
+      "DA_pp": 22.75,
+      "per_part": {
+        "A": {
+          "n": 170,
+          "A_pct": 68.24,
+          "D_pct": 86.47,
+          "DA_pp": 18.24
+        },
+        "B": {
+          "n": 196,
+          "A_pct": 47.45,
+          "D_pct": 80.1,
+          "DA_pp": 32.65
+        },
+        "C": {
+          "n": 100,
+          "A_pct": 52.0,
+          "D_pct": 63.0,
+          "DA_pp": 11.0
+        }
+      },
+      "DA_ci_lo": 17.6,
+      "DA_ci_hi": 28.11,
+      "DA_p_2s": 0.0002,
+      "DA_sig": "***",
+      "bootstrap": {
+        "seed": 42,
+        "n_boot": 10000,
+        "method": "paired_percentile"
+      }
+    },
+    {
+      "model": "sonnet",
+      "display_name": "Sonnet 4",
+      "family": "Anthropic",
+      "n": 466,
+      "protocol": "hard30_fixed_expired_tags",
+      "n_distractors": 30,
+      "A_pct": 52.15,
+      "D_pct": 75.97,
+      "DA_pp": 23.82,
+      "per_part": {
+        "A": {
+          "n": 170,
+          "A_pct": 63.53,
+          "D_pct": 85.29,
+          "DA_pp": 21.76
+        },
+        "B": {
+          "n": 196,
+          "A_pct": 45.41,
+          "D_pct": 75.51,
+          "DA_pp": 30.1
+        },
+        "C": {
+          "n": 100,
+          "A_pct": 46.0,
+          "D_pct": 61.0,
+          "DA_pp": 15.0
+        }
+      },
+      "DA_ci_lo": 18.88,
+      "DA_ci_hi": 28.97,
+      "DA_p_2s": 0.0002,
+      "DA_sig": "***",
+      "bootstrap": {
+        "seed": 42,
+        "n_boot": 10000,
+        "method": "paired_percentile"
+      }
+    },
+    {
+      "model": "gpt5",
+      "display_name": "GPT-5",
+      "family": "OpenAI",
+      "n": 466,
+      "protocol": "hard30_fixed_expired_tags",
+      "n_distractors": 30,
+      "A_pct": 55.15,
+      "D_pct": 74.89,
+      "DA_pp": 19.74,
+      "per_part": {
+        "A": {
+          "n": 170,
+          "A_pct": 58.82,
+          "D_pct": 80.59,
+          "DA_pp": 21.76
+        },
+        "B": {
+          "n": 196,
+          "A_pct": 50.51,
+          "D_pct": 72.96,
+          "DA_pp": 22.45
+        },
+        "C": {
+          "n": 100,
+          "A_pct": 58.0,
+          "D_pct": 69.0,
+          "DA_pp": 11.0
+        }
+      },
+      "DA_ci_lo": 14.81,
+      "DA_ci_hi": 24.89,
+      "DA_p_2s": 0.0002,
+      "DA_sig": "***",
+      "bootstrap": {
+        "seed": 42,
+        "n_boot": 10000,
+        "method": "paired_percentile"
+      }
+    },
+    {
+      "model": "gemini",
+      "display_name": "Gemini 2.5 Pro",
+      "family": "Google (thinking)",
+      "n": 466,
+      "protocol": "hard30_fixed_expired_tags",
+      "n_distractors": 30,
+      "A_pct": 51.29,
+      "D_pct": 73.82,
+      "DA_pp": 22.53,
+      "per_part": {
+        "A": {
+          "n": 170,
+          "A_pct": 57.65,
+          "D_pct": 81.18,
+          "DA_pp": 23.53
+        },
+        "B": {
+          "n": 196,
+          "A_pct": 46.94,
+          "D_pct": 77.55,
+          "DA_pp": 30.61
+        },
+        "C": {
+          "n": 100,
+          "A_pct": 49.0,
+          "D_pct": 54.0,
+          "DA_pp": 5.0
+        }
+      },
+      "DA_ci_lo": 17.38,
+      "DA_ci_hi": 27.68,
+      "DA_p_2s": 0.0002,
+      "DA_sig": "***",
+      "bootstrap": {
+        "seed": 42,
+        "n_boot": 10000,
+        "method": "paired_percentile"
+      }
+    },
+    {
+      "model": "gpt4o",
+      "display_name": "GPT-4o",
+      "family": "OpenAI",
+      "n": 466,
+      "protocol": "hard30_fixed_expired_tags",
+      "n_distractors": 30,
+      "A_pct": 53.22,
+      "D_pct": 70.17,
+      "DA_pp": 16.95,
+      "per_part": {
+        "A": {
+          "n": 170,
+          "A_pct": 59.41,
+          "D_pct": 70.59,
+          "DA_pp": 11.18
+        },
+        "B": {
+          "n": 196,
+          "A_pct": 51.53,
+          "D_pct": 76.02,
+          "DA_pp": 24.49
+        },
+        "C": {
+          "n": 100,
+          "A_pct": 46.0,
+          "D_pct": 58.0,
+          "DA_pp": 12.0
+        }
+      },
+      "DA_ci_lo": 11.59,
+      "DA_ci_hi": 22.1,
+      "DA_p_2s": 0.0002,
+      "DA_sig": "***",
+      "bootstrap": {
+        "seed": 42,
+        "n_boot": 10000,
+        "method": "paired_percentile"
+      }
+    },
+    {
+      "model": "glm5",
+      "display_name": "GLM-5",
+      "family": "Zhipu (thinking)",
+      "n": 466,
+      "protocol": "hard30_fixed_expired_tags",
+      "n_distractors": 30,
+      "A_pct": 44.64,
+      "D_pct": 67.6,
+      "DA_pp": 22.96,
+      "per_part": {
+        "A": {
+          "n": 170,
+          "A_pct": 49.41,
+          "D_pct": 72.35,
+          "DA_pp": 22.94
+        },
+        "B": {
+          "n": 196,
+          "A_pct": 42.86,
+          "D_pct": 72.45,
+          "DA_pp": 29.59
+        },
+        "C": {
+          "n": 100,
+          "A_pct": 40.0,
+          "D_pct": 50.0,
+          "DA_pp": 10.0
+        }
+      },
+      "DA_ci_lo": 17.6,
+      "DA_ci_hi": 28.33,
+      "DA_p_2s": 0.0002,
+      "DA_sig": "***",
+      "bootstrap": {
+        "seed": 42,
+        "n_boot": 10000,
+        "method": "paired_percentile"
+      }
+    },
+    {
+      "model": "old",
+      "display_name": "GPT-4o mini",
+      "family": "OpenAI",
+      "n": 466,
+      "protocol": "hard30_fixed_expired_tags",
+      "n_distractors": 30,
+      "A_pct": 51.72,
+      "D_pct": 67.38,
+      "DA_pp": 15.67,
+      "per_part": {
+        "A": {
+          "n": 170,
+          "A_pct": 58.82,
+          "D_pct": 71.18,
+          "DA_pp": 12.35
+        },
+        "B": {
+          "n": 196,
+          "A_pct": 48.47,
+          "D_pct": 69.39,
+          "DA_pp": 20.92
+        },
+        "C": {
+          "n": 100,
+          "A_pct": 46.0,
+          "D_pct": 57.0,
+          "DA_pp": 11.0
+        }
+      },
+      "DA_ci_lo": 10.52,
+      "DA_ci_hi": 21.03,
+      "DA_p_2s": 0.0002,
+      "DA_sig": "***",
+      "bootstrap": {
+        "seed": 42,
+        "n_boot": 10000,
+        "method": "paired_percentile"
+      }
+    },
+    {
+      "model": "qwen3",
+      "display_name": "Qwen3-235B",
+      "family": "Alibaba (thinking)",
+      "n": 466,
+      "protocol": "hard30_fixed_expired_tags",
+      "n_distractors": 30,
+      "A_pct": 51.07,
+      "D_pct": 66.74,
+      "DA_pp": 15.67,
+      "per_part": {
+        "A": {
+          "n": 170,
+          "A_pct": 59.41,
+          "D_pct": 65.88,
+          "DA_pp": 6.47
+        },
+        "B": {
+          "n": 196,
+          "A_pct": 48.47,
+          "D_pct": 72.96,
+          "DA_pp": 24.49
+        },
+        "C": {
+          "n": 100,
+          "A_pct": 42.0,
+          "D_pct": 56.0,
+          "DA_pp": 14.0
+        }
+      },
+      "DA_ci_lo": 10.3,
+      "DA_ci_hi": 21.03,
+      "DA_p_2s": 0.0002,
+      "DA_sig": "***",
+      "bootstrap": {
+        "seed": 42,
+        "n_boot": 10000,
+        "method": "paired_percentile"
+      }
+    },
+    {
+      "model": "deepseek",
+      "display_name": "DeepSeek-V3",
+      "family": "DeepSeek",
+      "n": 466,
+      "protocol": "hard30_fixed_expired_tags",
+      "n_distractors": 30,
+      "A_pct": 54.72,
+      "D_pct": 66.09,
+      "DA_pp": 11.37,
+      "per_part": {
+        "A": {
+          "n": 170,
+          "A_pct": 62.35,
+          "D_pct": 67.65,
+          "DA_pp": 5.29
+        },
+        "B": {
+          "n": 196,
+          "A_pct": 52.55,
+          "D_pct": 72.45,
+          "DA_pp": 19.9
+        },
+        "C": {
+          "n": 100,
+          "A_pct": 46.0,
+          "D_pct": 51.0,
+          "DA_pp": 5.0
+        }
+      },
+      "DA_ci_lo": 6.01,
+      "DA_ci_hi": 16.74,
+      "DA_p_2s": 0.0002,
+      "DA_sig": "***",
+      "bootstrap": {
+        "seed": 42,
+        "n_boot": 10000,
+        "method": "paired_percentile"
+      }
+    },
+    {
+      "model": "qwen25",
+      "display_name": "Qwen2.5-72B",
+      "family": "Alibaba",
+      "n": 466,
+      "protocol": "hard30_fixed_expired_tags",
+      "n_distractors": 30,
+      "A_pct": 47.21,
+      "D_pct": 59.01,
+      "DA_pp": 11.8,
+      "per_part": {
+        "A": {
+          "n": 170,
+          "A_pct": 48.82,
+          "D_pct": 59.41,
+          "DA_pp": 10.59
+        },
+        "B": {
+          "n": 196,
+          "A_pct": 50.0,
+          "D_pct": 65.82,
+          "DA_pp": 15.82
+        },
+        "C": {
+          "n": 100,
+          "A_pct": 39.0,
+          "D_pct": 45.0,
+          "DA_pp": 6.0
+        }
+      },
+      "DA_ci_lo": 6.44,
+      "DA_ci_hi": 17.17,
+      "DA_p_2s": 0.0004,
+      "DA_sig": "***",
+      "bootstrap": {
+        "seed": 42,
+        "n_boot": 10000,
+        "method": "paired_percentile"
+      }
+    }
+  ]
+}

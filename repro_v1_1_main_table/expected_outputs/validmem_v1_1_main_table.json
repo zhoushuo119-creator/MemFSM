@@ -1,0 +1,130 @@
+{
+  "version": "v1.1",
+  "n": 466,
+  "table": {
+    "A": {
+      "Part_A": 73.53,
+      "Part_B": 63.27,
+      "Part_C": 63.0,
+      "Overall": 66.95,
+      "CRR_partA": 0.59,
+      "EAR_partB": 1.53,
+      "_counts": {
+        "Part_A_correct": 125,
+        "Part_A_n": 170,
+        "Part_B_correct": 124,
+        "Part_B_n": 196,
+        "Part_C_correct": 63,
+        "Part_C_n": 100,
+        "Overall_correct": 312,
+        "Overall_n": 466,
+        "CRR_correct": 1,
+        "CRR_n": 170,
+        "EAR_correct": 3,
+        "EAR_n": 196
+      }
+    },
+    "B": {
+      "Part_A": 85.88,
+      "Part_B": 64.8,
+      "Part_C": 61.0,
+      "Overall": 71.67,
+      "CRR_partA": 57.06,
+      "EAR_partB": 5.1,
+      "_counts": {
+        "Part_A_correct": 146,
+        "Part_A_n": 170,
+        "Part_B_correct": 127,
+        "Part_B_n": 196,
+        "Part_C_correct": 61,
+        "Part_C_n": 100,
+        "Overall_correct": 334,
+        "Overall_n": 466,
+        "CRR_correct": 97,
+        "CRR_n": 170,
+        "EAR_correct": 10,
+        "EAR_n": 196
+      }
+    },
+    "C": {
+      "Part_A": 66.47,
+      "Part_B": 73.98,
+      "Part_C": 83.0,
+      "Overall": 73.18,
+      "CRR_partA": 0.59,
+      "EAR_partB": 73.98,
+      "_counts": {
+        "Part_A_correct": 113,
+        "Part_A_n": 170,
+        "Part_B_correct": 145,
+        "Part_B_n": 196,
+        "Part_C_correct": 83,
+        "Part_C_n": 100,
+        "Overall_correct": 341,
+        "Overall_n": 466,
+        "CRR_correct": 1,
+        "CRR_n": 170,
+        "EAR_correct": 145,
+        "EAR_n": 196
+      }
+    },
+    "D": {
+      "Part_A": 84.12,
+      "Part_B": 73.98,
+      "Part_C": 75.0,
+      "Overall": 77.9,
+      "CRR_partA": 57.06,
+      "EAR_partB": 73.98,
+      "_counts": {
+        "Part_A_correct": 143,
+        "Part_A_n": 170,
+        "Part_B_correct": 145,
+        "Part_B_n": 196,
+        "Part_C_correct": 75,
+        "Part_C_n": 100,
+        "Overall_correct": 363,
+        "Overall_n": 466,
+        "CRR_correct": 97,
+        "CRR_n": 170,
+        "EAR_correct": 145,
+        "EAR_n": 196
+      }
+    },
+    "E": {
+      "Part_A": 81.18,
+      "Part_B": 71.43,
+      "Part_C": 80.0,
+      "Overall": 76.82,
+      "CRR_partA": 53.53,
+      "EAR_partB": 71.43,
+      "_counts": {
+        "Part_A_correct": 138,
+        "Part_A_n": 170,
+        "Part_B_correct": 140,
+        "Part_B_n": 196,
+        "Part_C_correct": 80,
+        "Part_C_n": 100,
+        "Overall_correct": 358,
+        "Overall_n": 466,
+        "CRR_correct": 91,
+        "CRR_n": 170,
+        "EAR_correct": 140,
+        "EAR_n": 196
+      }
+    }
+  },
+  "paired_diff_summary": {
+    "D vs A (Overall)": "+10.94pp [+6.65, +15.24], p_2s=0.0000 ***",
+    "B vs A (Overall)": "+4.72pp [+1.93, +7.73], p_2s=0.0002 ***",
+    "C vs A (Overall)": "+6.22pp [+2.36, +10.30], p_2s=0.0028 ** ",
+    "D vs B (Overall)": "+6.22pp [+2.79, +9.66], p_2s=0.0002 ***",
+    "D vs C (Overall)": "+4.72pp [+1.93, +7.51], p_2s=0.0006 ***",
+    "E vs D (Overall)": "-1.07pp [-3.00, +0.86], p_2s=0.3162 n.s.",
+    "ORACLE vs D": "+2.36pp [+0.64, +4.29], p_2s=0.0134 *  "
+  },
+  "part_best": {
+    "A": "B",
+    "B": "C",
+    "C": "C"
+  }
+}

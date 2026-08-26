@@ -1,0 +1,84 @@
+{
+  "system": "Graphiti",
+  "benchmark": "MAB CR mh_262k (probe only)",
+  "purpose": "feasibility probe — empirical infeasibility evidence for paper",
+  "neo4j": {
+    "uri": "bolt://localhost:7687",
+    "version_query_was_skipped": true
+  },
+  "graphiti": {
+    "client": "OpenAIClient via an OpenAI-compatible endpoint 4o-mini",
+    "model": "gpt-4o-mini",
+    "embedder": "Contriever-msmarco (local cache)"
+  },
+  "limits": {
+    "max_facts": 1000,
+    "max_wall_seconds": 7200,
+    "per_fact_timeout_s": 60
+  },
+  "outcome": {
+    "facts_added": 8,
+    "elapsed_seconds": 104.3,
+    "aborted_reason": "too_many_errors_last=RateLimitError"
+  },
+  "per_fact_seconds": {
+    "mean": 10.249931573867798,
+    "median": 10.901849746704102,
+    "p95": 15.619161367416382,
+    "n_samples": 8
+  },
+  "extrapolation": {
+    "fact_per_second": 0.0767205806895335,
+    "projected_one_row_18334_facts_hours": 66.38085546284914,
+    "projected_8_rows_hours": 531.0468437027931,
+    "projected_full_262k_token_corpus_hours": 948.608275949955,
+    "projected_nodes_at_262k_facts": 393000.0,
+    "projected_edges_at_262k_facts": 786000.0
+  },
+  "graph_growth_per_batch": [],
+  "final_graph_size": {
+    "nodes": 12,
+    "edges": 24,
+    "nodes_per_fact": 1.5,
+    "edges_per_fact": 3.0
+  },
+  "errors": [
+    {
+      "fact_idx": 4,
+      "kind": "RateLimitError",
+      "msg": "Rate limit exceeded. Please try again later.",
+      "fact": "Dikembe Mutombo plays the position of center."
+    },
+    {
+      "fact_idx": 5,
+      "kind": "RateLimitError",
+      "msg": "Rate limit exceeded. Please try again later.",
+      "fact": "Francis, Duke of Cádiz is a citizen of Spain."
+    },
+    {
+      "fact_idx": 6,
+      "kind": "RateLimitError",
+      "msg": "Rate limit exceeded. Please try again later.",
+      "fact": "The company that produced Windows 7 is Microsoft."
+    },
+    {
+      "fact_idx": 7,
+      "kind": "RateLimitError",
+      "msg": "Rate limit exceeded. Please try again later.",
+      "fact": "1986 NBA Playoffs is associated with the sport of basketball."
+    },
+    {
+      "fact_idx": 12,
+      "kind": "RateLimitError",
+      "msg": "Rate limit exceeded. Please try again later.",
+      "fact": "The author of Prior Analytics is Aristotle."
+    },
+    {
+      "fact_idx": 13,
+      "kind": "RateLimitError",
+      "msg": "Rate limit exceeded. Please try again later.",
+      "fact": "The company that produced Buick Riviera is General Motors."
+    }
+  ],
+  "timestamp_utc": "2026-05-21T11:42:31.796228+00:00"
+}

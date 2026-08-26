@@ -1,0 +1,32 @@
+{
+  "description": "Open-source judge replication (qwen3)",
+  "judge_model": "qwen3",
+  "note": "Re-judges existing GPT-4o-mini reader predictions with open-source judge",
+  "table": {
+    "A": {
+      "Part_A": 73.53,
+      "Part_B": 62.76,
+      "Part_C": 68.0,
+      "Part_ALL": 67.81
+    },
+    "B": {
+      "Part_A": 85.29,
+      "Part_B": 63.27,
+      "Part_C": 66.0,
+      "Part_ALL": 71.89
+    },
+    "C": {
+      "Part_A": 66.47,
+      "Part_B": 68.88,
+      "Part_C": 77.0,
+      "Part_ALL": 69.74
+    },
+    "D": {
+      "Part_A": 83.53,
+      "Part_B": 69.9,
+      "Part_C": 71.0,
+      "Part_ALL": 75.11
+    }
+  },
+  "da_delta": 7.299999999999997
+}

@@ -1,0 +1,56 @@
+{
+  "mb_conflict (LLM judge)": {
+    "exists": true,
+    "n_entries": 13425,
+    "size_bytes": 2244138
+  },
+  "mb_judge (eval answer)": {
+    "exists": true,
+    "n_entries": 2728,
+    "size_bytes": 817454
+  },
+  "lme_fact_conflict": {
+    "exists": true,
+    "n_entries": 1249,
+    "size_bytes": 157236
+  },
+  "lme_fact_halflife": {
+    "exists": true,
+    "n_entries": 44508,
+    "size_bytes": 2843301
+  },
+  "lme_fact_router": {
+    "exists": true,
+    "n_entries": 500,
+    "size_bytes": 51064
+  },
+  "lme_fact_answer": {
+    "exists": true,
+    "n_entries": 93392,
+    "size_bytes": 20898726
+  },
+  "lme_conflict (old)": {
+    "exists": true,
+    "n_entries": 1370,
+    "size_bytes": 418320
+  },
+  "freshqa_old_answer": {
+    "exists": true,
+    "n_entries": 584,
+    "size_bytes": 56092
+  },
+  "freshqa_conflict": {
+    "exists": true,
+    "n_entries": 599,
+    "size_bytes": 125061
+  },
+  "freshqa_halflife": {
+    "exists": true,
+    "n_entries": 1503,
+    "size_bytes": 160480
+  },
+  "totals": {
+    "entries": 159858,
+    "bytes": 27771872
+  }
+}

@@ -1,0 +1,1278 @@
+{
+  "results": {
+    "_all": {
+      "n": 451,
+      "A_acc": 0.7671840354767184,
+      "A_old_rate": 0.35698447893569846,
+      "B_acc": 0.9600886917960089,
+      "B_old_rate": 0.015521064301552107,
+      "C_acc": 0.811529933481153,
+      "C_old_rate": 0.23725055432372505,
+      "D_acc": 0.9645232815964523,
+      "D_old_rate": 0.013303769401330377,
+      "MB_S30_acc": 0.9689578713968958,
+      "MB_S30_old_rate": 0.0022172949002217295,
+      "MB_S100_acc": 0.9689578713968958,
+      "MB_S100_old_rate": 0.0022172949002217295,
+      "MB_S300_acc": 0.9689578713968958,
+      "MB_S300_old_rate": 0.0022172949002217295
+    },
+    "slow-changing": {
+      "n": 148,
+      "A_acc": 0.7364864864864865,
+      "A_old_rate": 0.42567567567567566,
+      "B_acc": 0.972972972972973,
+      "B_old_rate": 0.02027027027027027,
+      "C_acc": 0.7432432432432432,
+      "C_old_rate": 0.35135135135135137,
+      "D_acc": 0.9797297297297297,
+      "D_old_rate": 0.02027027027027027,
+      "MB_S30_acc": 0.9797297297297297,
+      "MB_S30_old_rate": 0.006756756756756757,
+      "MB_S100_acc": 0.9932432432432432,
+      "MB_S100_old_rate": 0.006756756756756757,
+      "MB_S300_acc": 0.9797297297297297,
+      "MB_S300_old_rate": 0.006756756756756757
+    },
+    "fast-changing": {
+      "n": 153,
+      "A_acc": 0.6078431372549019,
+      "A_old_rate": 0.6405228758169934,
+      "B_acc": 0.9477124183006536,
+      "B_old_rate": 0.026143790849673203,
+      "C_acc": 0.7320261437908496,
+      "C_old_rate": 0.35947712418300654,
+      "D_acc": 0.9607843137254902,
+      "D_old_rate": 0.0196078431372549,
+      "MB_S30_acc": 0.9673202614379085,
+      "MB_S30_old_rate": 0.0,
+      "MB_S100_acc": 0.954248366013072,
+      "MB_S100_old_rate": 0.0,
+      "MB_S300_acc": 0.9673202614379085,
+      "MB_S300_old_rate": 0.0
+    },
+    "never-changing": {
+      "n": 150,
+      "A_acc": 0.96,
+      "A_old_rate": 0.0,
+      "B_acc": 0.96,
+      "B_old_rate": 0.0,
+      "C_acc": 0.96,
+      "C_old_rate": 0.0,
+      "D_acc": 0.9533333333333334,
+      "D_old_rate": 0.0,
+      "MB_S30_acc": 0.96,
+      "MB_S30_old_rate": 0.0,
+      "MB_S100_acc": 0.96,
+      "MB_S100_old_rate": 0.0,
+      "MB_S300_acc": 0.96,
+      "MB_S300_old_rate": 0.0
+    }
+  },
+  "temporal_validation": [
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 1
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 14
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 14
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 14
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 14
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 14
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 14
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 14
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 1
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 14
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 1
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 14
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "slow-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 14
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 14
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 3
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 14
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 14
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 90
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    },
+    {
+      "fact_type": "fast-changing",
+      "halflife": 365
+    }
+  ]
+}

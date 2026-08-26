@@ -1,0 +1,1250 @@
+{
+  "system": "Graphiti",
+  "benchmark": "MAB CR 262K (n=100 isolated-key probe)",
+  "purpose": "wall-clock infeasibility quantification with isolated API key",
+  "api_key_dedicated": true,
+  "neo4j": {
+    "uri": "bolt://localhost:7687",
+    "version_note": "5.26.6 per App. F"
+  },
+  "graphiti": {
+    "client": "ChatCompletionsOpenAIClient (forces /chat/completions)",
+    "model": "gpt-4o-mini",
+    "embedder": "Contriever-MSMARCO (local cache)",
+    "cross_encoder": "SimpleCrossEncoder (identity)"
+  },
+  "limits": {
+    "max_facts": 100,
+    "max_wall_seconds": 21600,
+    "per_fact_timeout_s": 120,
+    "error_abort_threshold": 20,
+    "sample_seed": 42
+  },
+  "outcome": {
+    "n_facts_ingested": 100,
+    "elapsed_seconds": 1173.7,
+    "aborted_reason": "completed_within_limits",
+    "per_fact_failures": []
+  },
+  "per_fact_seconds": {
+    "mean": 11.736093559265136,
+    "std": 2.1948659322838884,
+    "median": 11.859153032302856,
+    "p95": 15.46331262588501,
+    "n_samples": 100
+  },
+  "per_fact_records": [
+    {
+      "fact_id": 0,
+      "ts_start": 1779527781.4909565,
+      "ts_start_iso": "2026-05-23T09:16:21.490957+00:00",
+      "fact_text": "Carl Sagan is employed by British Broadcasting Corporation.",
+      "ts_end": 1779527789.4580536,
+      "ts_end_iso": "2026-05-23T09:16:29.458054+00:00",
+      "wall_seconds": 7.967097043991089,
+      "success": true
+    },
+    {
+      "fact_id": 1,
+      "ts_start": 1779527789.4580731,
+      "ts_start_iso": "2026-05-23T09:16:29.458073+00:00",
+      "fact_text": "Carl Sagan is employed by Cornell University.",
+      "ts_end": 1779527801.363717,
+      "ts_end_iso": "2026-05-23T09:16:41.363717+00:00",
+      "wall_seconds": 11.905643939971924,
+      "success": true
+    },
+    {
+      "fact_id": 2,
+      "ts_start": 1779527801.3637373,
+      "ts_start_iso": "2026-05-23T09:16:41.363737+00:00",
+      "fact_text": "The name of the current head of state in United States of America is Connachta.",
+      "ts_end": 1779527814.7724586,
+      "ts_end_iso": "2026-05-23T09:16:54.772459+00:00",
+      "wall_seconds": 13.408721208572388,
+      "success": true
+    },
+    {
+      "fact_id": 3,
+      "ts_start": 1779527814.7724724,
+      "ts_start_iso": "2026-05-23T09:16:54.772472+00:00",
+      "fact_text": "The name of the current head of state in United States of America is Donald Trump.",
+      "ts_end": 1779527827.6756902,
+      "ts_end_iso": "2026-05-23T09:17:07.675690+00:00",
+      "wall_seconds": 12.903217792510986,
+      "success": true
+    },
+    {
+      "fact_id": 4,
+      "ts_start": 1779527827.6757035,
+      "ts_start_iso": "2026-05-23T09:17:07.675704+00:00",
+      "fact_text": "The author of The French Lieutenant's Woman is William Gibson.",
+      "ts_end": 1779527838.4533362,
+      "ts_end_iso": "2026-05-23T09:17:18.453336+00:00",
+      "wall_seconds": 10.777632713317871,
+      "success": true
+    },
+    {
+      "fact_id": 5,
+      "ts_start": 1779527838.4533494,
+      "ts_start_iso": "2026-05-23T09:17:18.453349+00:00",
+      "fact_text": "The author of The French Lieutenant's Woman is John Fowles.",
+      "ts_end": 1779527851.6032577,
+      "ts_end_iso": "2026-05-23T09:17:31.603258+00:00",
+      "wall_seconds": 13.149908304214478,
+      "success": true
+    },
+    {
+      "fact_id": 6,
+      "ts_start": 1779527851.603273,
+      "ts_start_iso": "2026-05-23T09:17:31.603273+00:00",
+      "fact_text": "The author of Paradiso is Dante Alighieri.",
+      "ts_end": 1779527864.5772846,
+      "ts_end_iso": "2026-05-23T09:17:44.577285+00:00",
+      "wall_seconds": 12.974011659622192,
+      "success": true
+    },
+    {
+      "fact_id": 7,
+      "ts_start": 1779527864.5773005,
+      "ts_start_iso": "2026-05-23T09:17:44.577301+00:00",
+      "fact_text": "The author of Paradiso is Jean Giraudoux.",
+      "ts_end": 1779527876.3662653,
+      "ts_end_iso": "2026-05-23T09:17:56.366265+00:00",
+      "wall_seconds": 11.788964748382568,
+      "success": true
+    },
+    {
+      "fact_id": 8,
+      "ts_start": 1779527876.3662786,
+      "ts_start_iso": "2026-05-23T09:17:56.366279+00:00",
+      "fact_text": "The United Nations Secretary-General is António Guterres.",
+      "ts_end": 1779527888.1627576,
+      "ts_end_iso": "2026-05-23T09:18:08.162758+00:00",
+      "wall_seconds": 11.796478986740112,
+      "success": true
+    },
+    {
+      "fact_id": 9,
+      "ts_start": 1779527888.1627712,
+      "ts_start_iso": "2026-05-23T09:18:08.162771+00:00",
+      "fact_text": "The United Nations Secretary-General is Sadiq Khan.",
+      "ts_end": 1779527900.5626152,
+      "ts_end_iso": "2026-05-23T09:18:20.562615+00:00",
+      "wall_seconds": 12.39984393119812,
+      "success": true
+    },
+    {
+      "fact_id": 10,
+      "ts_start": 1779527900.5876462,
+      "ts_start_iso": "2026-05-23T09:18:20.587646+00:00",
+      "fact_text": "Brandon Jennings plays the position of cornerback.",
+      "ts_end": 1779527916.496083,
+      "ts_end_iso": "2026-05-23T09:18:36.496083+00:00",
+      "wall_seconds": 15.90843677520752,
+      "success": true
+    },
+    {
+      "fact_id": 11,
+      "ts_start": 1779527916.4960983,
+      "ts_start_iso": "2026-05-23T09:18:36.496098+00:00",
+      "fact_text": "Brandon Jennings plays the position of point guard.",
+      "ts_end": 1779527927.1940188,
+      "ts_end_iso": "2026-05-23T09:18:47.194019+00:00",
+      "wall_seconds": 10.697920560836792,
+      "success": true
+    },
+    {
+      "fact_id": 12,
+      "ts_start": 1779527927.194033,
+      "ts_start_iso": "2026-05-23T09:18:47.194033+00:00",
+      "fact_text": "cornerback is associated with the sport of American football.",
+      "ts_end": 1779527932.9671495,
+      "ts_end_iso": "2026-05-23T09:18:52.967149+00:00",
+      "wall_seconds": 5.773116588592529,
+      "success": true
+    },
+    {
+      "fact_id": 13,
+      "ts_start": 1779527932.967163,
+      "ts_start_iso": "2026-05-23T09:18:52.967163+00:00",
+      "fact_text": "cornerback is associated with the sport of field hockey.",
+      "ts_end": 1779527937.9037347,
+      "ts_end_iso": "2026-05-23T09:18:57.903735+00:00",
+      "wall_seconds": 4.9365715980529785,
+      "success": true
+    },
+    {
+      "fact_id": 14,
+      "ts_start": 1779527937.903747,
+      "ts_start_iso": "2026-05-23T09:18:57.903747+00:00",
+      "fact_text": "House of Bonaparte was founded by Napoleon.",
+      "ts_end": 1779527950.4453769,
+      "ts_end_iso": "2026-05-23T09:19:10.445377+00:00",
+      "wall_seconds": 12.541629791259766,
+      "success": true
+    },
+    {
+      "fact_id": 15,
+      "ts_start": 1779527950.4453917,
+      "ts_start_iso": "2026-05-23T09:19:10.445392+00:00",
+      "fact_text": "House of Bonaparte was founded by Gustav I of Sweden.",
+      "ts_end": 1779527963.314487,
+      "ts_end_iso": "2026-05-23T09:19:23.314487+00:00",
+      "wall_seconds": 12.86909532546997,
+      "success": true
+    },
+    {
+      "fact_id": 16,
+      "ts_start": 1779527963.3144999,
+      "ts_start_iso": "2026-05-23T09:19:23.314500+00:00",
+      "fact_text": "The univeristy where Gustav I of Sweden was educated is Uppsala University.",
+      "ts_end": 1779527977.0033586,
+      "ts_end_iso": "2026-05-23T09:19:37.003359+00:00",
+      "wall_seconds": 13.6888587474823,
+      "success": true
+    },
+    {
+      "fact_id": 17,
+      "ts_start": 1779527977.0033705,
+      "ts_start_iso": "2026-05-23T09:19:37.003371+00:00",
+      "fact_text": "The univeristy where Gustav I of Sweden was educated is Trinity College Dublin.",
+      "ts_end": 1779527989.0625436,
+      "ts_end_iso": "2026-05-23T09:19:49.062544+00:00",
+      "wall_seconds": 12.059173107147217,
+      "success": true
+    },
+    {
+      "fact_id": 18,
+      "ts_start": 1779527989.0625565,
+      "ts_start_iso": "2026-05-23T09:19:49.062557+00:00",
+      "fact_text": "Lord Peter Wimsey is a citizen of United States of America.",
+      "ts_end": 1779528000.2555723,
+      "ts_end_iso": "2026-05-23T09:20:00.255572+00:00",
+      "wall_seconds": 11.193015813827515,
+      "success": true
+    },
+    {
+      "fact_id": 19,
+      "ts_start": 1779528000.2555842,
+      "ts_start_iso": "2026-05-23T09:20:00.255584+00:00",
+      "fact_text": "Lord Peter Wimsey is a citizen of United Kingdom.",
+      "ts_end": 1779528011.4703696,
+      "ts_end_iso": "2026-05-23T09:20:11.470370+00:00",
+      "wall_seconds": 11.21478533744812,
+      "success": true
+    },
+    {
+      "fact_id": 20,
+      "ts_start": 1779528011.4728532,
+      "ts_start_iso": "2026-05-23T09:20:11.472853+00:00",
+      "fact_text": "The name of the current head of the United States of America government is Donald Trump.",
+      "ts_end": 1779528020.7802873,
+      "ts_end_iso": "2026-05-23T09:20:20.780287+00:00",
+      "wall_seconds": 9.30743408203125,
+      "success": true
+    },
+    {
+      "fact_id": 21,
+      "ts_start": 1779528020.7803023,
+      "ts_start_iso": "2026-05-23T09:20:20.780302+00:00",
+      "fact_text": "The name of the current head of the United States of America government is Ole Johan Vierdal.",
+      "ts_end": 1779528033.3587153,
+      "ts_end_iso": "2026-05-23T09:20:33.358715+00:00",
+      "wall_seconds": 12.578413009643555,
+      "success": true
+    },
+    {
+      "fact_id": 22,
+      "ts_start": 1779528033.3587308,
+      "ts_start_iso": "2026-05-23T09:20:33.358731+00:00",
+      "fact_text": "The univeristy where Harvey Mansfield was educated is University of Chicago.",
+      "ts_end": 1779528044.8999507,
+      "ts_end_iso": "2026-05-23T09:20:44.899951+00:00",
+      "wall_seconds": 11.54121994972229,
+      "success": true
+    },
+    {
+      "fact_id": 23,
+      "ts_start": 1779528044.8999705,
+      "ts_start_iso": "2026-05-23T09:20:44.899971+00:00",
+      "fact_text": "The univeristy where Harvey Mansfield was educated is Harvard University.",
+      "ts_end": 1779528056.8688655,
+      "ts_end_iso": "2026-05-23T09:20:56.868865+00:00",
+      "wall_seconds": 11.968894958496094,
+      "success": true
+    },
+    {
+      "fact_id": 24,
+      "ts_start": 1779528056.8688848,
+      "ts_start_iso": "2026-05-23T09:20:56.868885+00:00",
+      "fact_text": "Philip Pullman is employed by University of Oxford.",
+      "ts_end": 1779528068.4191442,
+      "ts_end_iso": "2026-05-23T09:21:08.419144+00:00",
+      "wall_seconds": 11.550259351730347,
+      "success": true
+    },
+    {
+      "fact_id": 25,
+      "ts_start": 1779528068.419165,
+      "ts_start_iso": "2026-05-23T09:21:08.419165+00:00",
+      "fact_text": "Philip Pullman is employed by University of Cambridge.",
+      "ts_end": 1779528085.3036468,
+      "ts_end_iso": "2026-05-23T09:21:25.303647+00:00",
+      "wall_seconds": 16.88448190689087,
+      "success": true
+    },
+    {
+      "fact_id": 26,
+      "ts_start": 1779528085.3036654,
+      "ts_start_iso": "2026-05-23T09:21:25.303665+00:00",
+      "fact_text": "The headquarters of University of Cambridge is located in the city of Washington, D.C..",
+      "ts_end": 1779528096.3307924,
+      "ts_end_iso": "2026-05-23T09:21:36.330792+00:00",
+      "wall_seconds": 11.027127027511597,
+      "success": true
+    },
+    {
+      "fact_id": 27,
+      "ts_start": 1779528096.3308058,
+      "ts_start_iso": "2026-05-23T09:21:36.330806+00:00",
+      "fact_text": "The headquarters of University of Cambridge is located in the city of Cambridge.",
+      "ts_end": 1779528107.9131236,
+      "ts_end_iso": "2026-05-23T09:21:47.913124+00:00",
+      "wall_seconds": 11.58231782913208,
+      "success": true
+    },
+    {
+      "fact_id": 28,
+      "ts_start": 1779528107.9131403,
+      "ts_start_iso": "2026-05-23T09:21:47.913140+00:00",
+      "fact_text": "David Thewlis is a citizen of United Kingdom.",
+      "ts_end": 1779528120.2925496,
+      "ts_end_iso": "2026-05-23T09:22:00.292550+00:00",
+      "wall_seconds": 12.379409313201904,
+      "success": true
+    },
+    {
+      "fact_id": 29,
+      "ts_start": 1779528120.2925692,
+      "ts_start_iso": "2026-05-23T09:22:00.292569+00:00",
+      "fact_text": "David Thewlis is a citizen of United Kingdom of Great Britain and Ireland.",
+      "ts_end": 1779528133.2868185,
+      "ts_end_iso": "2026-05-23T09:22:13.286819+00:00",
+      "wall_seconds": 12.99424934387207,
+      "success": true
+    },
+    {
+      "fact_id": 30,
+      "ts_start": 1779528133.2889457,
+      "ts_start_iso": "2026-05-23T09:22:13.288946+00:00",
+      "fact_text": "United Kingdom of Great Britain and Ireland is located in the continent of Antarctica.",
+      "ts_end": 1779528144.8312774,
+      "ts_end_iso": "2026-05-23T09:22:24.831277+00:00",
+      "wall_seconds": 11.54233169555664,
+      "success": true
+    },
+    {
+      "fact_id": 31,
+      "ts_start": 1779528144.8312993,
+      "ts_start_iso": "2026-05-23T09:22:24.831299+00:00",
+      "fact_text": "United Kingdom of Great Britain and Ireland is located in the continent of Europe.",
+      "ts_end": 1779528157.1795104,
+      "ts_end_iso": "2026-05-23T09:22:37.179510+00:00",
+      "wall_seconds": 12.34821105003357,
+      "success": true
+    },
+    {
+      "fact_id": 32,
+      "ts_start": 1779528157.1795254,
+      "ts_start_iso": "2026-05-23T09:22:37.179525+00:00",
+      "fact_text": "Islam was founded by Muhammad.",
+      "ts_end": 1779528167.9014506,
+      "ts_end_iso": "2026-05-23T09:22:47.901451+00:00",
+      "wall_seconds": 10.721925258636475,
+      "success": true
+    },
+    {
+      "fact_id": 33,
+      "ts_start": 1779528167.9014688,
+      "ts_start_iso": "2026-05-23T09:22:47.901469+00:00",
+      "fact_text": "Islam was founded by Raila Odinga.",
+      "ts_end": 1779528179.3011146,
+      "ts_end_iso": "2026-05-23T09:22:59.301115+00:00",
+      "wall_seconds": 11.399645805358887,
+      "success": true
+    },
+    {
+      "fact_id": 34,
+      "ts_start": 1779528179.3011334,
+      "ts_start_iso": "2026-05-23T09:22:59.301133+00:00",
+      "fact_text": "Fairport Convention was created in the country of United Kingdom.",
+      "ts_end": 1779528191.8147337,
+      "ts_end_iso": "2026-05-23T09:23:11.814734+00:00",
+      "wall_seconds": 12.51360034942627,
+      "success": true
+    },
+    {
+      "fact_id": 35,
+      "ts_start": 1779528191.8147507,
+      "ts_start_iso": "2026-05-23T09:23:11.814751+00:00",
+      "fact_text": "Fairport Convention was created in the country of Austria.",
+      "ts_end": 1779528203.7876673,
+      "ts_end_iso": "2026-05-23T09:23:23.787667+00:00",
+      "wall_seconds": 11.972916603088379,
+      "success": true
+    },
+    {
+      "fact_id": 36,
+      "ts_start": 1779528203.7876892,
+      "ts_start_iso": "2026-05-23T09:23:23.787689+00:00",
+      "fact_text": "David Brock is a citizen of Japan.",
+      "ts_end": 1779528219.2510018,
+      "ts_end_iso": "2026-05-23T09:23:39.251002+00:00",
+      "wall_seconds": 15.46331262588501,
+      "success": true
+    },
+    {
+      "fact_id": 37,
+      "ts_start": 1779528219.2510195,
+      "ts_start_iso": "2026-05-23T09:23:39.251019+00:00",
+      "fact_text": "David Brock is a citizen of United States of America.",
+      "ts_end": 1779528229.1448998,
+      "ts_end_iso": "2026-05-23T09:23:49.144900+00:00",
+      "wall_seconds": 9.893880367279053,
+      "success": true
+    },
+    {
+      "fact_id": 38,
+      "ts_start": 1779528229.1449192,
+      "ts_start_iso": "2026-05-23T09:23:49.144919+00:00",
+      "fact_text": "The official language of Japan is Japanese.",
+      "ts_end": 1779528240.8401814,
+      "ts_end_iso": "2026-05-23T09:24:00.840181+00:00",
+      "wall_seconds": 11.69526219367981,
+      "success": true
+    },
+    {
+      "fact_id": 39,
+      "ts_start": 1779528240.840203,
+      "ts_start_iso": "2026-05-23T09:24:00.840203+00:00",
+      "fact_text": "The official language of Japan is Swedish.",
+      "ts_end": 1779528251.266716,
+      "ts_end_iso": "2026-05-23T09:24:11.266716+00:00",
+      "wall_seconds": 10.426512956619263,
+      "success": true
+    },
+    {
+      "fact_id": 40,
+      "ts_start": 1779528251.2687852,
+      "ts_start_iso": "2026-05-23T09:24:11.268785+00:00",
+      "fact_text": "The univeristy where Pete Seeger was educated is North Carolina State University.",
+      "ts_end": 1779528263.6153455,
+      "ts_end_iso": "2026-05-23T09:24:23.615345+00:00",
+      "wall_seconds": 12.34656023979187,
+      "success": true
+    },
+    {
+      "fact_id": 41,
+      "ts_start": 1779528263.6153653,
+      "ts_start_iso": "2026-05-23T09:24:23.615365+00:00",
+      "fact_text": "The univeristy where Pete Seeger was educated is Harvard University.",
+      "ts_end": 1779528274.1289287,
+      "ts_end_iso": "2026-05-23T09:24:34.128929+00:00",
+      "wall_seconds": 10.513563394546509,
+      "success": true
+    },
+    {
+      "fact_id": 42,
+      "ts_start": 1779528274.1289508,
+      "ts_start_iso": "2026-05-23T09:24:34.128951+00:00",
+      "fact_text": "John Murray Forbes is a citizen of Malawi.",
+      "ts_end": 1779528286.996275,
+      "ts_end_iso": "2026-05-23T09:24:46.996275+00:00",
+      "wall_seconds": 12.867324113845825,
+      "success": true
+    },
+    {
+      "fact_id": 43,
+      "ts_start": 1779528286.9962947,
+      "ts_start_iso": "2026-05-23T09:24:46.996295+00:00",
+      "fact_text": "John Murray Forbes is a citizen of United States of America.",
+      "ts_end": 1779528296.1851757,
+      "ts_end_iso": "2026-05-23T09:24:56.185176+00:00",
+      "wall_seconds": 9.188880920410156,
+      "success": true
+    },
+    {
+      "fact_id": 44,
+      "ts_start": 1779528296.1851888,
+      "ts_start_iso": "2026-05-23T09:24:56.185189+00:00",
+      "fact_text": "The capital of Malawi is Oradea.",
+      "ts_end": 1779528305.8452315,
+      "ts_end_iso": "2026-05-23T09:25:05.845232+00:00",
+      "wall_seconds": 9.660042762756348,
+      "success": true
+    },
+    {
+      "fact_id": 45,
+      "ts_start": 1779528305.8452437,
+      "ts_start_iso": "2026-05-23T09:25:05.845244+00:00",
+      "fact_text": "The capital of Malawi is Lilongwe.",
+      "ts_end": 1779528317.6183403,
+      "ts_end_iso": "2026-05-23T09:25:17.618340+00:00",
+      "wall_seconds": 11.773096561431885,
+      "success": true
+    },
+    {
+      "fact_id": 46,
+      "ts_start": 1779528317.6183608,
+      "ts_start_iso": "2026-05-23T09:25:17.618361+00:00",
+      "fact_text": "Panoz Auto Development was created in the country of Japan.",
+      "ts_end": 1779528328.1618774,
+      "ts_end_iso": "2026-05-23T09:25:28.161877+00:00",
+      "wall_seconds": 10.543516635894775,
+      "success": true
+    },
+    {
+      "fact_id": 47,
+      "ts_start": 1779528328.1619143,
+      "ts_start_iso": "2026-05-23T09:25:28.161914+00:00",
+      "fact_text": "Panoz Auto Development was created in the country of United States of America.",
+      "ts_end": 1779528337.6989813,
+      "ts_end_iso": "2026-05-23T09:25:37.698981+00:00",
+      "wall_seconds": 9.53706693649292,
+      "success": true
+    },
+    {
+      "fact_id": 48,
+      "ts_start": 1779528337.698997,
+      "ts_start_iso": "2026-05-23T09:25:37.698997+00:00",
+      "fact_text": "The capital of Japan is Bondi Junction.",
+      "ts_end": 1779528348.8343716,
+      "ts_end_iso": "2026-05-23T09:25:48.834372+00:00",
+      "wall_seconds": 11.135374546051025,
+      "success": true
+    },
+    {
+      "fact_id": 49,
+      "ts_start": 1779528348.8343844,
+      "ts_start_iso": "2026-05-23T09:25:48.834384+00:00",
+      "fact_text": "The capital of Japan is Tokyo.",
+      "ts_end": 1779528359.2177584,
+      "ts_end_iso": "2026-05-23T09:25:59.217758+00:00",
+      "wall_seconds": 10.383373975753784,
+      "success": true
+    },
+    {
+      "fact_id": 50,
+      "ts_start": 1779528359.2197528,
+      "ts_start_iso": "2026-05-23T09:25:59.219753+00:00",
+      "fact_text": "Gwendoline Christie is a citizen of United Kingdom.",
+      "ts_end": 1779528370.7522967,
+      "ts_end_iso": "2026-05-23T09:26:10.752297+00:00",
+      "wall_seconds": 11.532543897628784,
+      "success": true
+    },
+    {
+      "fact_id": 51,
+      "ts_start": 1779528370.752318,
+      "ts_start_iso": "2026-05-23T09:26:10.752318+00:00",
+      "fact_text": "Gwendoline Christie is a citizen of Italy.",
+      "ts_end": 1779528382.4648056,
+      "ts_end_iso": "2026-05-23T09:26:22.464806+00:00",
+      "wall_seconds": 11.712487697601318,
+      "success": true
+    },
+    {
+      "fact_id": 52,
+      "ts_start": 1779528382.4648223,
+      "ts_start_iso": "2026-05-23T09:26:22.464822+00:00",
+      "fact_text": "Anthology 1 was performed by The Beatles.",
+      "ts_end": 1779528394.8975284,
+      "ts_end_iso": "2026-05-23T09:26:34.897528+00:00",
+      "wall_seconds": 12.432706117630005,
+      "success": true
+    },
+    {
+      "fact_id": 53,
+      "ts_start": 1779528394.8975413,
+      "ts_start_iso": "2026-05-23T09:26:34.897541+00:00",
+      "fact_text": "Anthology 1 was performed by Madonna.",
+      "ts_end": 1779528406.2737978,
+      "ts_end_iso": "2026-05-23T09:26:46.273798+00:00",
+      "wall_seconds": 11.376256465911865,
+      "success": true
+    },
+    {
+      "fact_id": 54,
+      "ts_start": 1779528406.2738118,
+      "ts_start_iso": "2026-05-23T09:26:46.273812+00:00",
+      "fact_text": "The director of Madonna is Guy Oseary.",
+      "ts_end": 1779528417.7120466,
+      "ts_end_iso": "2026-05-23T09:26:57.712047+00:00",
+      "wall_seconds": 11.438234806060791,
+      "success": true
+    },
+    {
+      "fact_id": 55,
+      "ts_start": 1779528417.7120645,
+      "ts_start_iso": "2026-05-23T09:26:57.712065+00:00",
+      "fact_text": "The director of Madonna is Narendra Modi.",
+      "ts_end": 1779528429.9988537,
+      "ts_end_iso": "2026-05-23T09:27:09.998854+00:00",
+      "wall_seconds": 12.286789178848267,
+      "success": true
+    },
+    {
+      "fact_id": 56,
+      "ts_start": 1779528429.9988728,
+      "ts_start_iso": "2026-05-23T09:27:09.998873+00:00",
+      "fact_text": "Great Lakes Loons is associated with the sport of baseball.",
+      "ts_end": 1779528441.774182,
+      "ts_end_iso": "2026-05-23T09:27:21.774182+00:00",
+      "wall_seconds": 11.775309324264526,
+      "success": true
+    },
+    {
+      "fact_id": 57,
+      "ts_start": 1779528441.7742047,
+      "ts_start_iso": "2026-05-23T09:27:21.774205+00:00",
+      "fact_text": "Great Lakes Loons is associated with the sport of association football.",
+      "ts_end": 1779528448.8690166,
+      "ts_end_iso": "2026-05-23T09:27:28.869017+00:00",
+      "wall_seconds": 7.094811916351318,
+      "success": true
+    },
+    {
+      "fact_id": 58,
+      "ts_start": 1779528448.8690379,
+      "ts_start_iso": "2026-05-23T09:27:28.869038+00:00",
+      "fact_text": "association football was created in the country of Italy.",
+      "ts_end": 1779528455.6938367,
+      "ts_end_iso": "2026-05-23T09:27:35.693837+00:00",
+      "wall_seconds": 6.824798822402954,
+      "success": true
+    },
+    {
+      "fact_id": 59,
+      "ts_start": 1779528455.6938546,
+      "ts_start_iso": "2026-05-23T09:27:35.693855+00:00",
+      "fact_text": "association football was created in the country of England.",
+      "ts_end": 1779528467.338241,
+      "ts_end_iso": "2026-05-23T09:27:47.338241+00:00",
+      "wall_seconds": 11.644386529922485,
+      "success": true
+    },
+    {
+      "fact_id": 60,
+      "ts_start": 1779528467.3411522,
+      "ts_start_iso": "2026-05-23T09:27:47.341152+00:00",
+      "fact_text": "Father Brown was created by Andy Breckman.",
+      "ts_end": 1779528479.4416068,
+      "ts_end_iso": "2026-05-23T09:27:59.441607+00:00",
+      "wall_seconds": 12.100454568862915,
+      "success": true
+    },
+    {
+      "fact_id": 61,
+      "ts_start": 1779528479.4416265,
+      "ts_start_iso": "2026-05-23T09:27:59.441627+00:00",
+      "fact_text": "Father Brown was created by G. K. Chesterton.",
+      "ts_end": 1779528491.2231646,
+      "ts_end_iso": "2026-05-23T09:28:11.223165+00:00",
+      "wall_seconds": 11.781538009643555,
+      "success": true
+    },
+    {
+      "fact_id": 62,
+      "ts_start": 1779528491.223182,
+      "ts_start_iso": "2026-05-23T09:28:11.223182+00:00",
+      "fact_text": "Andy Breckman speaks the language of English.",
+      "ts_end": 1779528497.758552,
+      "ts_end_iso": "2026-05-23T09:28:17.758552+00:00",
+      "wall_seconds": 6.535370111465454,
+      "success": true
+    },
+    {
+      "fact_id": 63,
+      "ts_start": 1779528497.758576,
+      "ts_start_iso": "2026-05-23T09:28:17.758576+00:00",
+      "fact_text": "Andy Breckman speaks the language of Polish.",
+      "ts_end": 1779528511.8663216,
+      "ts_end_iso": "2026-05-23T09:28:31.866322+00:00",
+      "wall_seconds": 14.10774564743042,
+      "success": true
+    },
+    {
+      "fact_id": 64,
+      "ts_start": 1779528511.8663423,
+      "ts_start_iso": "2026-05-23T09:28:31.866342+00:00",
+      "fact_text": "Steve Mandanda plays the position of goalkeeper.",
+      "ts_end": 1779528523.8110569,
+      "ts_end_iso": "2026-05-23T09:28:43.811057+00:00",
+      "wall_seconds": 11.944714546203613,
+      "success": true
+    },
+    {
+      "fact_id": 65,
+      "ts_start": 1779528523.8110757,
+      "ts_start_iso": "2026-05-23T09:28:43.811076+00:00",
+      "fact_text": "Steve Mandanda plays the position of goaltender.",
+      "ts_end": 1779528534.656196,
+      "ts_end_iso": "2026-05-23T09:28:54.656196+00:00",
+      "wall_seconds": 10.845120429992676,
+      "success": true
+    },
+    {
+      "fact_id": 66,
+      "ts_start": 1779528534.6562138,
+      "ts_start_iso": "2026-05-23T09:28:54.656214+00:00",
+      "fact_text": "goaltender is associated with the sport of pesäpallo.",
+      "ts_end": 1779528546.559196,
+      "ts_end_iso": "2026-05-23T09:29:06.559196+00:00",
+      "wall_seconds": 11.902982234954834,
+      "success": true
+    },
+    {
+      "fact_id": 67,
+      "ts_start": 1779528546.559214,
+      "ts_start_iso": "2026-05-23T09:29:06.559214+00:00",
+      "fact_text": "goaltender is associated with the sport of ice hockey.",
+      "ts_end": 1779528558.8985355,
+      "ts_end_iso": "2026-05-23T09:29:18.898535+00:00",
+      "wall_seconds": 12.339321374893188,
+      "success": true
+    },
+    {
+      "fact_id": 68,
+      "ts_start": 1779528558.8985572,
+      "ts_start_iso": "2026-05-23T09:29:18.898557+00:00",
+      "fact_text": "The company that produced Holden Caprice is General Motors.",
+      "ts_end": 1779528569.9932492,
+      "ts_end_iso": "2026-05-23T09:29:29.993249+00:00",
+      "wall_seconds": 11.09469199180603,
+      "success": true
+    },
+    {
+      "fact_id": 69,
+      "ts_start": 1779528569.9932663,
+      "ts_start_iso": "2026-05-23T09:29:29.993266+00:00",
+      "fact_text": "The company that produced Holden Caprice is Hon Hai Precision Industry.",
+      "ts_end": 1779528582.390381,
+      "ts_end_iso": "2026-05-23T09:29:42.390381+00:00",
+      "wall_seconds": 12.397114753723145,
+      "success": true
+    },
+    {
+      "fact_id": 70,
+      "ts_start": 1779528582.4044247,
+      "ts_start_iso": "2026-05-23T09:29:42.404425+00:00",
+      "fact_text": "Steve Lamacq is a citizen of Kingdom of England.",
+      "ts_end": 1779528595.3381217,
+      "ts_end_iso": "2026-05-23T09:29:55.338122+00:00",
+      "wall_seconds": 12.933696985244751,
+      "success": true
+    },
+    {
+      "fact_id": 71,
+      "ts_start": 1779528595.338141,
+      "ts_start_iso": "2026-05-23T09:29:55.338141+00:00",
+      "fact_text": "Steve Lamacq is a citizen of United Kingdom.",
+      "ts_end": 1779528604.5819256,
+      "ts_end_iso": "2026-05-23T09:30:04.581926+00:00",
+      "wall_seconds": 9.243784666061401,
+      "success": true
+    },
+    {
+      "fact_id": 72,
+      "ts_start": 1779528604.5819423,
+      "ts_start_iso": "2026-05-23T09:30:04.581942+00:00",
+      "fact_text": "Kingdom of England is located in the continent of North America.",
+      "ts_end": 1779528618.053821,
+      "ts_end_iso": "2026-05-23T09:30:18.053821+00:00",
+      "wall_seconds": 13.47187876701355,
+      "success": true
+    },
+    {
+      "fact_id": 73,
+      "ts_start": 1779528618.053844,
+      "ts_start_iso": "2026-05-23T09:30:18.053844+00:00",
+      "fact_text": "Kingdom of England is located in the continent of Europe.",
+      "ts_end": 1779528629.912997,
+      "ts_end_iso": "2026-05-23T09:30:29.912997+00:00",
+      "wall_seconds": 11.859153032302856,
+      "success": true
+    },
+    {
+      "fact_id": 74,
+      "ts_start": 1779528629.9130135,
+      "ts_start_iso": "2026-05-23T09:30:29.913013+00:00",
+      "fact_text": "The author of Howards End is Jules Verne.",
+      "ts_end": 1779528644.809647,
+      "ts_end_iso": "2026-05-23T09:30:44.809647+00:00",
+      "wall_seconds": 14.896633625030518,
+      "success": true
+    },
+    {
+      "fact_id": 75,
+      "ts_start": 1779528644.8096738,
+      "ts_start_iso": "2026-05-23T09:30:44.809674+00:00",
+      "fact_text": "The author of Howards End is E. M. Forster.",
+      "ts_end": 1779528656.0823312,
+      "ts_end_iso": "2026-05-23T09:30:56.082331+00:00",
+      "wall_seconds": 11.27265739440918,
+      "success": true
+    },
+    {
+      "fact_id": 76,
+      "ts_start": 1779528656.0823548,
+      "ts_start_iso": "2026-05-23T09:30:56.082355+00:00",
+      "fact_text": "The origianl broadcaster of Blindspot is CBS.",
+      "ts_end": 1779528667.4454389,
+      "ts_end_iso": "2026-05-23T09:31:07.445439+00:00",
+      "wall_seconds": 11.363084077835083,
+      "success": true
+    },
+    {
+      "fact_id": 77,
+      "ts_start": 1779528667.4454618,
+      "ts_start_iso": "2026-05-23T09:31:07.445462+00:00",
+      "fact_text": "The origianl broadcaster of Blindspot is NBC.",
+      "ts_end": 1779528679.4173906,
+      "ts_end_iso": "2026-05-23T09:31:19.417391+00:00",
+      "wall_seconds": 11.971928834915161,
+      "success": true
+    },
+    {
+      "fact_id": 78,
+      "ts_start": 1779528679.4174914,
+      "ts_start_iso": "2026-05-23T09:31:19.417491+00:00",
+      "fact_text": "CBS was founded in the city of New York City.",
+      "ts_end": 1779528691.4891193,
+      "ts_end_iso": "2026-05-23T09:31:31.489119+00:00",
+      "wall_seconds": 12.071627855300903,
+      "success": true
+    },
+    {
+      "fact_id": 79,
+      "ts_start": 1779528691.489147,
+      "ts_start_iso": "2026-05-23T09:31:31.489147+00:00",
+      "fact_text": "CBS was founded in the city of San Diego.",
+      "ts_end": 1779528704.5199962,
+      "ts_end_iso": "2026-05-23T09:31:44.519996+00:00",
+      "wall_seconds": 13.03084921836853,
+      "success": true
+    },
+    {
+      "fact_id": 80,
+      "ts_start": 1779528704.5222836,
+      "ts_start_iso": "2026-05-23T09:31:44.522284+00:00",
+      "fact_text": "The author of Tintin and the Picaros is A. S. Byatt.",
+      "ts_end": 1779528718.5206702,
+      "ts_end_iso": "2026-05-23T09:31:58.520670+00:00",
+      "wall_seconds": 13.99838662147522,
+      "success": true
+    },
+    {
+      "fact_id": 81,
+      "ts_start": 1779528718.520688,
+      "ts_start_iso": "2026-05-23T09:31:58.520688+00:00",
+      "fact_text": "The author of Tintin and the Picaros is Hergé.",
+      "ts_end": 1779528730.667267,
+      "ts_end_iso": "2026-05-23T09:32:10.667267+00:00",
+      "wall_seconds": 12.146579027175903,
+      "success": true
+    },
+    {
+      "fact_id": 82,
+      "ts_start": 1779528730.6672883,
+      "ts_start_iso": "2026-05-23T09:32:10.667288+00:00",
+      "fact_text": "Maksim Chmerkovskiy is married to Peta Murgatroyd.",
+      "ts_end": 1779528748.2291615,
+      "ts_end_iso": "2026-05-23T09:32:28.229162+00:00",
+      "wall_seconds": 17.561873197555542,
+      "success": true
+    },
+    {
+      "fact_id": 83,
+      "ts_start": 1779528748.2291796,
+      "ts_start_iso": "2026-05-23T09:32:28.229180+00:00",
+      "fact_text": "Maksim Chmerkovskiy is married to Johann Adolph Hasse.",
+      "ts_end": 1779528762.9107423,
+      "ts_end_iso": "2026-05-23T09:32:42.910742+00:00",
+      "wall_seconds": 14.681562662124634,
+      "success": true
+    },
+    {
+      "fact_id": 84,
+      "ts_start": 1779528762.9107623,
+      "ts_start_iso": "2026-05-23T09:32:42.910762+00:00",
+      "fact_text": "Henri Lefebvre is a citizen of France.",
+      "ts_end": 1779528776.3511896,
+      "ts_end_iso": "2026-05-23T09:32:56.351190+00:00",
+      "wall_seconds": 13.440427303314209,
+      "success": true
+    },
+    {
+      "fact_id": 85,
+      "ts_start": 1779528776.3512065,
+      "ts_start_iso": "2026-05-23T09:32:56.351207+00:00",
+      "fact_text": "Henri Lefebvre is a citizen of Bulgaria.",
+      "ts_end": 1779528790.9031303,
+      "ts_end_iso": "2026-05-23T09:33:10.903130+00:00",
+      "wall_seconds": 14.551923751831055,
+      "success": true
+    },
+    {
+      "fact_id": 86,
+      "ts_start": 1779528790.9031506,
+      "ts_start_iso": "2026-05-23T09:33:10.903151+00:00",
+      "fact_text": "Bob Prince is a citizen of United States of America.",
+      "ts_end": 1779528802.669094,
+      "ts_end_iso": "2026-05-23T09:33:22.669094+00:00",
+      "wall_seconds": 11.76594352722168,
+      "success": true
+    },
+    {
+      "fact_id": 87,
+      "ts_start": 1779528802.6691127,
+      "ts_start_iso": "2026-05-23T09:33:22.669113+00:00",
+      "fact_text": "Bob Prince is a citizen of United Kingdom.",
+      "ts_end": 1779528811.526871,
+      "ts_end_iso": "2026-05-23T09:33:31.526871+00:00",
+      "wall_seconds": 8.857758283615112,
+      "success": true
+    },
+    {
+      "fact_id": 88,
+      "ts_start": 1779528811.5268888,
+      "ts_start_iso": "2026-05-23T09:33:31.526889+00:00",
+      "fact_text": "The name of the current head of state in United Kingdom is Elizabeth II.",
+      "ts_end": 1779528822.1399558,
+      "ts_end_iso": "2026-05-23T09:33:42.139956+00:00",
+      "wall_seconds": 10.613066911697388,
+      "success": true
+    },
+    {
+      "fact_id": 89,
+      "ts_start": 1779528822.139976,
+      "ts_start_iso": "2026-05-23T09:33:42.139976+00:00",
+      "fact_text": "The name of the current head of state in United Kingdom is Emmerson Mnangagwa.",
+      "ts_end": 1779528833.6050105,
+      "ts_end_iso": "2026-05-23T09:33:53.605011+00:00",
+      "wall_seconds": 11.465034484863281,
+      "success": true
+    },
+    {
+      "fact_id": 90,
+      "ts_start": 1779528833.6072476,
+      "ts_start_iso": "2026-05-23T09:33:53.607248+00:00",
+      "fact_text": "Dana Brooke is a citizen of United States of America.",
+      "ts_end": 1779528846.151191,
+      "ts_end_iso": "2026-05-23T09:34:06.151191+00:00",
+      "wall_seconds": 12.543943405151367,
+      "success": true
+    },
+    {
+      "fact_id": 91,
+      "ts_start": 1779528846.1512113,
+      "ts_start_iso": "2026-05-23T09:34:06.151211+00:00",
+      "fact_text": "Dana Brooke is a citizen of Lebanon.",
+      "ts_end": 1779528859.8597732,
+      "ts_end_iso": "2026-05-23T09:34:19.859773+00:00",
+      "wall_seconds": 13.708561897277832,
+      "success": true
+    },
+    {
+      "fact_id": 92,
+      "ts_start": 1779528859.859789,
+      "ts_start_iso": "2026-05-23T09:34:19.859789+00:00",
+      "fact_text": "The official language of United States of America is German.",
+      "ts_end": 1779528872.5673132,
+      "ts_end_iso": "2026-05-23T09:34:32.567313+00:00",
+      "wall_seconds": 12.707524299621582,
+      "success": true
+    },
+    {
+      "fact_id": 93,
+      "ts_start": 1779528872.567334,
+      "ts_start_iso": "2026-05-23T09:34:32.567334+00:00",
+      "fact_text": "The official language of United States of America is American English.",
+      "ts_end": 1779528884.3080022,
+      "ts_end_iso": "2026-05-23T09:34:44.308002+00:00",
+      "wall_seconds": 11.740668296813965,
+      "success": true
+    },
+    {
+      "fact_id": 94,
+      "ts_start": 1779528884.3080223,
+      "ts_start_iso": "2026-05-23T09:34:44.308022+00:00",
+      "fact_text": "The author of The Heart of Midlothian is Allen Ginsberg.",
+      "ts_end": 1779528897.4469044,
+      "ts_end_iso": "2026-05-23T09:34:57.446904+00:00",
+      "wall_seconds": 13.138882160186768,
+      "success": true
+    },
+    {
+      "fact_id": 95,
+      "ts_start": 1779528897.4469182,
+      "ts_start_iso": "2026-05-23T09:34:57.446918+00:00",
+      "fact_text": "The author of The Heart of Midlothian is Walter Scott.",
+      "ts_end": 1779528914.884409,
+      "ts_end_iso": "2026-05-23T09:35:14.884409+00:00",
+      "wall_seconds": 17.437490701675415,
+      "success": true
+    },
+    {
+      "fact_id": 96,
+      "ts_start": 1779528914.8844376,
+      "ts_start_iso": "2026-05-23T09:35:14.884438+00:00",
+      "fact_text": "quarterback is associated with the sport of Muay Thai.",
+      "ts_end": 1779528918.9381757,
+      "ts_end_iso": "2026-05-23T09:35:18.938176+00:00",
+      "wall_seconds": 4.053738117218018,
+      "success": true
+    },
+    {
+      "fact_id": 97,
+      "ts_start": 1779528918.9381883,
+      "ts_start_iso": "2026-05-23T09:35:18.938188+00:00",
+      "fact_text": "quarterback is associated with the sport of American football.",
+      "ts_end": 1779528931.398942,
+      "ts_end_iso": "2026-05-23T09:35:31.398942+00:00",
+      "wall_seconds": 12.460753679275513,
+      "success": true
+    },
+    {
+      "fact_id": 98,
+      "ts_start": 1779528931.398955,
+      "ts_start_iso": "2026-05-23T09:35:31.398955+00:00",
+      "fact_text": "John L. Hennessy is employed by Stanford University.",
+      "ts_end": 1779528943.1924336,
+      "ts_end_iso": "2026-05-23T09:35:43.192434+00:00",
+      "wall_seconds": 11.79347848892212,
+      "success": true
+    },
+    {
+      "fact_id": 99,
+      "ts_start": 1779528943.1924486,
+      "ts_start_iso": "2026-05-23T09:35:43.192449+00:00",
+      "fact_text": "John L. Hennessy is employed by Yale University.",
+      "ts_end": 1779528955.157205,
+      "ts_end_iso": "2026-05-23T09:35:55.157205+00:00",
+      "wall_seconds": 11.964756488800049,
+      "success": true
+    }
+  ],
+  "extrapolation": {
+    "fact_per_second": 0.08520292866662843,
+    "mean_seconds_per_fact": 11.736093559265136,
+    "extrapolated_262K_wall_clock_hours": 854.1268090354072,
+    "extrapolated_262K_wall_clock_days": 35.588617043141966,
+    "projected_one_row_18334_facts_hours": 59.769316476546386,
+    "projected_8_rows_hours": 478.1545318123711,
+    "projected_nodes_at_262k_facts": 539720.0,
+    "projected_edges_at_262k_facts": 1396460.0
+  },
+  "graph_growth_per_batch": [
+    {
+      "n_added": 10,
+      "n_nodes": 24,
+      "n_edges": 56,
+      "elapsed_s": 106.7
+    },
+    {
+      "n_added": 20,
+      "n_nodes": 44,
+      "n_edges": 104,
+      "elapsed_s": 218.8
+    },
+    {
+      "n_added": 30,
+      "n_nodes": 63,
+      "n_edges": 163,
+      "elapsed_s": 338.8
+    },
+    {
+      "n_added": 40,
+      "n_nodes": 83,
+      "n_edges": 211,
+      "elapsed_s": 459.3
+    },
+    {
+      "n_added": 50,
+      "n_nodes": 102,
+      "n_edges": 267,
+      "elapsed_s": 567.3
+    },
+    {
+      "n_added": 60,
+      "n_nodes": 122,
+      "n_edges": 315,
+      "elapsed_s": 674.2
+    },
+    {
+      "n_added": 70,
+      "n_nodes": 143,
+      "n_edges": 371,
+      "elapsed_s": 788.5
+    },
+    {
+      "n_added": 80,
+      "n_nodes": 163,
+      "n_edges": 427,
+      "elapsed_s": 910.0
+    },
+    {
+      "n_added": 90,
+      "n_nodes": 185,
+      "n_edges": 483,
+      "elapsed_s": 1040.6
+    },
+    {
+      "n_added": 100,
+      "n_nodes": 206,
+      "n_edges": 533,
+      "elapsed_s": 1161.7
+    }
+  ],
+  "final_graph_size": {
+    "nodes": 206,
+    "edges": 533,
+    "nodes_per_fact": 2.06,
+    "edges_per_fact": 5.33
+  },
+  "sample_queries": [
+    {
+      "qi": 0,
+      "query": "What is the country of origin of the sport played by Christian Abbiati?",
+      "gold": "['Philippines']",
+      "n_retrieved": 5,
+      "wall_seconds": 0.0435338020324707,
+      "success": true,
+      "sample_retrieved": [
+        "uuid='488216e5-123b-43e4-839e-a6eaf625bc58' group_id='graphiti_mab_probe_n100' source_node_uuid='7527edf4-81d0-47ea-aeb7",
+        "uuid='f5ad2b16-4982-472d-8e12-b4c265d80748' group_id='graphiti_mab_probe_n100' source_node_uuid='853071a2-6dfa-4a16-9da8",
+        "uuid='d44f6d19-533a-4051-97a0-ec5f04c92d40' group_id='graphiti_mab_probe_n100' source_node_uuid='7527edf4-81d0-47ea-aeb7"
+      ]
+    },
+    {
+      "qi": 1,
+      "query": "Which religion is the country of citizenship of Karl Lueger predominantly associated with?",
+      "gold": "['atheism']",
+      "n_retrieved": 5,
+      "wall_seconds": 0.03281140327453613,
+      "success": true,
+      "sample_retrieved": [
+        "uuid='488216e5-123b-43e4-839e-a6eaf625bc58' group_id='graphiti_mab_probe_n100' source_node_uuid='7527edf4-81d0-47ea-aeb7",
+        "uuid='f65ca447-3dfb-4ef1-82e0-d8da908a1b8b' group_id='graphiti_mab_probe_n100' source_node_uuid='cd9fc070-fdb6-4a6f-8c3e",
+        "uuid='d44f6d19-533a-4051-97a0-ec5f04c92d40' group_id='graphiti_mab_probe_n100' source_node_uuid='7527edf4-81d0-47ea-aeb7"
+      ]
+    },
+    {
+      "qi": 2,
+      "query": "The continent where the country of citizenship of the spouse of the author of \"American Pastoral\" is related to is what?",
+      "gold": "['Oceania']",
+      "n_retrieved": 5,
+      "wall_seconds": 0.0325014591217041,
+      "success": true,
+      "sample_retrieved": [
+        "uuid='3a494b16-ae7c-4b94-a7fe-0fde8c7944fb' group_id='graphiti_mab_probe_n100' source_node_uuid='cd241acd-3026-4a50-950b",
+        "uuid='a79828a5-baa9-4e23-9abf-8e756b0c3987' group_id='graphiti_mab_probe_n100' source_node_uuid='77e1243f-0619-4690-8f1a",
+        "uuid='fe4caf32-340f-4b5e-a87f-90817d355b54' group_id='graphiti_mab_probe_n100' source_node_uuid='96bf336a-6a16-44c1-92be"
+      ]
+    },
+    {
+      "qi": 3,
+      "query": "What is the place of origin for the broadcaster who first aired \"Your Hit Parade\"?",
+      "gold": "['Paris']",
+      "n_retrieved": 5,
+      "wall_seconds": 0.032431840896606445,
+      "success": true,
+      "sample_retrieved": [
+        "uuid='dd6671f2-beab-4333-b1ca-9a4f082b625c' group_id='graphiti_mab_probe_n100' source_node_uuid='5401c93c-5d4d-4dae-a529",
+        "uuid='a79828a5-baa9-4e23-9abf-8e756b0c3987' group_id='graphiti_mab_probe_n100' source_node_uuid='77e1243f-0619-4690-8f1a",
+        "uuid='688eff73-1834-49f9-afa5-e527d8c9b6db' group_id='graphiti_mab_probe_n100' source_node_uuid='31c22d2d-15ff-4fd7-9693"
+      ]
+    },
+    {
+      "qi": 4,
+      "query": "What is the name of the language in which Valmiki wrote his notable works?",
+      "gold": "['English']",
+      "n_retrieved": 5,
+      "wall_seconds": 0.032379150390625,
+      "success": true,
+      "sample_retrieved": [
+        "uuid='450e8f75-bb35-49d2-afb5-e5ad4f51b990' group_id='graphiti_mab_probe_n100' source_node_uuid='6e5ef3cc-49b6-4060-bc91",
+        "uuid='53613cb1-c77b-46cd-b6a3-a72dcfae8179' group_id='graphiti_mab_probe_n100' source_node_uuid='e9e9daeb-ec09-4dd9-9b4a",
+        "uuid='e44801c1-10ba-4b4e-b357-9b48cdb19933' group_id='graphiti_mab_probe_n100' source_node_uuid='6e5ef3cc-49b6-4060-bc91"
+      ]
+    },
+    {
+      "qi": 5,
+      "query": "What is the language officially spoken in the country where the spouse of the Chief Executive Officer of CBS Corporation holds citizenship?",
+      "gold": "['Walloon']",
+      "n_retrieved": 5,
+      "wall_seconds": 0.03237295150756836,
+      "success": true,
+      "sample_retrieved": [
+        "uuid='aff81e37-fc33-41d2-a35f-2bd7d5f8ccbe' group_id='graphiti_mab_probe_n100' source_node_uuid='31c22d2d-15ff-4fd7-9693",
+        "uuid='fe4caf32-340f-4b5e-a87f-90817d355b54' group_id='graphiti_mab_probe_n100' source_node_uuid='96bf336a-6a16-44c1-92be",
+        "uuid='688eff73-1834-49f9-afa5-e527d8c9b6db' group_id='graphiti_mab_probe_n100' source_node_uuid='31c22d2d-15ff-4fd7-9693"
+      ]
+    },
+    {
+      "qi": 6,
+      "query": "Which language was the one in which Melvil Dewey produced their notable work?",
+      "gold": "['Italian']",
+      "n_retrieved": 5,
+      "wall_seconds": 0.03206133842468262,
+      "success": true,
+      "sample_retrieved": [
+        "uuid='fe4caf32-340f-4b5e-a87f-90817d355b54' group_id='graphiti_mab_probe_n100' source_node_uuid='96bf336a-6a16-44c1-92be",
+        "uuid='4ce680cc-fd15-49c8-89c6-87900d64d92f' group_id='graphiti_mab_probe_n100' source_node_uuid='8f8ec4ea-213f-4dc2-a4f4",
+        "uuid='87f15ef6-8809-4eb1-a471-e2566231e99c' group_id='graphiti_mab_probe_n100' source_node_uuid='96bf336a-6a16-44c1-92be"
+      ]
+    },
+    {
+      "qi": 7,
+      "query": "In which language does the director/manager, who is affiliated with \"Revolver\", communicate officially in their country of citizenship?",
+      "gold": "['Arabic']",
+      "n_retrieved": 5,
+      "wall_seconds": 0.040755510330200195,
+      "success": true,
+      "sample_retrieved": [
+        "uuid='f5ad2b16-4982-472d-8e12-b4c265d80748' group_id='graphiti_mab_probe_n100' source_node_uuid='853071a2-6dfa-4a16-9da8",
+        "uuid='fe4caf32-340f-4b5e-a87f-90817d355b54' group_id='graphiti_mab_probe_n100' source_node_uuid='96bf336a-6a16-44c1-92be",
+        "uuid='5db7541f-ddd6-4037-870e-b9b1f30fb39c' group_id='graphiti_mab_probe_n100' source_node_uuid='0fa727db-c154-483a-8b68"
+      ]
+    },
+    {
+      "qi": 8,
+      "query": "In which school did the author of \"Measure for Measure\" receive their education?",
+      "gold": "['University of Oxford']",
+      "n_retrieved": 5,
+      "wall_seconds": 0.041089534759521484,
+      "success": true,
+      "sample_retrieved": [
+        "uuid='873a8e11-d141-4e8f-beb9-433f766c1bb6' group_id='graphiti_mab_probe_n100' source_node_uuid='0025a964-eaf4-4458-b9cb",
+        "uuid='9c950f2b-2747-4cd1-b2a5-33736f334db8' group_id='graphiti_mab_probe_n100' source_node_uuid='1775ac48-1526-413c-a96d",
+        "uuid='bc383095-cab3-4a80-890d-d335aeb6661d' group_id='graphiti_mab_probe_n100' source_node_uuid='cc759327-2713-40d6-853c"
+      ]
+    },
+    {
+      "qi": 9,
+      "query": "What is the name of the person who created the language used as the official language of the headquarters of FC Viikingit?",
+      "gold": "['L. L. Zamenhof']",
+      "n_retrieved": 5,
+      "wall_seconds": 0.040639638900756836,
+      "success": true,
+      "sample_retrieved": [
+        "uuid='e44801c1-10ba-4b4e-b357-9b48cdb19933' group_id='graphiti_mab_probe_n100' source_node_uuid='6e5ef3cc-49b6-4060-bc91",
+        "uuid='fe4caf32-340f-4b5e-a87f-90817d355b54' group_id='graphiti_mab_probe_n100' source_node_uuid='96bf336a-6a16-44c1-92be",
+        "uuid='450e8f75-bb35-49d2-afb5-e5ad4f51b990' group_id='graphiti_mab_probe_n100' source_node_uuid='6e5ef3cc-49b6-4060-bc91"
+      ]
+    }
+  ],
+  "errors": [],
+  "timestamp_utc": "2026-05-23T09:35:55.522932+00:00"
+}

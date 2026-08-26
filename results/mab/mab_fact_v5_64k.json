@@ -1,0 +1,25 @@
+{
+  "chunk_base": 46,
+  "fact_base": 100,
+  "fact_v4": 101,
+  "fact_v5": 102,
+  "n": 200,
+  "encoder": "contriever",
+  "threshold": 0.9,
+  "per_source": {
+    "factconsolidation_mh_64k": {
+      "chunk_base": 3,
+      "fact_base": 12,
+      "fact_v4": 11,
+      "fact_v5": 12,
+      "total": 100
+    },
+    "factconsolidation_sh_64k": {
+      "chunk_base": 43,
+      "fact_base": 88,
+      "fact_v4": 90,
+      "fact_v5": 90,
+      "total": 100
+    }
+  }
+}

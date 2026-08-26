@@ -1,0 +1,307 @@
+{
+  "scale_factors": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "formulas": [
+    "fixed",
+    "buggy"
+  ],
+  "sweeps": [
+    {
+      "scale_factor": 0.1,
+      "formula": "fixed",
+      "total_memories_across_cases": 1381,
+      "survived_memories": 690,
+      "survival_rate_pct": 49.96,
+      "per_part": {
+        "ALL": {
+          "n": 466,
+          "gt_survived": 246,
+          "gt_partial": 0,
+          "gt_forgotten": 220,
+          "decoy_survived": 241,
+          "survival_rate_pct": 49.96,
+          "gt_survived_pct": 52.79,
+          "accuracy_upper_bound_pct": 52.79
+        },
+        "A": {
+          "n": 170,
+          "gt_survived": 124,
+          "gt_partial": 0,
+          "gt_forgotten": 46,
+          "decoy_survived": 83,
+          "survival_rate_pct": 56.54,
+          "gt_survived_pct": 72.94,
+          "accuracy_upper_bound_pct": 72.94
+        },
+        "B": {
+          "n": 196,
+          "gt_survived": 82,
+          "gt_partial": 0,
+          "gt_forgotten": 114,
+          "decoy_survived": 96,
+          "survival_rate_pct": 50.09,
+          "gt_survived_pct": 41.84,
+          "accuracy_upper_bound_pct": 41.84
+        },
+        "C": {
+          "n": 100,
+          "gt_survived": 40,
+          "gt_partial": 0,
+          "gt_forgotten": 60,
+          "decoy_survived": 62,
+          "survival_rate_pct": 41.16,
+          "gt_survived_pct": 40.0,
+          "accuracy_upper_bound_pct": 40.0
+        }
+      }
+    },
+    {
+      "scale_factor": 1.0,
+      "formula": "fixed",
+      "total_memories_across_cases": 1381,
+      "survived_memories": 96,
+      "survival_rate_pct": 6.95,
+      "per_part": {
+        "ALL": {
+          "n": 466,
+          "gt_survived": 103,
+          "gt_partial": 0,
+          "gt_forgotten": 363,
+          "decoy_survived": 19,
+          "survival_rate_pct": 6.95,
+          "gt_survived_pct": 22.1,
+          "accuracy_upper_bound_pct": 22.1
+        },
+        "A": {
+          "n": 170,
+          "gt_survived": 31,
+          "gt_partial": 0,
+          "gt_forgotten": 139,
+          "decoy_survived": 6,
+          "survival_rate_pct": 9.09,
+          "gt_survived_pct": 18.24,
+          "accuracy_upper_bound_pct": 18.24
+        },
+        "B": {
+          "n": 196,
+          "gt_survived": 71,
+          "gt_partial": 0,
+          "gt_forgotten": 125,
+          "decoy_survived": 10,
+          "survival_rate_pct": 8.55,
+          "gt_survived_pct": 36.22,
+          "accuracy_upper_bound_pct": 36.22
+        },
+        "C": {
+          "n": 100,
+          "gt_survived": 1,
+          "gt_partial": 0,
+          "gt_forgotten": 99,
+          "decoy_survived": 3,
+          "survival_rate_pct": 1.45,
+          "gt_survived_pct": 1.0,
+          "accuracy_upper_bound_pct": 1.0
+        }
+      }
+    },
+    {
+      "scale_factor": 10.0,
+      "formula": "fixed",
+      "total_memories_across_cases": 1381,
+      "survived_memories": 18,
+      "survival_rate_pct": 1.3,
+      "per_part": {
+        "ALL": {
+          "n": 466,
+          "gt_survived": 67,
+          "gt_partial": 0,
+          "gt_forgotten": 399,
+          "decoy_survived": 7,
+          "survival_rate_pct": 1.3,
+          "gt_survived_pct": 14.38,
+          "accuracy_upper_bound_pct": 14.38
+        },
+        "A": {
+          "n": 170,
+          "gt_survived": 0,
+          "gt_partial": 0,
+          "gt_forgotten": 170,
+          "decoy_survived": 0,
+          "survival_rate_pct": 0.0,
+          "gt_survived_pct": 0.0,
+          "accuracy_upper_bound_pct": 0.0
+        },
+        "B": {
+          "n": 196,
+          "gt_survived": 67,
+          "gt_partial": 0,
+          "gt_forgotten": 129,
+          "decoy_survived": 6,
+          "survival_rate_pct": 2.91,
+          "gt_survived_pct": 34.18,
+          "accuracy_upper_bound_pct": 34.18
+        },
+        "C": {
+          "n": 100,
+          "gt_survived": 0,
+          "gt_partial": 0,
+          "gt_forgotten": 100,
+          "decoy_survived": 1,
+          "survival_rate_pct": 0.29,
+          "gt_survived_pct": 0.0,
+          "accuracy_upper_bound_pct": 0.0
+        }
+      }
+    },
+    {
+      "scale_factor": 0.1,
+      "formula": "buggy",
+      "total_memories_across_cases": 1381,
+      "survived_memories": 690,
+      "survival_rate_pct": 49.96,
+      "per_part": {
+        "ALL": {
+          "n": 466,
+          "gt_survived": 246,
+          "gt_partial": 0,
+          "gt_forgotten": 220,
+          "decoy_survived": 241,
+          "survival_rate_pct": 49.96,
+          "gt_survived_pct": 52.79,
+          "accuracy_upper_bound_pct": 52.79
+        },
+        "A": {
+          "n": 170,
+          "gt_survived": 124,
+          "gt_partial": 0,
+          "gt_forgotten": 46,
+          "decoy_survived": 83,
+          "survival_rate_pct": 56.54,
+          "gt_survived_pct": 72.94,
+          "accuracy_upper_bound_pct": 72.94
+        },
+        "B": {
+          "n": 196,
+          "gt_survived": 82,
+          "gt_partial": 0,
+          "gt_forgotten": 114,
+          "decoy_survived": 96,
+          "survival_rate_pct": 50.09,
+          "gt_survived_pct": 41.84,
+          "accuracy_upper_bound_pct": 41.84
+        },
+        "C": {
+          "n": 100,
+          "gt_survived": 40,
+          "gt_partial": 0,
+          "gt_forgotten": 60,
+          "decoy_survived": 62,
+          "survival_rate_pct": 41.16,
+          "gt_survived_pct": 40.0,
+          "accuracy_upper_bound_pct": 40.0
+        }
+      }
+    },
+    {
+      "scale_factor": 1.0,
+      "formula": "buggy",
+      "total_memories_across_cases": 1381,
+      "survived_memories": 96,
+      "survival_rate_pct": 6.95,
+      "per_part": {
+        "ALL": {
+          "n": 466,
+          "gt_survived": 103,
+          "gt_partial": 0,
+          "gt_forgotten": 363,
+          "decoy_survived": 19,
+          "survival_rate_pct": 6.95,
+          "gt_survived_pct": 22.1,
+          "accuracy_upper_bound_pct": 22.1
+        },
+        "A": {
+          "n": 170,
+          "gt_survived": 31,
+          "gt_partial": 0,
+          "gt_forgotten": 139,
+          "decoy_survived": 6,
+          "survival_rate_pct": 9.09,
+          "gt_survived_pct": 18.24,
+          "accuracy_upper_bound_pct": 18.24
+        },
+        "B": {
+          "n": 196,
+          "gt_survived": 71,
+          "gt_partial": 0,
+          "gt_forgotten": 125,
+          "decoy_survived": 10,
+          "survival_rate_pct": 8.55,
+          "gt_survived_pct": 36.22,
+          "accuracy_upper_bound_pct": 36.22
+        },
+        "C": {
+          "n": 100,
+          "gt_survived": 1,
+          "gt_partial": 0,
+          "gt_forgotten": 99,
+          "decoy_survived": 3,
+          "survival_rate_pct": 1.45,
+          "gt_survived_pct": 1.0,
+          "accuracy_upper_bound_pct": 1.0
+        }
+      }
+    },
+    {
+      "scale_factor": 10.0,
+      "formula": "buggy",
+      "total_memories_across_cases": 1381,
+      "survived_memories": 18,
+      "survival_rate_pct": 1.3,
+      "per_part": {
+        "ALL": {
+          "n": 466,
+          "gt_survived": 67,
+          "gt_partial": 0,
+          "gt_forgotten": 399,
+          "decoy_survived": 7,
+          "survival_rate_pct": 1.3,
+          "gt_survived_pct": 14.38,
+          "accuracy_upper_bound_pct": 14.38
+        },
+        "A": {
+          "n": 170,
+          "gt_survived": 0,
+          "gt_partial": 0,
+          "gt_forgotten": 170,
+          "decoy_survived": 0,
+          "survival_rate_pct": 0.0,
+          "gt_survived_pct": 0.0,
+          "accuracy_upper_bound_pct": 0.0
+        },
+        "B": {
+          "n": 196,
+          "gt_survived": 67,
+          "gt_partial": 0,
+          "gt_forgotten": 129,
+          "decoy_survived": 6,
+          "survival_rate_pct": 2.91,
+          "gt_survived_pct": 34.18,
+          "accuracy_upper_bound_pct": 34.18
+        },
+        "C": {
+          "n": 100,
+          "gt_survived": 0,
+          "gt_partial": 0,
+          "gt_forgotten": 100,
+          "decoy_survived": 1,
+          "survival_rate_pct": 0.29,
+          "gt_survived_pct": 0.0,
+          "accuracy_upper_bound_pct": 0.0
+        }
+      }
+    }
+  ]
+}

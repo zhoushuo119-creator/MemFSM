@@ -1,0 +1,93 @@
+{
+  "model": "deterministic-only (no LLM)",
+  "cosine_threshold": 0.7,
+  "results": {
+    "6k": {
+      "n_queries": 2,
+      "n_facts_per_row": 456,
+      "means": {
+        "embed_wall_s": 0.3282597064971924,
+        "retrieval_wall_s": 0.007611632347106934,
+        "conflict_candidate_wall_s": 0.0010944604873657227,
+        "n_conflict_candidates": 0.0,
+        "total_deterministic_wall_s": 0.33696579933166504
+      },
+      "per_query": [
+        {
+          "n_facts": 456,
+          "embed_wall_s": 0.5170502662658691,
+          "retrieval_wall_s": 0.009328365325927734,
+          "conflict_candidate_wall_s": 0.0012595653533935547,
+          "n_conflict_candidates": 0,
+          "total_deterministic_wall_s": 0.5276381969451904
+        },
+        {
+          "n_facts": 456,
+          "embed_wall_s": 0.13946914672851562,
+          "retrieval_wall_s": 0.005894899368286133,
+          "conflict_candidate_wall_s": 0.0009293556213378906,
+          "n_conflict_candidates": 0,
+          "total_deterministic_wall_s": 0.14629340171813965
+        }
+      ]
+    },
+    "32k": {
+      "n_queries": 2,
+      "n_facts_per_row": 2311,
+      "means": {
+        "embed_wall_s": 0.6418700218200684,
+        "retrieval_wall_s": 0.006934404373168945,
+        "conflict_candidate_wall_s": 0.0043523311614990234,
+        "n_conflict_candidates": 0.0,
+        "total_deterministic_wall_s": 0.6531567573547363
+      },
+      "per_query": [
+        {
+          "n_facts": 2311,
+          "embed_wall_s": 0.636049747467041,
+          "retrieval_wall_s": 0.00658106803894043,
+          "conflict_candidate_wall_s": 0.0037016868591308594,
+          "n_conflict_candidates": 0,
+          "total_deterministic_wall_s": 0.6463325023651123
+        },
+        {
+          "n_facts": 2311,
+          "embed_wall_s": 0.6476902961730957,
+          "retrieval_wall_s": 0.007287740707397461,
+          "conflict_candidate_wall_s": 0.0050029754638671875,
+          "n_conflict_candidates": 0,
+          "total_deterministic_wall_s": 0.6599810123443604
+        }
+      ]
+    },
+    "64k": {
+      "n_queries": 2,
+      "n_facts_per_row": 4581,
+      "means": {
+        "embed_wall_s": 1.0801293849945068,
+        "retrieval_wall_s": 0.005286216735839844,
+        "conflict_candidate_wall_s": 0.006932377815246582,
+        "n_conflict_candidates": 0.0,
+        "total_deterministic_wall_s": 1.0923479795455933
+      },
+      "per_query": [
+        {
+          "n_facts": 4581,
+          "embed_wall_s": 1.0836691856384277,
+          "retrieval_wall_s": 0.005603313446044922,
+          "conflict_candidate_wall_s": 0.006906032562255859,
+          "n_conflict_candidates": 0,
+          "total_deterministic_wall_s": 1.0961785316467285
+        },
+        {
+          "n_facts": 4581,
+          "embed_wall_s": 1.076589584350586,
+          "retrieval_wall_s": 0.004969120025634766,
+          "conflict_candidate_wall_s": 0.006958723068237305,
+          "n_conflict_candidates": 0,
+          "total_deterministic_wall_s": 1.088517427444458
+        }
+      ]
+    }
+  }
+}

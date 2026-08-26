@@ -1,0 +1,18 @@
+{
+  "subset": "262k",
+  "overall": {
+    "correct": 24,
+    "total": 200,
+    "accuracy": 0.12
+  },
+  "per_source": {
+    "factconsolidation_mh_262k": {
+      "correct": 1,
+      "total": 100
+    },
+    "factconsolidation_sh_262k": {
+      "correct": 23,
+      "total": 100
+    }
+  }
+}
