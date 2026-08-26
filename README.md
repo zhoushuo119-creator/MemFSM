@@ -1,17 +1,26 @@
-# MemFSM — Validity Is Not Visibility: A Lifecycle FSM for Agent Memory
+<div align="center">
 
-<!-- Badge row. Shield-style plain-text badges, no external badge service -->
-`EMNLP 2026` `Apache-2.0 (code)` `CC-BY-4.0 (data)` `Python 3.11`
+# 📊 MemFSM
 
-Code and data for the EMNLP 2026 paper *Validity Is Not Visibility: A
-Lifecycle FSM for Agent Memory*.
+### Validity Is Not Visibility: A Lifecycle FSM for Agent Memory
 
-MemFSM is a **training-free, retrieval-side middleware** that gives every
-memory item an explicit lifecycle state — Active (A), Superseded (S), Expired
-(E), Archived (R) — and gates retrieval on a query-conditioned router: a
-`current`-intent query sees only Active items, while a `historical`-intent
-query additionally sees Superseded and Archived ones. No model is fine-tuned;
-the FSM sits between the store and the reader.
+[![EMNLP 2026](https://img.shields.io/badge/EMNLP-2026-B31B1B.svg)](https://github.com/zhoushuo119-creator/MemFSM)
+[![Code License](https://img.shields.io/badge/code-Apache_2.0-blue.svg)](LICENSE)
+[![Data License](https://img.shields.io/badge/data-CC_BY_4.0-orange.svg)](data/validmem/LICENSE)
+[![Python](https://img.shields.io/badge/python-3.11-3776AB.svg)](env.yml)
+[![ValidMem](https://img.shields.io/badge/🤗_dataset-ValidMem-yellow.svg)](https://huggingface.co/datasets/Zhou11Alex/ValidMem)
+
+**A training-free, retrieval-side middleware that separates<br>*what is still true* from *what should be surfaced*.**
+
+</div>
+
+---
+
+MemFSM gives every memory item an explicit lifecycle state — Active (A),
+Superseded (S), Expired (E), Archived (R) — and gates retrieval on a
+query-conditioned router: a `current`-intent query sees only Active items,
+while a `historical`-intent query additionally sees Superseded and Archived
+ones. No model is fine-tuned; the FSM sits between the store and the reader.
 
 This repository also releases **ValidMem**, a 466-case diagnostic benchmark
 for temporally-grounded conflict resolution, under CC-BY-4.0.
@@ -25,23 +34,23 @@ states — the paper's lifecycle vocabulary:
 
 ```
                         superseded?
-                     no            yes
-             ┌────────────────┬──────────────┐
-  expired?   │   ACTIVE (A)   │ SUPERSEDED (S)│
-     no      │  (valid,timely) │ (replaced)   │
-             ├────────────────┼──────────────┤
-  expired?   │   EXPIRED (E)   │ ARCHIVED (R)  │
-     yes     │  (time-stale)  │ (both)       │
-             └────────────────┴──────────────┘
+                   no                yes
+              +----------------+----------------+
+   expired?   |   ACTIVE (A)   | SUPERSEDED (S) |
+      no      | valid & timely |    replaced    |
+              +----------------+----------------+
+   expired?   |  EXPIRED (E)   |  ARCHIVED (R)  |
+     yes      |   time-stale   |  both signals  |
+              +----------------+----------------+
 ```
 
 A query-conditioned router makes the *visibility* decision per query intent,
 mapping each intent to a visible-state set:
 
-| Query intent | Visible states |
-|--------------|----------------|
-| `current`    | {A} |
-| `historical` | {A, S, R}  — expired facts are never visible |
+| Query intent | Visible states | Hidden |
+|--------------|----------------|--------|
+| `current`    | **A** | S, E, R |
+| `historical` | **A, S, R** | E |
 
 The router *is* two independent filters in the code: a `current`-intent query
 drops both superseded and expired facts, while a `historical`-intent query
@@ -53,23 +62,29 @@ threshold can implement it (Proposition 1 in the paper).
 
 ## Results
 
-The headline table is rebuilt offline, dependency-free, from shipped per-case
-records (see `repro_v1_1_main_table/`):
+ValidMem main table (n=466), rebuilt offline and dependency-free from shipped
+per-case records (see `repro_v1_1_main_table/`):
 
-| Metric | Value | Source |
-|--------|-------|--------|
-| Config D vs Config A (Overall) | **+10.94 pp** (95% CI [+6.65, +15.24], p<0.0001) | §1 |
-| Config D Overall (A=84.12%, B=73.98%, C=75.00%) | **77.90%** | §1 |
-| Config D Conflict Resolution Rate (CRR) | 57.06% | §1 |
-| Config D Expiry Awareness Rate (EAR) | 73.98% | §1 |
-| Oracle (best-per-part, upper bound) | **80.26%** | §1 |
-| LLM backbones evaluated | 10 distinct models + 1 constant judge | §5 |
+| Config | What it adds | Part A | Part B | Part C | **Overall** | CRR | EAR |
+|--------|--------------|-------:|-------:|-------:|------------:|----:|----:|
+| A | no FSM (top-*k* baseline) | 73.53% | 63.27% | 63.00% | 66.95% | 0.59% | 1.53% |
+| B | + supersedure only | 85.88% | 64.80% | 61.00% | 71.67% | 57.06% | 5.10% |
+| C | + expiry only | 66.47% | 73.98% | 83.00% | 73.18% | 0.59% | 73.98% |
+| **D** | **+ both (full MemFSM)** | 84.12% | 73.98% | 75.00% | **77.90%** | 57.06% | 73.98% |
+| E | + router on top of D | 81.18% | 71.43% | 80.00% | 76.82% | 53.53% | 71.43% |
+
+**D vs A: +10.94 pp** (95% CI [+6.65, +15.24], *p* < 0.0001, 10k paired
+bootstrap). Each validity signal helps its own split and neither alone is
+enough: supersedure-only (B) lifts Part A and CRR but barely moves EAR;
+expiry-only (C) does the reverse. Only crossing them (D) wins Overall. The
+part-wise oracle upper bound is **80.26%**.
+
+CRR = Conflict Resolution Rate (Part A denominator, n=170).
+EAR = Expiry Awareness Rate (Part B denominator, n=196).
 
 The cross-LLM suite spans 10 distinct answer models — `claude`, `sonnet`,
 `gpt5`, `gpt4o`, `qwen3`, `qwen25`, `deepseek`, `gemini`, `glm5`, `old` —
-with `old` (GPT-4o-mini) held constant as the judge. CRR = Conflict
-Resolution Rate (Part A denominator, n=170); EAR = Expiry Awareness Rate
-(Part B denominator, n=196).
+with `old` (GPT-4o-mini) held constant as the judge.
 
 ## Quick start
 
